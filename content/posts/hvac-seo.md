@@ -37,6 +37,12 @@ schema:
       answer: "About a season early. ENERGY STAR advises homeowners to check cooling systems in the spring and heating systems in the fall, because contractors get busy once summer and winter come. In our experience, new pages take months to start bringing in calls, so we build cooling content before spring and heating content before fall."
 status: "published"
 contentPillar: "service-deep-dive"
+video:
+  youtubeId: "pgPWdMdlrS0"
+  title: "HVAC SEO in 2027: What Ranks in Google, the Map Pack and AI Answers"
+  description: "A walkthrough of this post for HVAC company owners: how Google picks the map pack, what makes a service page worth ranking, asking for reviews inside Google's rules, seasonal content and Google's AI answers in 2027."
+  uploadDate: "2026-11-30"
+  duration: "PT14M55S"
 readingTime: "20 min read"
 ---
 
