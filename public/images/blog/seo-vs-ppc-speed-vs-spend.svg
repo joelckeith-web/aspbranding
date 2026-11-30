@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
   <title id="t">Speed vs. ad spend</title>
-  <desc id="d">Positioning chart. PPC sits at fast results with ad spend every month, and Google Search and Performance Max ads can also show inside AI Overviews and AI Mode. ChatGPT ads are a dashed band at every month because no speed data has been published. SEO and AEO share one point at slower results with no ad spend. GEO is a dashed band across the whole speed axis because it has no verifiable timeline.</desc>
+  <desc id="d">Positioning chart. PPC sits at fast results with ad spend every month, and Google Search and Performance Max ads can also show inside AI Overviews and AI Mode. ChatGPT ads are a dashed band at every month because no speed data has been published. AEO sits at moderate speed with no ad spend, often 60 to 90 days in ASP's experience. SEO sits at slower results with no ad spend. GEO is a dashed band across the whole speed axis because it has no verifiable timeline.</desc>
   <rect width="800" height="540" fill="#ffffff"/>
   <text x="40" y="44" font-size="22" font-weight="700" fill="#002366">Speed vs. ad spend</text>
   <text x="40" y="70" font-size="14" fill="#4b5563">Where each channel sits when you weigh how fast it works against what it costs in ads</text>
@@ -31,10 +31,14 @@
   <!-- GEO band across speed axis -->
   <rect x="122" y="384" width="626" height="30" rx="15" fill="#9F4CFF" fill-opacity="0.07" stroke="#9F4CFF" stroke-width="2" stroke-dasharray="6 5"/>
   <text x="560" y="404" font-size="13" fill="#4b5563"><tspan font-weight="700" fill="#111827">GEO:</tspan> no verifiable timeline</text>
-  <!-- SEO + AEO -->
-  <circle cx="300" cy="399" r="11" fill="#9F4CFF" stroke="#ffffff" stroke-width="2"/>
-  <text x="300" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">SEO and AEO</text>
-  <text x="300" y="374" text-anchor="middle" font-size="12" fill="#4b5563">Build over months. In our view, AEO runs on the same clock.</text>
+  <!-- SEO -->
+  <circle cx="220" cy="399" r="11" fill="#9F4CFF" stroke="#ffffff" stroke-width="2"/>
+  <text x="220" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">SEO</text>
+  <text x="220" y="374" text-anchor="middle" font-size="12" fill="#4b5563">Builds over months.</text>
+  <!-- AEO -->
+  <circle cx="420" cy="399" r="11" fill="#9F4CFF" stroke="#ffffff" stroke-width="2"/>
+  <text x="420" y="356" text-anchor="middle" font-size="16" font-weight="700" fill="#111827">AEO</text>
+  <text x="420" y="374" text-anchor="middle" font-size="12" fill="#4b5563">Often 60 to 90 days in our experience.</text>
   <text x="40" y="490" font-size="12" fill="#6b7280">Illustrative. Positions are conceptual, not measured. SEO, AEO and GEO have no ad spend, but they still cost labor and time.</text>
   <text x="40" y="508" font-size="12" fill="#6b7280">The ChatGPT ads band shows the pricing model only; no speed data has been published.</text>
 </svg>

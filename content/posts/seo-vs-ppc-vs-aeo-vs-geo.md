@@ -48,11 +48,11 @@ Where to start still depends on your runway. If you need booked jobs this month,
 
 ## Do You Need Leads Now or Lower Lead Costs Later?
 
-One of the biggest factors in where to start is how fast you need more leads. Paid ads are the quickest way to reach buyers, because you are buying the placement directly, and the leads stop when the spending does. SEO, AEO and GEO need no ad spend, but they take labor and time. SEO and AEO take months to build, nobody can verify a timeline for GEO, and organic results keep working after they start as long as someone keeps them accurate.
+One of the biggest factors in where to start is how fast you need more leads. Paid ads are the quickest way to reach buyers, because you are buying the placement directly, and the leads stop when the spending does. SEO, AEO and GEO need no ad spend, but they take labor and time. SEO takes months to build. AEO moves faster, and in our experience pages are showing up in Google's AI Overviews within 60 to 90 days. Nobody can verify a timeline for GEO, and organic results keep working after they start as long as someone keeps them accurate.
 
 The chart below shows where each one sits on speed and ad spend. It now carries one addition for 2027. Google Search and Performance Max ads can also show inside AI Overviews and AI Mode, so paying for search ads already makes you eligible for some AI answers without a separate campaign.
 
-![Chart of speed against ad spend. PPC: fast, spend every month, can also show in Google AI answers. ChatGPT ads: dashed, beta. SEO and AEO: slower, no spend. GEO: no verifiable timeline.](/images/blog/seo-vs-ppc-speed-vs-spend.svg)
+![Chart of speed against ad spend. PPC: fast, spend every month, can also show in Google AI answers. ChatGPT ads: dashed, beta. AEO: no spend, often 60 to 90 days in our experience. SEO: slower, no spend. GEO: no verifiable timeline.](/images/blog/seo-vs-ppc-speed-vs-spend.svg)
 
 *Paid placements now appear inside AI answers too, while SEO, AEO and GEO still need no ad spend. Positions are illustrative.*
 
@@ -145,19 +145,19 @@ Be cautious with anyone selling AEO or GEO as a separate package built around sp
 
 ## How Fast Each One Works
 
-![Line chart of lead flow over months for paid and organic work. The PPC line rises fast, holds while the budget runs, then drops near zero when the budget stops. The organic line, which stands for SEO and AEO, starts slowly, climbs, then levels off and keeps producing leads, labeled "Slow start, keeps returning with upkeep." GEO is not plotted.](/images/blog/seo-vs-ppc-leads-over-time.svg)
+![Line chart of lead flow over months for paid and organic work. The PPC line rises fast, holds while the budget runs, then drops near zero when the budget stops. The organic line, which stands for SEO and AEO, has an early marker labeled "AEO often shows here, 60 to 90 days in our experience," then climbs as SEO builds, levels off and keeps producing leads with upkeep. GEO is not plotted.](/images/blog/seo-vs-ppc-leads-over-time.svg)
 
-*Paid leads stop when the budget stops. Organic work from SEO and AEO starts slowly, then levels off and keeps returning leads as long as it gets upkeep. GEO is left off because no one can verify its timeline.*
+*Paid leads stop when the budget stops. In our experience, AEO shows up first, often within 60 to 90 days, while SEO builds over months. Both keep returning leads as long as they get upkeep. GEO is left off because no one can verify its timeline.*
 
 PPC is the fastest of the four. Paid search puts you in front of buyers as soon as your ads start running, and it stops when the budget stops. In our experience, an account still needs real lead data before it learns which searches pay. ChatGPT ads can also be bought per click, so their leads would stop when the budget stops, but no one has published how fast they produce home-service leads.
 
 SEO takes longer, and Google says so. Its starter guide notes that [some changes might take effect in a few hours, while others could take several months](https://developers.google.com/search/docs/fundamentals/seo-starter-guide). Google also says [no one can guarantee a #1 ranking on Google](https://developers.google.com/search/docs/fundamentals/do-i-need-seo). In our experience, technical fixes show first, on-page changes next, and new content clusters move slowest but last longest.
 
-In our view, AEO moves on the same clock as SEO, because Google's AI answers draw their supporting links from the same index. Google says a page [must be indexed and eligible to be shown in Google Search with a snippet](https://developers.google.com/search/docs/appearance/ai-features) to appear as a supporting link in AI Overviews or AI Mode. Nobody can quote a reliable fixed timeline for it. In our experience, low-competition local questions tend to move before broad category questions do.
+AEO moves faster than SEO. In our experience, pages are showing up in Google's AI Overviews within 60 to 90 days, and regular SEO rankings have never moved that fast for us. The page still has to be in good shape for Search first, because Google says a page [must be indexed and eligible to be shown in Google Search with a snippet](https://developers.google.com/search/docs/appearance/ai-features) to appear as a supporting link in AI Overviews or AI Mode. Nobody can guarantee a spot in an AI answer. In our experience, low-competition local questions tend to move before broad category questions do.
 
 GEO is the hardest to time, and the reporting is uneven. On February 10, 2026, Microsoft introduced [AI Performance in Bing Webmaster Tools](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) as a public preview. It shows how often your content is cited in Microsoft Copilot and in AI-generated summaries in Bing, and which of your pages are referenced. It reports citations, Microsoft's announcement describes no impression or click data, and we have not found an equivalent report for ChatGPT. Anyone who promises a date for a ChatGPT mention is promising something no one outside OpenAI controls. In our experience, the work behind GEO also improves your local search presence, so the effort still pays off in search while you wait.
 
-**Key Takeaway:** If you need jobs this month, only PPC moves that fast, while SEO and AEO build over months and GEO has no timeline anyone can verify.
+**Key Takeaway:** If you need jobs this month, only PPC moves that fast. In our experience AEO comes next, often within 60 to 90 days, SEO builds over months, and GEO has no timeline anyone can verify.
 
 ## How AI Search Changed the Decision
 
