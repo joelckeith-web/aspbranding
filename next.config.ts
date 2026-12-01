@@ -50,6 +50,14 @@ const nextConfig: NextConfig = {
         destination: "https://leadengine.aspbranding.com/",
         permanent: false,
       },
+      // Instagram bio short link for the Dec 9 workshop (Joel 12/1). Temporary
+      // (307) so it can be repointed at the next event.
+      {
+        source: "/workshop",
+        destination:
+          "/webinar/ai-search?utm_source=instagram&utm_medium=social&utm_campaign=webinar-dec-9&utm_content=bio",
+        permanent: false,
+      },
       // Legacy WordPress top-level URLs (pre-v4) — 301 to v4 destinations
       // StormFront retired as an offer (Joel 10/28)
       { source: "/stormfront", destination: "/pricing", permanent: true },
