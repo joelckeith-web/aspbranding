@@ -6,7 +6,7 @@ dateModified: "2026-10-16"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -28,7 +28,7 @@ schema:
     - question: "Do you market commercial carpet cleaning?"
       answer: "Yes. Commercial pages and ads speak to facility buyers. They name the standards your crews work to, such as CRI 204 for commercial carpet maintenance and ANSI/IICRC S100 for cleaning procedures. Keeping commercial work in its own pages and campaigns lets you see what it books apart from residential jobs."
     - question: "Do you work with Housecall Pro?"
-      answer: "Yes. ASP is a Housecall Pro Affiliate. Carpet cleaning appears in Housecall Pro's industry menu. We set up reminders, win-back messages and review requests to trigger from HCP job events. Partner discounts are for new HCP accounts only, and full terms are shared during your growth audit."
+      answer: "Yes. ASP is an Official Housecall Pro Affiliate Partner. Carpet cleaning appears in Housecall Pro's industry menu. We set up reminders, win-back messages and review requests to trigger from HCP job events. Partner discounts are for new HCP accounts only, and full terms are shared during your growth audit."
     - question: "Who owns our customer list and accounts?"
       answer: "You do. Your customer list, website and domain, Business Profile and reviews, ad accounts and the follow-up automations we build all belong to your company. Ad spend goes directly from your accounts to Google and Meta, never through ASP, and we charge no handover or exit fee if you leave."
 status: "published"
@@ -128,7 +128,7 @@ Yes. Commercial pages and ads speak to facility buyers. They name the standards 
 
 ### Do you work with Housecall Pro?
 
-Yes. ASP is a Housecall Pro Affiliate. Carpet cleaning appears in Housecall Pro's industry menu. We set up reminders, win-back messages and review requests to trigger from HCP job events. Partner discounts are for new HCP accounts only, and full terms are shared during your growth audit.
+Yes. ASP is an Official Housecall Pro Affiliate Partner. Carpet cleaning appears in Housecall Pro's industry menu. We set up reminders, win-back messages and review requests to trigger from HCP job events. Partner discounts are for new HCP accounts only, and full terms are shared during your growth audit.
 
 ### Who owns our customer list and accounts?
 

@@ -6,7 +6,7 @@ dateModified: "2026-10-16"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -102,7 +102,7 @@ Meta plays a different role. Emergency work gets searched for at the moment it h
 
 Trace each lead from the first call to the booked job and the revenue it produced. Call tracking assigns a number to each source, forms capture campaign tags, and lead source is carried into your CRM wherever that CRM supports it. Our guide to [marketing attribution for home service businesses](/blog/marketing-attribution-home-service-businesses) shows how the pieces connect.
 
-ASP is a Housecall Pro Affiliate. If you run Housecall Pro, completed-job revenue can be sent back to Google Ads as offline conversions, so bidding learns from booked work.
+ASP is an Official Housecall Pro Affiliate Partner. If you run Housecall Pro, completed-job revenue can be sent back to Google Ads as offline conversions, so bidding learns from booked work.
 
 Everything built for you should stay yours. Your domain and site code, Business Profile and reviews, ad accounts and CRM data are registered to your company, and you pay the ad platforms yourself. The [What You Own](/what-you-own) page has the full list.
 

@@ -6,7 +6,7 @@ dateModified: "2026-12-02"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "tech-stack"
@@ -20,7 +20,7 @@ schema:
     - question: "What free tools does a home service business need?"
       answer: "Three things are genuinely free and worth setting up first: a fully optimized Google Business Profile to get found, Google Gemini as a free AI assistant, and the free ASP Marketing Budget Calculator to set your spend. Add a cheap professional layer with Google Workspace (around $7 a user per month) for business email and Calendar. For the operational core — scheduling, your CRM, invoicing, and payments — we recommend running all of it on one low-cost platform, Housecall Pro, instead of stitching free apps together."
     - question: "Should I use a free CRM or Housecall Pro?"
-      answer: "For a few weeks at the very start, a free CRM or even a spreadsheet is fine. But the moment you're booking real jobs, a standalone free CRM becomes a liability — it doesn't talk to your scheduling, your invoicing, or your payments, so you re-key the same customer into three places and lose track. Housecall Pro keeps the lead, the job, the invoice, and the payment in one system. That's why we recommend it over a free CRM that only does one piece. If you already run on Jobber, Service Fusion or HubSpot, you don't have to switch to track your marketing. ASP can build attribution from the marketing channel to the lead, the booked job and the revenue in Housecall Pro, Jobber, Service Fusion or HubSpot."
+      answer: "For a few weeks at the very start, a free CRM or even a spreadsheet is fine. But the moment you're booking real jobs, a standalone free CRM becomes a liability — it doesn't talk to your scheduling, your invoicing, or your payments, so you re-key the same customer into three places and lose track. Housecall Pro keeps the lead, the job, the invoice, and the payment in one system. That's why we recommend it over a free CRM that only does one piece. If you already run on Jobber, Service Fusion or HubSpot, you don't have to switch to track your marketing. ASP can build attribution from the marketing channel to the lead, the booked job and the revenue in Housecall Pro, Jobber, Service Fusion or HubSpot, as long as you hold your own active subscription."
     - question: "When should I start paying for software?"
       answer: "Pay when a free tool starts costing you a booked job or an hour you don't have. The usual triggers are hiring your first field tech (you now need real scheduling and dispatch from a platform like Housecall Pro), starting to spend real money on marketing (you need attribution, not guesswork), or catching yourself stitching three free tools together by hand every day. Until then, the free tools above are the smart choice."
     - question: "What is the best free tool to get more home service customers?"
@@ -36,7 +36,7 @@ readingTime: "9 min read"
 
 The smartest tool setup for a home service business is mostly free, with one low-cost platform doing the heavy lifting. The free part covers getting found, an AI assistant, and tracking your numbers. The low-cost part is running your operational core — scheduling, your CRM, invoicing, and payments — on a single platform instead of a pile of apps that don't talk to each other. This is the exact setup we hand to operators, organized by the job each tool does, plus an honest note on where to spend.
 
-This post is meant to give home service operators a straight answer, with every affiliate relationship disclosed where it comes up. It's the tooling layer underneath [our Growth System](/growth-system), built for the operator who wants to run lean without flying blind.
+This post is meant to give home service operators a straight answer, with our affiliate relationships (Housecall Pro and NiceJob) disclosed where they come up. It's the tooling layer underneath [our Growth System](/growth-system), built for the operator who wants to run lean without flying blind.
 
 A quick warning before the list. The real trap isn't spending too little on software — it's tool overload. Operators sign up for nine apps, connect none of them, and end up with their customer data scattered across a dozen logins. The fix is to keep the genuinely free tools where free works, and consolidate the core of your business onto one platform. Fewer tools, set up well and used every day, beat a big stack every time.
 
@@ -44,7 +44,7 @@ A quick warning before the list. The real trap isn't spending too little on soft
 
 Three rules. First, the tool has to be free or genuinely low-cost — no "free trial that bills you in 14 days" bait. Second, it has to be something home service pros use, not generic small-business advice that ignores how a trade business really runs. Third, no fluff and no pay-to-play placements.
 
-One disclosure up front: ASP is an Official Housecall Pro Affiliate Partner. It's the platform we recommend for the operational core of a home service business, and the link to it below is our affiliate link — if you sign up through it, we may earn a referral, at no extra cost to you. Any partner discount applies to new Housecall Pro accounts only. We recommend it because it keeps the lead, the job, the invoice, and the payment in one system, and that reason stands with or without the referral.
+One disclosure up front: ASP is an Official Housecall Pro Affiliate Partner. It's the platform we recommend for the operational core of a home service business, and the link to it below is our affiliate link — if you sign up through it, we may earn a referral, at no extra cost to you. Any partner discount applies to new Housecall Pro accounts only. We recommend it because it keeps the lead, the job, the invoice, and the payment in one system.
 
 **Key Takeaway:** Keep the free tools where free genuinely works. Consolidate the core of the business — scheduling, CRM, invoicing, payments — onto one low-cost platform instead of duct-taping five apps together.
 
@@ -99,7 +99,7 @@ Reviews are a ranking signal and a trust signal at once, and you can run a solid
 
 The tools are free; the discipline is what's rare. Build "ask for the review" into the end of every job, the way you'd build in cleaning up the work site. If you're on Housecall Pro, you can automate that post-job review request entirely. Our [local SEO playbook](/blog/local-seo-for-home-service-businesses) covers why review count, velocity, and keywords all move your rankings.
 
-If you finish a lot of jobs every week and the ask keeps slipping, automate it. Our preferred review-request tool for busy home service businesses is NiceJob, which automates the review request for you. It's a paid tool, not a free one, and it's the review tool we use inside [Local SEO Pro](/local-seo-pro). Disclosure: ASP is a NiceJob affiliate.
+If you finish a lot of jobs every week and the ask keeps slipping, automate it. Our preferred review-request tool for busy home service businesses is NiceJob, which automates the review request for you. It's the review tool we use inside [Local SEO Pro](/local-seo-pro). Disclosure: ASP is a NiceJob affiliate.
 
 **Key Takeaway:** A free Google review link plus a QR code plus a standing habit of asking beats any paid reputation tool a new operator could buy — and Housecall Pro can automate the ask once you're on it.
 
@@ -110,7 +110,7 @@ You can't run lean if you're guessing. Two free tools tell you whether your mark
 - **The ASP Marketing Budget Calculator** — we built this free tool for the single number most operators get wrong: how much to spend on marketing. Plug in your revenue and growth goal, and it tells you what to budget and how to split it across channels. [Run the free Marketing Budget Calculator](/marketing-budget-calculator) before you commit a dollar to ads or SEO.
 - **Google Analytics (GA4)** — free, and the standard way to see what your website traffic does once it lands. [Google's setup guide](https://support.google.com/analytics/answer/9304153) gets you started. Pair it with your budget number and you can see whether the spend is producing leads or just clicks.
 
-The tools only help if they're set up right. When a new client comes to ASP, the most common problem we find is no tracking at all. The next is ads that aren't talking to Google Ads or [Google Tag Manager](https://support.google.com/tagmanager/answer/6102821), Google's system for managing the tracking tags on a website, or that were never set up properly on the website. We also often find ads with outdated information or an inefficient setup, which usually means the cost is pretty high.
+The tools only help if they're set up right. When a new client comes to ASP, the problems we usually find are no tracking at all, and ads that aren't talking properly to Google Ads or [Google Tag Manager](https://support.google.com/tagmanager/answer/6102821), Google's system for managing the tracking tags on a website, or that were never set up properly on the website. We also often find ads with outdated information or an inefficient setup, which usually means the cost is pretty high.
 
 **Key Takeaway:** Free doesn't mean blind. The Marketing Budget Calculator sets the number, and Google Analytics shows what it's buying — together they keep a lean operation honest.
 
@@ -119,7 +119,7 @@ The tools only help if they're set up right. When a new client comes to ASP, the
 Once your core is on Housecall Pro and the free tools are working, here's the order we tell operators to open the wallet, and not a step before.
 
 - **A website that converts, not just exists.** A free profile gets you in the map pack, but past a certain point you need a real site that turns visitors into booked jobs. See [what makes a website convert for home service businesses](/blog/websites-that-convert-for-home-service-businesses), and how the site fits into [our Growth System](/growth-system). When ASP builds a new site, the first draft is usually ready for review within 10 to 14 days, and the site is ready to launch by about week 3, depending on how quickly the questionnaire comes back.
-- **You'd rather hand off local SEO.** Free local SEO tactics take steady time, and they only go so far on their own. Citations, service-area pages, and review velocity need to work together — not just a profile. [Local SEO Pro](/local-seo-pro) is our simpler entry point for handing that work to ASP.
+- **You'd rather hand off local SEO.** Free local SEO tactics take steady time, and they only go so far on their own. Citations, service-area pages, and review velocity need to work together — not just a profile. [Local SEO Pro](/local-seo-pro) is our simpler entry point for handing your local SEO to ASP.
 - **You're ready to buy demand.** When your free and organic channels are full and you want more volume, paid ads are the lever. Start with our guide to [PPC advertising for home service businesses](/blog/ppc-advertising-for-home-service-businesses) so you don't light money on fire. If you can't set aside at least $1,000 a month for ad spend, paid ads usually aren't the right first step. Start with the website and answer engine optimization (AEO) instead.
 - **You want the AI and automation layer.** Once the core runs on one platform, tools like CSR AI and automated follow-up start to pay off. Our guide to [the best tools for home service businesses](/blog/best-ai-tools-home-service-businesses-2025) covers what's worth adding and what to skip.
 
@@ -133,7 +133,7 @@ Three things are genuinely free and worth setting up first: a fully optimized Go
 
 ### Should I use a free CRM or Housecall Pro?
 
-For a few weeks at the very start, a free CRM or even a spreadsheet is fine. But the moment you're booking real jobs, a standalone free CRM becomes a liability — it doesn't talk to your scheduling, your invoicing, or your payments, so you re-key the same customer into three places and lose track. Housecall Pro keeps the lead, the job, the invoice, and the payment in one system. That's why we recommend it over a free CRM that only does one piece. If you already run on Jobber, Service Fusion or HubSpot, you don't have to switch to track your marketing. ASP can build attribution from the marketing channel to the lead, the booked job and the revenue in Housecall Pro, Jobber, Service Fusion or HubSpot.
+For a few weeks at the very start, a free CRM or even a spreadsheet is fine. But the moment you're booking real jobs, a standalone free CRM becomes a liability — it doesn't talk to your scheduling, your invoicing, or your payments, so you re-key the same customer into three places and lose track. Housecall Pro keeps the lead, the job, the invoice, and the payment in one system. That's why we recommend it over a free CRM that only does one piece. If you already run on Jobber, Service Fusion or HubSpot, you don't have to switch to track your marketing. ASP can build attribution from the marketing channel to the lead, the booked job and the revenue in Housecall Pro, Jobber, Service Fusion or HubSpot, as long as you hold your own active subscription.
 
 ### When should I start paying for software?
 

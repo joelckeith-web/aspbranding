@@ -6,7 +6,7 @@ dateModified: "2026-10-16"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -108,7 +108,7 @@ Clicks and calls are where a report starts, not where it ends. Following a lead 
 
 Recurring customers need one more rule. Credit the first job to the channel that won the customer, and count later visits as retention. That way renewals don't inflate the numbers for the channel that brought in the first job.
 
-ASP is a Housecall Pro Affiliate. If you run Housecall Pro, completed jobs and their revenue can be sent back to Google Ads as offline conversions, so bidding learns from booked work instead of raw leads. Everything we set up, from ad accounts to CRM data, stays in your name, as our [What You Own](/what-you-own) page lays out.
+ASP is an Official Housecall Pro Affiliate Partner. If you run Housecall Pro, completed jobs and their revenue can be sent back to Google Ads as offline conversions, so bidding learns from booked work instead of raw leads. Everything we set up, from ad accounts to CRM data, stays in your name, as our [What You Own](/what-you-own) page lays out.
 
 **Key Takeaway:** Judge every channel by booked jobs and revenue, and keep repeat visits separate from new customers.
 

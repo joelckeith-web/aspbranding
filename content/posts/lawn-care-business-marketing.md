@@ -6,7 +6,7 @@ dateModified: "2026-10-16"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -112,7 +112,7 @@ Clicks and calls are the start of the report, not the end. Call tracking tags ea
 
 Recurring customers need one more rule. Credit the first job to the channel that won the customer, and count every repeat visit after that as retention, not new acquisition. Mixing the two would let a season of mowing revenue inflate the numbers for whichever ad brought the customer in. Our [marketing attribution guide](/blog/marketing-attribution-home-service-businesses) walks through the full setup.
 
-ASP is a Housecall Pro Affiliate. With Housecall Pro, completed jobs and their revenue can be sent back to Google Ads as offline conversions. That way bidding learns from booked work instead of raw leads. Your website, Business Profile, ad accounts and CRM data are set up in your name, as our [What You Own](/what-you-own) page explains.
+ASP is an Official Housecall Pro Affiliate Partner. With Housecall Pro, completed jobs and their revenue can be sent back to Google Ads as offline conversions. That way bidding learns from booked work instead of raw leads. Your website, Business Profile, ad accounts and CRM data are set up in your name, as our [What You Own](/what-you-own) page explains.
 
 **Key Takeaway:** Count the first job as acquisition and every visit after it as retention, so recurring revenue tells the truth about each channel.
 

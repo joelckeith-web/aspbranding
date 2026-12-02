@@ -6,7 +6,7 @@ dateModified: "2026-11-23"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "seo"
@@ -140,7 +140,7 @@ The first three come from the fixes the first agency recommended, and the last o
 
 In 2026, Google kept adding ways for a homeowner to book or call a business from its results. At its [I/O event on May 19](https://blog.google/products-and-platforms/products/search/search-io-2026/), Google said it was expanding agentic booking in Search to local experiences and services. In Google's description, you share your criteria, and Search pulls together "the latest pricing and availability with direct links to finish booking through the provider of your choice." Google also said, "And for select categories like home repair, beauty or pet care, you can ask Google to call businesses on your behalf." Google said these features would roll out to everyone in the U.S. that summer.
 
-On November 4, 2026, a Google product leader posted on X that AI Mode now has direct links to research and book home services through partner platforms, as [reported by Search Engine Roundtable](https://www.seroundtable.com/google-ai-mode-home-services-booking-42459.html). The partners named were Angi, Thumbtack, Housecall Pro and Jobber, with ServiceTitan coming soon, and the announcement said the feature was available in the U.S. ASP is a Housecall Pro Affiliate. If you already use field service software, ask your provider whether your account can appear in AI Mode.
+On November 4, 2026, a Google product leader posted on X that AI Mode now has direct links to research and book home services through partner platforms, as [reported by Search Engine Roundtable](https://www.seroundtable.com/google-ai-mode-home-services-booking-42459.html). The partners named were Angi, Thumbtack, Housecall Pro and Jobber, with ServiceTitan coming soon, and the announcement said the feature was available in the U.S. ASP is an Official Housecall Pro Affiliate Partner. If you already use field service software, ask your provider whether your account can appear in AI Mode.
 
 Google Maps moved the same way. On November 16, 2026, [Google said](https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/), "Now, with new agentic capabilities, you can choose to have Ask Maps find beauty, pet care, auto and home repair appointments online and call local businesses for you." Google said appointment finding is launching first in the U.S.
 

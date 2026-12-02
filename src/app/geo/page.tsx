@@ -171,7 +171,7 @@ const FAQS = [
   {
     question: "Do you have case studies for GEO specifically?",
     answer:
-      "Not as a controlled AI-visibility study, and you should be skeptical of anyone claiming one this early — these systems don't publish the data that would make it provable. What we do have is a smaller check, written down. We built the service pages for an Austin outdoor living company. When we asked ChatGPT for a hardscaping company in Westlake Hills, it named them and linked one of those pages in all three checks we ran. The same company has had two website leads we can trace directly to ChatGPT, and we can show you the tracking. Beyond that, we have the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
+      "Not as a controlled AI-visibility study, and you should be skeptical of anyone claiming one this early — these systems don't publish the data that would make it provable. What we do have is a smaller check, written down. We built the service pages for an Austin outdoor living company. When we asked ChatGPT for a hardscaping company in Westlake Hills, it named them and linked one of those pages in all three checks we ran. That was one of seven Austin searches we checked. The same company has had two website leads we can trace directly to ChatGPT, and we can show you the tracking. Beyond that, we have the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
   },
   {
     question: "What does GEO cost?",

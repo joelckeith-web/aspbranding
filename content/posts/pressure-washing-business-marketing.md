@@ -6,7 +6,7 @@ dateModified: "2026-10-16"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -108,7 +108,7 @@ Report calls, forms, booked jobs and revenue by channel, not clicks alone. Track
 
 Repeat customers need their own rule. A homeowner who books a house wash every year was won once. Later visits count as retention instead of new acquisition, which keeps each channel's numbers honest. Our guide to [marketing attribution for home service businesses](/blog/marketing-attribution-home-service-businesses) explains the full setup.
 
-ASP is a Housecall Pro Affiliate. With Housecall Pro, a completed job and its revenue can go back to Google Ads as an offline conversion. That way bidding learns which searches produce paid work. Your website, Business Profile, ad accounts, call tracking and CRM data stay in your name, as our [What You Own](/what-you-own) page explains.
+ASP is an Official Housecall Pro Affiliate Partner. With Housecall Pro, a completed job and its revenue can go back to Google Ads as an offline conversion. That way bidding learns which searches produce paid work. Your website, Business Profile, ad accounts, call tracking and CRM data stay in your name, as our [What You Own](/what-you-own) page explains.
 
 **Key Takeaway:** Track to booked jobs, count yearly repeat washes as retention, and never let a softer conversion stand in for a real lead.
 

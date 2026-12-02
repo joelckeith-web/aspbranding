@@ -6,7 +6,7 @@ dateModified: "2026-12-02"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
-  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is a Housecall Pro Affiliate."
+  bio: "Joel Keith is a partner and CEO at ASP, a growth-systems marketing agency for home service operators. He is a marketing operator who has spent years inside home service companies, building and refining the systems ASP now runs for clients. ASP is an Official Housecall Pro Affiliate Partner."
   avatar: "/images/team/joel-keith.avif"
   website: "https://aspbranding.com"
 category: "business-growth"
@@ -34,7 +34,7 @@ contentPillar: "service-deep-dive"
 readingTime: "9 min read"
 ---
 
-The most useful electrician marketing ideas separate urgent calls from planned projects and measure both by booked jobs. Owners judge marketing the same way, by more leads, more jobs and more money rather than by conversion rates. Urgent calls come through search ads, Local Services Ads and the map pack. EV charger installs and commercial work are won with detailed service pages and clear proof of your license and experience.
+The most useful electrician marketing ideas separate urgent calls from planned projects and measure both by booked jobs. Owners at $1M to $2M in revenue judge marketing the same way, by more leads, more jobs and more money rather than by conversion rates. Urgent calls come through search ads, Local Services Ads and the map pack. EV charger installs and commercial work are won with detailed service pages and clear proof of your license and experience.
 
 This guide covers electrician marketing strategies for residential and commercial contractors, built on what BLS, the Department of Energy, the U.S. Fire Administration and Google have published. It also shows how ASP runs [electrician marketing](/industries/electrical) for contractors with crews to keep busy.
 
@@ -94,7 +94,7 @@ Judge electrician marketing in three steps: the call or form, the booked job and
 
 If you use Housecall Pro, booked revenue can be sent back to Google Ads so bidding learns from real jobs instead of raw leads. ASP is an Official Housecall Pro Affiliate Partner, and we build attribution from lead source to booked job and revenue in Housecall Pro, Jobber, Service Fusion and HubSpot. Answering fast decides whether a call becomes a booked job, and our [speed to lead guide](/blog/speed-to-lead-home-service-businesses) covers coverage on nights and weekends.
 
-At ASP, tracking goes in before any ads run. When a business comes to us, the most common problems are no tracking at all and ads that aren't connected properly to Google Ads, Tag Manager or the website. We fix the measuring first, so within 30 days of onboarding you can see where every digital lead came from. Word of mouth, walk-ins and offline referrals can't be traced, so they stay outside that count.
+At ASP, tracking goes in before any ads run. When a business comes to us, the most common problems are no tracking at all and ads that aren't connected properly to Google Ads, Tag Manager or the website. We fix the measuring first, so you can see where your digital leads come from. Word of mouth, walk-ins and offline referrals can't be traced, so they stay outside that count.
 
 Your website, Business Profile, ad accounts and CRM data should be set up in your name. Ad spend should go straight to the platforms and never be marked up. See our [What You Own page](/what-you-own) for the complete list. In ASP's packages, organic SEO is included from Foundation up, and paid media management is included from Growth up. ASP does not guarantee rankings, leads or revenue.
 
