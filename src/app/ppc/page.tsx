@@ -154,7 +154,7 @@ const STEPS = [
   {
     n: "03",
     title: "Your first ninety days",
-    body: "Once you sign, we connect to your ad platforms, set strategy and recommend changes, and the ads are ready to launch by week 3. Days 30 to 90 go to confirming tracking and refining the ads on tracked leads and sources.",
+    body: "Once you sign, we connect to your ad platforms, set strategy and recommend changes, and the ads are ready to launch by week 3. Days 30 to 60 go to confirming tracking and optimizing the ads; days 60 to 90 go to refining them on tracked leads and sources.",
   },
 ];
 
@@ -190,7 +190,7 @@ const FAQS = [
   {
     question: "How much should I budget for PPC?",
     answer:
-      "Work back from what a booked job is worth to you, not from a flat monthly figure. If your average ticket is a few hundred dollars, your allowable cost per job is small; at several thousand, you can spend far more and still come out ahead. Your ad spend is always yours, paid directly to Google or Meta, and separate from what you pay us. With less than about $1,000 a month for ad spend, paid ads probably aren't the right start; we'd usually begin with your website and AEO.",
+      "Work back from what a booked job is worth to you, not from a flat monthly figure. If your average ticket is a few hundred dollars, your allowable cost per job is small; at several thousand, you can spend far more and still come out ahead. Your ad spend is always yours, paid directly to Google or Meta, and separate from what you pay us. With less than $1,000 a month for ad spend, paid ads probably aren't the right start; we'd usually begin with your website and AEO.",
   },
   {
     question: "Local Services Ads vs. Google Search Ads — which comes first?",
@@ -408,7 +408,7 @@ export default function PpcPage() {
       <ExpandableDetails heading="More details about our PPC services">
         <h3 className="font-black text-2xl text-asp-black">What a Google Ads audit looks at</h3>
         <p className="mt-4 text-black/70 leading-relaxed">
-          Most accounts we take over aren&rsquo;t broken in an interesting way. Usually there&rsquo;s no tracking or data in one place, the ads aren&rsquo;t talking to Google Ads or Tag Manager properly, or they carry outdated information, so cost is usually high. We work from one standing audit method so nothing gets
+          Most accounts we take over aren&rsquo;t broken in an interesting way. Usually there&rsquo;s no tracking or data in one place, or the ads aren&rsquo;t talking to Google Ads or Tag Manager properly. When ads carry outdated information or are set up inefficiently, cost is usually high. We work from one standing audit method so nothing gets
           skipped, and you see the findings before we change a setting.
         </p>
 

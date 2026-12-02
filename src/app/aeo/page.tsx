@@ -133,7 +133,7 @@ const WORK = [
   },
   {
     label: "Reporting on citations and revenue",
-    body: "A monthly report with search clicks, top queries, top pages and terms ranking #1 on Google, plus visits referred by AI assistants. With an active Housecall Pro, Jobber, Service Fusion or HubSpot subscription, we tie leads to booked jobs.",
+    body: "A monthly report with search clicks, top queries, top pages and terms ranking #1 on Google, plus visits referred by AI assistants. If you use Housecall Pro, Jobber, Service Fusion or HubSpot on your own active subscription, we tie leads to booked jobs.",
   },
 ];
 
@@ -218,12 +218,12 @@ const FAQS = [
   {
     question: "What's the fastest way to start showing up in AI answers?",
     answer:
-      "Answer the questions you already get on the phone, in writing, on your own site. Then clean up your Google Business Profile and make your business name, address and phone match across the web, which is where our Local SEO work starts. The deeper work — clusters and technical cleanup — is slower and more durable.",
+      "Answer the questions you already get on the phone, in writing, on your own site. Then clean up your Google Business Profile, which is where our Local SEO work starts. The deeper work — clusters and technical cleanup — is slower and more durable.",
   },
   {
     question: "How do you measure AEO?",
     answer:
-      "By which questions you appear in, how often, and what it moves downstream. Our method tracks AI Overviews and AI Mode separately on a fixed list of the searches your buyers use, and we show you the misses as well as the wins. If you hold an active Housecall Pro, Jobber, Service Fusion or HubSpot subscription, we tie that to leads and booked jobs. You will not see Domain Authority in the report.",
+      "By which questions you appear in, how often, and what it moves downstream. Our method tracks AI Overviews and AI Mode separately on a fixed list of the searches your buyers use, and we show you the misses as well as the wins. If you use Housecall Pro, Jobber, Service Fusion or HubSpot on your own active subscription, we trace leads by source through to booked jobs. You will not see Domain Authority in the report.",
   },
   {
     question: "Do you do AEO for a specific trade — roofing, HVAC, electrical, or plumbing?",
@@ -415,7 +415,7 @@ export default function AeoPage() {
         <p className="mt-4 text-black/70 leading-relaxed">
           Google&rsquo;s AI features assemble answers from pages that are already indexed, already
           useful, and already trusted. That means there is no shortcut: a page that earns a citation
-          is a page that would have earned the ranking anyway. We build the work on Google&rsquo;s published guidance for its AI features, and we finalize and launch the SEO and AEO plan once tracking is confirmed, in days 30 to 60.
+          is a page that would have earned the ranking anyway. We build the work on Google&rsquo;s published guidance for its AI features, and in days 30 to 60 we confirm tracking and finalize and launch the SEO and AEO plan.
         </p>
 
         <ul className="mt-7 space-y-5">
@@ -524,7 +524,7 @@ export default function AeoPage() {
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="font-black text-3xl md:text-4xl leading-tight text-asp-black">
-              AEO results from real client work
+              Results from related SEO and local work
             </h2>
             <p className="mt-4 font-black text-asp-blue">
               45.22% search visibility · #1 on two head terms in 90 days · 13K+ Business Profile
@@ -557,7 +557,7 @@ export default function AeoPage() {
 
           <ScrollReveal>
             <p className="mt-8 max-w-6xl text-base text-black/55 leading-relaxed">
-              Neither result above is an AEO measurement, and we label them that way. Google&rsquo;s Search Console now shows which searches led to a site appearing in AI Overviews and AI Mode, so AI-answer visibility can be checked directly instead of guessed. Across
+              Neither result above is an AEO measurement, and we label them that way. Google&rsquo;s Search Console now shows groups of searches that led to a site appearing in AI Overviews and AI Mode, so visibility in Google&rsquo;s AI answers can be checked directly instead of guessed. Across
               the whole book of business — all services — 4&ndash;5&times; average ROAS, +25% average
               yearly attributed revenue, and 3&times; average lead volume in the first six months. A
               result somebody else got is not a forecast of yours. More detail on the{" "}

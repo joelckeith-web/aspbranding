@@ -143,7 +143,7 @@ const STEPS = [
   {
     n: "03",
     title: "Your first ninety days",
-    body: "Platform connections usually take 3 to 5 days, depending on scheduling. When local SEO is in your plan, Business Profile and citation cleanup finishes by week 4. Between days 30 and 60, we confirm tracking and launch the SEO and AEO plan.",
+    body: "Platform connections are usually done within the first 3 to 5 days, depending on scheduling. When local SEO is in your plan, Business Profile and citation cleanup finishes by week 4. Between days 30 and 60, we confirm tracking and launch the SEO and AEO plan.",
   },
 ];
 
@@ -209,12 +209,12 @@ const FAQS = [
   {
     question: "How do you measure whether SEO is working?",
     answer:
-      "Against booked revenue, with rankings and impressions as the leading indicators. Rankings and organic impressions tell you whether visibility is moving; clicks and leads tell you whether it's landing; booked jobs tell you whether it was worth doing. Where your CRM supports attribution, we wire lead source through to the job. You won't see Domain Authority in the report — DA and DR are third-party scores Google doesn't use.",
+      "Against booked revenue, with rankings and impressions as the leading indicators. Rankings and organic impressions tell you whether visibility is moving; clicks and leads tell you whether it's landing; booked jobs tell you whether it was worth doing. If you use Housecall Pro, Jobber, Service Fusion or HubSpot on your own active subscription, we wire lead source through to the job. You won't see Domain Authority in the report — DA and DR are third-party scores Google doesn't use.",
   },
   {
     question: "How is SEO priced?",
     answer:
-      "SEO isn't sold here as a standalone retainer with a rate card. The scope depends on what the audit finds — how much technical debt is in the way, how many service pages need building, and how deep the content has to go to compete in your market. That scope is what sets the number, and you see it before you commit to anything. Current options are on the pricing page. We usually say no when total marketing budget, fees and ad spend together, is under about $2,000 to $3,000 a month. With less than $1,000 a month for ad spend, the better start is a website and AEO.",
+      "SEO isn't sold here as a standalone retainer with a rate card. The scope depends on what the audit finds — how much technical debt is in the way, how many service pages need building, and how deep the content has to go to compete in your market. That scope is what sets the number, and you see it before you commit to anything. Current options are on the pricing page. We usually say no when total marketing budget, fees and ad spend together, is under about $2,000 to $3,000 a month. With less than $1,000 a month for ad spend, paid ads are probably not a fit, and we'd start with a website and AEO.",
   },
   {
     question: "Do you do SEO for a specific trade — roofing, HVAC, electrical, or plumbing?",
@@ -373,8 +373,7 @@ export default function SeoPage() {
           AI Overviews now sit above the results on a chunk of queries, and the old playbook of thin
           pages and bought links stopped paying long before that. What a winning page looks like has
           not changed: the most useful answer on the topic, from somebody who has done the work. Our
-          work runs off one internal SEO and AEO standard,
-          grounded in Google&rsquo;s published guidance for its AI features.
+          work is built on Google&rsquo;s published guidance for its AI features.
         </p>
 
         <ul className="mt-7 space-y-5">

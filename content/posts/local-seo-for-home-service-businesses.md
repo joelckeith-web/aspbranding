@@ -26,7 +26,7 @@ schema:
     - question: "What are NAP citations and why do they matter?"
       answer: "NAP stands for name, address, and phone. Citations are the listings of your NAP info across directories, data aggregators, and industry-specific sites — Yelp, Yellow Pages, Angi, BBB, trade associations, and so on. Google cross-checks your NAP across these citations to confirm you're a legitimate business at the address you claim. Inconsistencies — even small ones like 'Suite 100' versus 'Ste 100' — can drag your rankings. A clean citation profile is one of the cheapest local SEO wins available."
     - question: "How do reviews affect local SEO rankings?"
-      answer: "Reviews feed what Google calls prominence, meaning how well-known a business is. Google's own guidance says more reviews and positive ratings can help a business's local ranking, and that prominence is also based on how many reviews you have. A steady flow of new reviews keeps your profile current for the homeowners reading it. Replying to every review, including negative ones, matters too; Google notes that positive reviews and helpful replies can help a business stand out."
+      answer: "Reviews feed what Google calls prominence, meaning how well-known a business is. Google's own guidance says more reviews and positive ratings can help a business's local ranking, and that prominence is also based on how many reviews you have. A steady flow of new reviews keeps your profile current for the homeowners reading it. Replying to reviews matters too; Google notes that positive reviews and helpful replies can help a business stand out."
     - question: "Do I need a website for local SEO to work?"
       answer: "Yes, in almost every case. A linked website with LocalBusiness schema, service-area pages, and consistent NAP info corroborates the signals on your Google Business Profile and gives you a place to rank organically below the map pack. You can technically rank in the pack without a website, but in any competitive metro you'll be capped. The two surfaces work better together than either does alone."
     - question: "What's the difference between local SEO and regular SEO?"
@@ -54,7 +54,7 @@ Google decides who shows up by weighing three big factors: relevance (does your 
 
 Your Google Business Profile is the listing that shows up in the map pack and on Google Maps. It's the most valuable single piece of real estate in home service marketing because it includes the call button, the directions button, and the reviews — all in one tap on a homeowner's phone.
 
-Every field on the profile tells Google something. Your primary category (e.g., "HVAC contractor") shapes the searches you can show up for. Your service list tells Google which jobs you do. Your service area tells homeowners where you work. Google's own guidance says "businesses with complete and accurate info are more likely to show up in local search results," and it lists your hours, photos and videos among the details worth keeping current. A profile that gets filled out once and never touched again falls out of date. Keeping it complete and current, with fresh photos and regular posts, is ongoing work, not a one-time setup. [Google's own help documentation on Business Profile optimization](https://support.google.com/business/answer/7091) covers the field-by-field specifics.
+Every field on the profile tells Google something. Your primary category (e.g., "HVAC contractor") shapes the searches you can show up for. Your service list tells Google which jobs you do. Your service area tells homeowners where you work. Google's own guidance says "businesses with complete and accurate info are more likely to show up in local search results," and it lists your hours among the details to keep up to date and suggests adding photos and videos. A profile that gets filled out once and never touched again falls out of date. Keeping it complete and current is ongoing work, not a one-time setup. [Google's own help documentation on Business Profile optimization](https://support.google.com/business/answer/7091) covers the field-by-field specifics.
 
 ### 2. Citations and NAP consistency
 
@@ -137,7 +137,7 @@ NAP stands for name, address, phone. Citations are listings of your NAP across d
 
 ### How do reviews affect local SEO rankings?
 
-Google counts reviews as part of prominence: more reviews and positive ratings can help your local ranking. A steady flow of new reviews keeps the profile current, and helpful replies help you stand out to the homeowner reading it.
+Google counts reviews as part of prominence: more reviews and positive ratings can help your local ranking. A steady flow of new reviews keeps the profile current, and helpful replies can help you stand out to the homeowner reading it.
 
 ### Do I need a website for local SEO to work?
 
