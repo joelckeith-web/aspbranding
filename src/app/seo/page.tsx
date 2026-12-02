@@ -121,11 +121,11 @@ const WORK = [
   },
   {
     label: "Reporting against booked revenue",
-    body: "Rankings and impressions are leading indicators; where your CRM supports attribution, we wire lead source through to the job.",
+    body: "Rankings and impressions are leading indicators. If you use Housecall Pro, Jobber, Service Fusion or HubSpot on your own active subscription, we wire lead source through to the job.",
   },
   {
-    label: "A monthly review where you learn the system",
-    body: "We build it, then show you how to run it: what the numbers mean, what's next, and what you'd do without us.",
+    label: "A monthly report and review",
+    body: "Your report is locked on the 1st of each month: headline numbers against the previous period, top search queries and pages, and visits from AI assistants. We meet monthly to go over the numbers and next steps.",
   },
 ];
 
@@ -143,7 +143,7 @@ const STEPS = [
   {
     n: "03",
     title: "Your first ninety days",
-    body: "We clear whatever is blocking, then build against the highest-value gaps the audit found. You see what changed and what it moved.",
+    body: "Platform connections usually take 3 to 5 days, depending on scheduling. When local SEO is in your plan, Business Profile and citation cleanup finishes by week 4. Between days 30 and 60, we confirm tracking and launch the SEO and AEO plan.",
   },
 ];
 
@@ -189,12 +189,12 @@ const FAQS = [
   {
     question: "How is this different from Local SEO Pro?",
     answer:
-      "Local SEO Pro is the local side: Google Business Profile management, citation audits across 60+ directories on a 90-day cycle, a ranking heatmap from 50+ grid points a month, competitor intelligence, and local schema. For “near me” searches, the map pack or your Business Profile, that's the page you want. This page covers keyword strategy, service pages, content depth and technical SEO. Most clients need both, and they report together.",
+      "Local SEO Pro is the local side: Google Business Profile management, citation fixes for your name, address and phone across the web, a ranking heatmap, competitor intelligence, and local schema. For “near me” searches, the map pack or your Business Profile, that's the page you want. This page covers keyword strategy, service pages, content depth and technical SEO. Most clients need both, and they report together.",
   },
   {
     question: "Is SEO still worth it now that AI Overviews are changing search?",
     answer:
-      "Yes, and the work that wins there is the same work. AI answers are assembled from content that's already indexed, useful and trusted, so the levers are unchanged: first-hand experience, clear authorship and credentials, and a site that crawls cleanly. There's no separate file to publish and no markup that makes an AI cite you. What changed is measurement — some searches resolve without a click, so impressions and cited mentions matter alongside clicks.",
+      "Yes, and the work that wins there is the same work. AI answers are assembled from content that's already indexed, useful and trusted, so the levers are unchanged: first-hand experience, clear authorship and credentials, and a site that crawls cleanly. No file or piece of markup can guarantee that an AI cites you. What changed is measurement — some searches resolve without a click, so impressions and cited mentions matter alongside clicks.",
   },
   {
     question: "How long does SEO take to show results?",
@@ -214,7 +214,7 @@ const FAQS = [
   {
     question: "How is SEO priced?",
     answer:
-      "SEO isn't sold here as a standalone retainer with a rate card. The scope depends on what the audit finds — how much technical debt is in the way, how many service pages need building, and how deep the content has to go to compete in your market. That scope is what sets the number, and you see it before you commit to anything. Current options are on the pricing page.",
+      "SEO isn't sold here as a standalone retainer with a rate card. The scope depends on what the audit finds — how much technical debt is in the way, how many service pages need building, and how deep the content has to go to compete in your market. That scope is what sets the number, and you see it before you commit to anything. Current options are on the pricing page. We usually say no when total marketing budget, fees and ad spend together, is under about $2,000 to $3,000 a month. With less than $1,000 a month for ad spend, the better start is a website and AEO.",
   },
   {
     question: "Do you do SEO for a specific trade — roofing, HVAC, electrical, or plumbing?",
@@ -373,7 +373,7 @@ export default function SeoPage() {
           AI Overviews now sit above the results on a chunk of queries, and the old playbook of thin
           pages and bought links stopped paying long before that. What a winning page looks like has
           not changed: the most useful answer on the topic, from somebody who has done the work. Our
-          work runs off one internal standard, the ASP SEO &amp; AEO Content Guidelines v2.1,
+          work runs off one internal SEO and AEO standard,
           grounded in Google&rsquo;s published guidance for its AI features.
         </p>
 
@@ -432,7 +432,7 @@ export default function SeoPage() {
         <p className="mt-7 text-base leading-relaxed text-black/70">
           What we need from you is time for the interviews, access to your own accounts, and an
           honest answer on which services you want more of. You own every account, asset and report
-          from day one, and there&rsquo;s no exit fee. SEO isn&rsquo;t run as an isolated retainer
+          from day one, and there&rsquo;s no exit fee. If you leave, the handover starts at your 30-day notice, and you have everything by the day the contract ends. SEO isn&rsquo;t run as an isolated retainer
           here — organic sits inside{" "}
           <Link href="/growth-system" className="text-asp-blue underline underline-offset-4">
             the Growth System

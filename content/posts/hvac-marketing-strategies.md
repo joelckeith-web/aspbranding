@@ -2,7 +2,7 @@
 title: "HVAC Marketing: 9 Strategies for Heating and Cooling Companies"
 slug: "hvac-marketing-strategies"
 publishDate: "2026-10-16"
-dateModified: "2026-11-02"
+dateModified: "2026-12-02"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -22,7 +22,7 @@ schema:
     - question: "What are the best HVAC marketing strategies?"
       answer: "The best HVAC marketing strategies follow the heating and cooling seasons and are judged by booked jobs. Local Services Ads and Google Search Ads catch urgent repair calls, while a complete Business Profile, real service pages and steady Google reviews compete for map-pack calls and planned work. Meta keeps your name in front of replacement shoppers, and past-customer follow-up brings back homeowners who already know you. Call tracking shows which channel paid for itself."
     - question: "How do I get more Google reviews for my HVAC business?"
-      answer: "Ask every customer soon after the job is done, while the visit is fresh, and make it easy with a direct link to your Google review page. A review tool keeps the request going out after every job instead of only when someone remembers, and NiceJob is the tool ASP prefers for this. Reviews should come from real customers. Never offer incentives, set quotas or script what customers say, and answer the reviews that come in, including the critical ones."
+      answer: "Ask every customer soon after the job is done, while the visit is fresh, and make it easy with a direct link to your Google review page. A review tool keeps the request going out after every job instead of only when someone remembers. NiceJob is the tool ASP prefers for this. Disclosure: ASP is a NiceJob affiliate. Reviews should come from real customers. Never offer incentives, set quotas or script what customers say, and answer the reviews that come in, including the critical ones."
     - question: "When should an HVAC company run maintenance campaigns?"
       answer: "Run maintenance campaigns ahead of the spring and fall check-up windows. ENERGY STAR tells homeowners to have the cooling system checked in the spring and the heating system in the fall, because contractors get busy once summer and winter come. Tune-up pages and campaigns should be live before those windows open. During the summer and winter peaks, emergency repair terms can take more of the budget."
     - question: "Should HVAC companies spend more on marketing in summer?"
@@ -66,9 +66,13 @@ A homeowner whose system just quit wants a company they can call right away. Pai
 
 Local Services Ads are Google's pay-per-lead ads. Google [lists](https://support.google.com/localservices/answer/6224841?hl=en) "HVAC (heating or air conditioning)" among its US categories, though availability depends on your area. You pay for leads related to your business rather than for clicks. Each lead arrives as a phone call, a message request or a booking made through the ad. Google treats HVAC as an urgent category because people often call about time-sensitive problems like a broken heater in freezing weather. It also screens every business before ads run.
 
-Your bid is only part of where the ad shows. Google's [page on ad rankings](https://support.google.com/localservices/answer/7527305?hl=en) also weighs how likely your ad is to bring a lead and your profile quality. Profile quality covers your rating, number of reviews, response time, photos and completed verification checks. The same page warns that missed calls may hurt your responsiveness. Reviews should come from real customers and stay inside Google's review policies and the FTC's rule on fake reviews. Never offer incentives, set quotas or script what customers say. Google now calls its badge Google Verified, and Google says it will discontinue the money-back guarantee tied to the older badge, so your ads and site should not promise one.
+Your bid is only part of where the ad shows. Google's [page on ad rankings](https://support.google.com/localservices/answer/7527305?hl=en) also weighs how likely your ad is to bring a lead and your profile quality. Profile quality covers your rating, number of reviews, response time, photos and completed verification checks. The same page warns that missed calls may hurt your responsiveness. Reviews should come from real customers and stay inside Google's review policies and the FTC's rule on fake reviews. Never offer incentives, set quotas or script what customers say. Google now calls its badge [Google Verified](https://support.google.com/localservices/answer/16498018?hl=en), and Google says it will discontinue the money-back guarantee tied to the older badge, so your ads and site should not promise one.
+
+Cost per lead depends on your market, your bid and your profile. One ASP client, a $3M-plus Arizona HVAC company, paid $29.27 per lead from Local Services Ads. That figure is one company's result, not a promise for another market.
 
 Google Search Ads let you pick which services and areas to push. Repair, replacement and maintenance searches come from different buyers, so each one gets its own ad group. That split shows whether replacement clicks or repair clicks are paying for themselves. Our [HVAC advertising page](/ppc/hvac) covers the account setup in more detail.
+
+When ASP takes over a new client's ad accounts, we usually find the same few problems. There is no tracking, or no single place where the data comes together. The ads are not talking to Google Ads or Google Tag Manager properly, or they are not set up properly on the website. They also tend to carry outdated information or run inefficiently, so the cost is usually pretty high.
 
 **Key Takeaway:** Local Services Ads rank on reviews and responsiveness as well as bid, so an answered phone matters alongside the budget.
 
@@ -78,9 +82,9 @@ Paid ads go quiet when the budget runs out. Organic visibility takes months to m
 
 The map pack starts with your Google Business Profile. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) say a service-area business should keep one profile for its central office with a designated service area. A virtual office can't be listed unless it is staffed during business hours, so the other towns you cover get service-area pages on your website instead of extra profiles. Our [local SEO guide for home service businesses](/blog/local-seo-for-home-service-businesses) covers the profile in depth, and [Local SEO Pro](/local-seo-pro) is the service that manages it, including a monthly ranking heatmap.
 
-Your website carries the planned work. Choose which services get their own pages by search demand, what a booked job is worth to you and how strong the competing pages are. BLS projects HVAC mechanic and installer jobs to grow 11 percent from 2025 to 2035, partly because technicians will be needed to retrofit, upgrade or replace existing systems. Heat pumps can earn their own pages, depending on your market. EIA counted about 13 percent of US households heating with a heat pump as their main equipment in 2020, and the same units cool the house as well.
+Your website carries the planned work. Choose which services get their own pages by search demand, what a booked job is worth to you and how strong the competing pages are. BLS [projects](https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm) HVAC mechanic and installer jobs to grow 11 percent from 2025 to 2035, partly because technicians will be needed to retrofit, upgrade or replace existing systems. Heat pumps can earn their own pages, depending on your market. EIA [counted](https://www.eia.gov/energyexplained/use-of-energy/homes.php) about 13 percent of US households heating with a heat pump as their main equipment in 2020, and the same units cool the house as well.
 
-Fill those pages with what only your shop knows. That includes how your techs tell a simple repair from a failing system. It also includes what drives the price of an install in your market and what gets checked first on a service call. Those details come from interviews with you or a senior tech, and your license and credentials belong on the page beside them. Our [HVAC SEO services](/seo/hvac) page and the guide to [what ranks in HVAC SEO](/blog/hvac-seo) go further on the organic side.
+Fill those pages with what only your company knows. That includes how your techs tell a simple repair from a failing system. It also includes what drives the price of an install in your market and what gets checked first on a service call. Those details come from interviews with you or a senior tech, and your license and credentials belong on the page beside them. Our [HVAC SEO services](/seo/hvac) page and the guide to [what ranks in HVAC SEO](/blog/hvac-seo) go further on the organic side.
 
 **Key Takeaway:** Keep one Business Profile inside Google's rules, and give each high-value service a page built from details only your techs know.
 
@@ -90,7 +94,7 @@ Reviews feed two of the channels above. Google's ranking page for Local Services
 
 Make the review request a standard step at the end of every job, so it doesn't depend on someone in the office remembering. Send it soon after the work is done, while the visit is fresh, by text or email with a direct link to your Google review page. Ask every customer the same way, and answer the reviews that come in, including the critical ones, with a short reply a future customer can read.
 
-A review tool keeps that routine running without anyone having to remember it. NiceJob is the review tool ASP prefers for this. Review capture automation is also part of [Local SEO Pro](/local-seo-pro), along with Business Profile management and a monthly ranking report.
+A review tool keeps that routine running without anyone having to remember it. NiceJob is the review tool ASP prefers for this. Disclosure: ASP is a NiceJob affiliate. Review capture automation is also part of [Local SEO Pro](/local-seo-pro), along with Business Profile management and a monthly ranking report.
 
 Keep every request inside the rules covered in the Local Services Ads section. Reviews should come from real customers, and you should never offer incentives, set quotas or script what customers say. Your Business Profile and its reviews belong to your business, so keep yourself as the profile's primary owner. ASP works on Google reviews first, then Yelp, then the trade directories that show up as sources for your trade, as our post on [Neil Patel's AI SEO rules](/blog/neil-patel-ai-seo-rules) explains.
 
@@ -120,7 +124,7 @@ Paid budgets should follow the same curve. During heat waves and cold snaps, eme
 
 Meta won't reliably reach a homeowner in the middle of a no-heat emergency, because that person is searching, not scrolling. Its job in HVAC is to keep your name in front of people who read your replacement or heat pump page and left without calling. When they are ready to buy, you are the company they already know.
 
-Meta also helps with hiring. BLS projects about 40,600 openings a year, on average, for HVAC mechanics and installers over the 2025 to 2035 decade. The technicians you want are usually employed and not browsing job boards, and Meta can still reach them. Run recruiting on its own budget, kept apart from lead generation, so hiring spend is never read as lead-generation performance.
+Meta also helps with hiring. BLS [projects](https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm) about 40,600 openings a year, on average, for HVAC mechanics and installers over the 2025 to 2035 decade. The technicians you want are usually employed and not browsing job boards, and Meta can still reach them. Run recruiting on its own budget, kept apart from lead generation, so hiring spend is never read as lead-generation performance.
 
 **Key Takeaway:** Use Meta to bring back replacement shoppers and to reach working technicians, not to chase emergency calls.
 
@@ -152,17 +156,19 @@ Call tracking won't catch every call. A homeowner who sees your truck and then s
 
 A call count says little on its own. A tune-up call and a full system replacement can come from the same campaign and be worth very different amounts. Tag each call and form with its source, carry that source onto the job in your CRM where it supports attribution, and compare channels on cost per booked job. Our guide to [marketing attribution for home service businesses](/blog/marketing-attribution-home-service-businesses) shows how call tracking, forms and the ad platforms connect.
 
-For companies on Housecall Pro, booked revenue can be sent back to Google Ads as an offline conversion. Google can then bid toward the leads that become jobs, not only the ones that call. ASP is a Housecall Pro Affiliate and sets up that attribution for HVAC clients on the platform.
+ASP's monthly client report starts with the headline numbers: total ad spend, paid ad clicks, conversions (website form submissions plus phone calls), overall conversion rate, Google Ads conversion rate, organic conversion rate, cost per conversion and website users, each compared with the previous period. It also breaks out paid ads by platform and campaign, search clicks, top queries and top pages, Business Profile and social activity, and visits referred by AI assistants. We meet monthly to go over the numbers and next steps.
+
+For companies on Housecall Pro, booked revenue can be sent back to Google Ads as an offline conversion. Google can then bid toward the leads that become jobs, not only the ones that call. ASP is an Official Housecall Pro Affiliate Partner. We can build attribution from the marketing channel to the lead, the booked job and its revenue from Housecall Pro, Jobber, Service Fusion or HubSpot, as long as the client holds its own active subscription to that system.
 
 Tracking also shows where calls are slipping. When techs are working overtime in peak season, someone still has to answer the phone. Google's ranking page notes that message and booking leads can help on nights and weekends when you can't pick up. Our [speed to lead guide](/blog/speed-to-lead-home-service-businesses) covers call coverage in more depth.
 
-Ownership belongs in the same conversation. Your ad accounts, Business Profile, website and call tracking data should sit in your name, with ad spend paid straight to the platforms. Our [What You Own page](/what-you-own) lists each asset. With ASP, organic SEO is included from Foundation up, and paid media management is included from Growth up.
+Ownership belongs in the same conversation. Your ad accounts, Business Profile, website and call tracking data should sit in your name, with ad spend paid straight to the platforms. Our [What You Own page](/what-you-own) lists each asset. If you leave ASP, the handover takes about 30 days. It starts when you give your 30-day notice, and by the date the contract ends you have everything. With ASP, organic SEO is included from Foundation up, and paid media management is included from Growth up.
 
 **Key Takeaway:** Judge every channel by cost per booked job, and make sure the accounts and data behind that number belong to you.
 
 ## How Much to Budget for HVAC Marketing
 
-ASP's planning framework puts marketing at 5 to 7 percent of gross revenue to maintain your position, 8 to 10 percent for healthy growth and 11 to 15 percent to take market share, and our post on [soft HVAC demand and your marketing budget](/blog/hvac-demand-marketing-budget-2026) explains how to choose. Ad spend varies by market, and it is paid straight to the ad platforms from your own accounts rather than through any ASP fee. Our guide to [what HVAC marketing costs](/blog/hvac-marketing-cost) breaks down the pieces, and the [ASP Marketing Budget Calculator](/marketing-budget-calculator) turns your revenue, industry and market into a starting budget range.
+ASP's planning framework puts marketing at 5 to 7 percent of gross revenue to maintain your position, 8 to 10 percent for healthy growth and 11 to 15 percent to take market share, and our post on [soft HVAC demand and your marketing budget](/blog/hvac-demand-marketing-budget-2026) explains how to choose. ASP usually isn't a fit for a company that can't spend at least $2,000 to $3,000 a month on marketing in total, with management fees and ad spend included. With less than $1,000 a month for ad spend, paid advertising is probably not the place to start, and a website and AEO come first. Ad spend varies by market, and it is paid straight to the ad platforms from your own accounts rather than through any ASP fee. Our guide to [what HVAC marketing costs](/blog/hvac-marketing-cost) breaks down the pieces, and the [ASP Marketing Budget Calculator](/marketing-budget-calculator) turns your revenue, industry and market into a starting budget range.
 
 ## Sample HVAC Marketing Plan by Season
 
@@ -182,5 +188,7 @@ The table below shows one way an HVAC company could lay out its year. It is an e
 ## Where to Start With HVAC Marketing
 
 Start with the pieces that catch urgent calls. Those are a complete Business Profile, a phone that gets answered, tracking on every call and a review request after every job. Next, add Local Services Ads and search ads split by service, then build pages for your highest-value work and plan seasonal content one season ahead. Past-customer reminders and tracked offline marketing can follow once those basics are running.
+
+Here is how the first 90 days usually run when ASP takes on a new client. In the first 3 to 5 days, depending on scheduling, we connect to the platforms in the plan you signed. If you run ads, we audit them, set strategy and recommend changes, and a new website's first draft is ready for review within 10 to 14 days. By week 3, a new website and any ads are ready to launch, and Business Profile cleanup and fixes to your name, address and phone across the web finish by week 4. From day 30 to 60 we confirm tracking, optimize the ads and launch the SEO and AEO plan. From day 60 to 90 we refine the ads based on tracked leads and sources, and after day 90 the work shifts to growing SEO and AEO and running the ads more efficiently. One ASP client, a Washington HVAC company, had $84K in revenue from marketing in the first 90 days.
 
 If you want a second look at your current setup, [book a call with ASP](/contact).

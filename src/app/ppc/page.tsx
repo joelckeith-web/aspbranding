@@ -120,7 +120,7 @@ const WORK = [
   },
   {
     label: "Tracking before bidding",
-    body: "If the account optimizes toward the wrong event, every bid decision after that is built on it. Tracking gets fixed first, including lead source back to the job where your CRM supports it.",
+    body: "If the account optimizes toward the wrong event, every bid decision after that is built on it. Tracking gets fixed first, including lead source back to the job if you hold an active Housecall Pro, Jobber, Service Fusion or HubSpot subscription.",
   },
   {
     label: "Local Services Ads as its own channel",
@@ -135,8 +135,8 @@ const WORK = [
     body: "Retargeting the people who read a service page and didn't call, plus service-area recall. Cold Meta traffic asking for a service call rarely works for the trades.",
   },
   {
-    label: "A monthly review where you learn the account",
-    body: "What was spent, what it booked, what changed and why. We build it, then show you how to run it.",
+    label: "A monthly review of the numbers",
+    body: "A monthly report with ad spend, paid clicks, conversions (forms plus calls) and cost per conversion, each compared with the previous period. Then we meet to go over the numbers and next steps.",
   },
 ];
 
@@ -154,7 +154,7 @@ const STEPS = [
   {
     n: "03",
     title: "Your first ninety days",
-    body: "Tracking gets fixed, the obvious waste gets cut, and the structure gets rebuilt where it's blocking optimization. You see what changed and what it moved.",
+    body: "Once you sign, we connect to your ad platforms, set strategy and recommend changes, and the ads are ready to launch by week 3. Days 30 to 90 go to confirming tracking and refining the ads on tracked leads and sources.",
   },
 ];
 
@@ -190,7 +190,7 @@ const FAQS = [
   {
     question: "How much should I budget for PPC?",
     answer:
-      "Work back from what a booked job is worth to you, not from a flat monthly figure. If your average ticket is a few hundred dollars, your allowable cost per job is small; at several thousand, you can spend far more and still come out ahead. Your ad spend is always yours, paid directly to Google or Meta, and separate from what you pay us.",
+      "Work back from what a booked job is worth to you, not from a flat monthly figure. If your average ticket is a few hundred dollars, your allowable cost per job is small; at several thousand, you can spend far more and still come out ahead. Your ad spend is always yours, paid directly to Google or Meta, and separate from what you pay us. With less than about $1,000 a month for ad spend, paid ads probably aren't the right start; we'd usually begin with your website and AEO.",
   },
   {
     question: "Local Services Ads vs. Google Search Ads — which comes first?",
@@ -215,7 +215,7 @@ const FAQS = [
   {
     question: "Do you manage ChatGPT Ads too?",
     answer:
-      "Yes, as a separate service. ChatGPT Ads are a newer paid placement with their own format limits, eligibility rules and early auction pricing, so they're managed on their own terms rather than folded into a Google Ads retainer. Local services and trades are eligible. The details are on our ChatGPT Ads Management page.",
+      "Yes, as a separate service. ChatGPT Ads are a newer paid placement with their own format limits, eligibility rules and early auction pricing, so they're managed on their own terms rather than folded into a Google Ads retainer. Advertisers need approval, and some categories are restricted. The details are on our ChatGPT Ads Management page.",
   },
   {
     question: "SEO vs. PPC — which should I start with?",
@@ -408,9 +408,7 @@ export default function PpcPage() {
       <ExpandableDetails heading="More details about our PPC services">
         <h3 className="font-black text-2xl text-asp-black">What a Google Ads audit looks at</h3>
         <p className="mt-4 text-black/70 leading-relaxed">
-          Most accounts we take over aren&rsquo;t broken in an interesting way. The same handful of
-          settings are wrong, the search terms have never been read, and the conversion tracking
-          counts something nobody sells. We work from one standing audit method so nothing gets
+          Most accounts we take over aren&rsquo;t broken in an interesting way. Usually there&rsquo;s no tracking or data in one place, the ads aren&rsquo;t talking to Google Ads or Tag Manager properly, or they carry outdated information, so cost is usually high. We work from one standing audit method so nothing gets
           skipped, and you see the findings before we change a setting.
         </p>
 
@@ -456,7 +454,7 @@ export default function PpcPage() {
         <p className="mt-4 text-black/70 leading-relaxed">
           There&rsquo;s no single starting point. An account with six years of history and a tangle
           of paused campaigns needs different work than a clean build for a company that has never
-          run ads. The order of operations stays the same.
+          run ads. The order of operations stays the same. Adam Kendrick, our CFO and paid media lead, heads all paid media.
         </p>
 
         <div className="mt-7 grid gap-5 md:grid-cols-2">
@@ -479,7 +477,7 @@ export default function PpcPage() {
             Local SEO Pro
           </Link>{" "}
           does on the organic side. You own the ad accounts, the data and the reports from day one,
-          and there&rsquo;s no exit fee. Paid media isn&rsquo;t run in isolation here: it sits inside{" "}
+          and there&rsquo;s no exit fee. Contracts run at least six months, and most are 12. If you leave, the handover takes about 30 days, starting at your 30-day notice. Paid media isn&rsquo;t run in isolation here: it sits inside{" "}
           <Link href="/growth-system" className="text-asp-blue underline underline-offset-4">
             the Growth System
           </Link>{" "}
@@ -639,8 +637,7 @@ export default function PpcPage() {
               </Link>
             </div>
             <p className="mt-8 text-sm text-black/50">
-              Every ad account, asset, and report built in your name · No exit fees · We report
-              booked jobs and cost per job — not impressions.
+              Every ad account, asset, and report built in your name · No exit fees · Monthly reports on conversions and cost per conversion.
             </p>
           </ScrollReveal>
         </div>
