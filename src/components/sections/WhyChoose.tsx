@@ -15,7 +15,7 @@ const PROOFS = [
   },
   {
     title: "Operator-led.",
-    body: "Founded and led by a marketing operator who runs the same systems on his own businesses. Every play we run is one we've run on our own P&L first.",
+    body: "Led by a marketing operator who has spent years inside home service companies. Our leadership team owns a home service business, so every play we run is one we've run on our own P&L first.",
   },
 ];
 

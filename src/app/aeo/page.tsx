@@ -13,7 +13,7 @@ import { AeoPackageSection } from "@/components/sections/AeoPackage";
 
 const PAGE_TITLE = "Answer Engine Optimization Services for Home Service Businesses";
 const PAGE_DESCRIPTION =
-  "Answer Engine Optimization services for home service businesses. AEO is SEO done well — no llms.txt, no special schema, no separate AI layer to buy.";
+  "Answer Engine Optimization services for home service businesses. AEO is SEO done well — no special schema, no separate AI layer to buy.";
 const PAGE_URL = "https://www.aspbranding.com/aeo";
 
 export const metadata: Metadata = {
@@ -198,7 +198,7 @@ const FAQS = [
   {
     question: "Do I need llms.txt or special schema to appear in AI Overviews?",
     answer:
-      "No. Google's own guidance is that there are no new machine-readable files, AI text files, markup or Markdown required to appear in generative AI search, and no special schema that earns a citation. Schema belongs on a page for rich-result eligibility, which is a separate job. Any agency selling you an AI file as the way in is selling you a file.",
+      "No. Google's own guidance is that there are no new machine-readable files, AI text files, markup or Markdown required to appear in generative AI search, and no special schema that earns a citation. Schema belongs on a page for rich-result eligibility, which is a separate job. We put an llms.txt on every site we build. We don't sell it as the way in.",
   },
   {
     question: "How long does it take to show up in AI Overviews?",
@@ -442,8 +442,8 @@ export default function AeoPage() {
         </ul>
 
         <p className="mt-7 text-base leading-relaxed text-black/70">
-          We do not publish an llms.txt file as an AEO tactic, and we do not sell schema as a way
-          into AI answers. Google&rsquo;s own guidance says there are no new machine-readable files,
+          We do not sell an llms.txt file or schema as a way into AI answers. Every site we build
+          ships an llms.txt, and we treat it as good housekeeping, not a ranking lever. Google&rsquo;s own guidance says there are no new machine-readable files,
           markup or Markdown you need to appear in generative AI search, and no special schema that
           makes an engine cite you. Schema goes on the page for rich-result eligibility, which is a
           different job. The long version is in our{" "}
@@ -665,7 +665,7 @@ export default function AeoPage() {
               </Link>
             </div>
             <p className="mt-8 text-sm text-black/50">
-              Every account, asset, and report built in your name · No exit fees · No llms.txt
+              Every account, asset, and report built in your name · No exit fees · No AI-file
               tricks, no schema sold as an AI lever, no Domain Authority in the report.
             </p>
           </ScrollReveal>

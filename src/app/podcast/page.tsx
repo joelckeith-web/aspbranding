@@ -61,7 +61,7 @@ const TIERS = [
     name: "Podcast Domination",
     price: "$2,797",
     tagline: "Fully optimize and monetize your show.",
-    body: "For entrepreneurs, influencers, and brands who want every episode to work as a growth engine — clips, full production, growth coaching, and monetization strategy.",
+    body: "For entrepreneurs, influencers, and brands who want every episode to work as a growth channel — clips, full production, growth coaching, and monetization strategy.",
     highlights: [
       "40+ short-form clips per month across Reels, Shorts, TikTok, LinkedIn",
       "4 full-length episodes professionally edited each month (up to 90 min)",
@@ -108,7 +108,7 @@ const FAQS = [
   {
     question: "What kinds of creators is this built for?",
     answer:
-      "Business owners, professionals, and influencers who are running a show seriously — not people testing whether they'll post consistently. Most clients land in Tier 2 because they already have a cadence and want scale plus quality; Tier 3 is for operators treating their show as a growth engine.",
+      "Business owners, professionals, and influencers who are running a show seriously — not people testing whether they'll post consistently. Most clients land in Tier 2 because they already have a cadence and want scale plus quality; Tier 3 is for operators treating their show as a growth channel.",
   },
   {
     question: "Why limited availability?",

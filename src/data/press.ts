@@ -17,7 +17,7 @@ export const PRESS_RELEASE = {
 export const RANKING = {
   title: "Top Home Services Marketing Agencies 2026",
   source: "TopMarketingAgencies.com",
-  url: "https://topmarketingagencies.com/top-home-services-marketing-agencies/",
+  url: "https://topmarketingagencies.com/agencies/asp/",
 };
 
 export type PressOutlet = { name: string; href: string; logo?: string; logoClass?: string };

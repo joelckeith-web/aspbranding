@@ -30,8 +30,7 @@ export function ConsultationCTA() {
             <p className="text-white/70 leading-relaxed mb-8">
               Schedule your ASP Growth System&trade; assessment to discover which proven package
               will systematically break through your revenue ceiling. We&apos;ll analyze your
-              current position and recommend the exact system that&apos;s helped hundreds of
-              home service professionals and law firms scale past their barriers.
+              current position and recommend the system that fits where your business is now.
             </p>
             <Link
               href="/contact"

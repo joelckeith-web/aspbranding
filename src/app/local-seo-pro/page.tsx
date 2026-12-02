@@ -198,7 +198,7 @@ export default function LocalSeoProPage() {
               Marketing specialists backed by leaders who own trades-based businesses.
             </h2>
             <p className="text-white/80 text-lg leading-relaxed mb-5">
-              Our leadership team owns trades-based businesses. That&apos;s not a marketing claim — it&apos;s the reason every recommendation in Local SEO Pro actually fits the operational reality of a home service business. We know what a service call looks like, how HCP is really used, what a tech&apos;s week actually includes, and what a customer calling at 6pm on a Friday actually wants to see when they search.
+              Our leadership team owns a home service business. That&apos;s not a marketing claim — it&apos;s the reason every recommendation in Local SEO Pro actually fits the operational reality of a home service business. We know what a service call looks like, how HCP is really used, what a tech&apos;s week actually includes, and what a customer calling at 6pm on a Friday actually wants to see when they search.
             </p>
             <p className="text-white/60 leading-relaxed">
               AI gives our team leverage. Industry ownership gives them judgment. Together, that&apos;s the version of local SEO you&apos;re buying.

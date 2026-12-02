@@ -7,7 +7,7 @@ const TIERS = [
     name: "Foundation",
     price: "$2,500",
     period: "/ month",
-    tagline: "For businesses building their first real growth engine.",
+    tagline: "For businesses building their first real marketing system.",
     features: [
       "Monthly performance report",
       "Organic SEO (service pages, content, technical fixes)",

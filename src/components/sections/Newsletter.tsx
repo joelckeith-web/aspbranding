@@ -231,7 +231,7 @@ export function Newsletter({ source = "homepage-newsletter" }: { source?: string
                 )}
 
                 <p className="text-white/40 text-xs mt-5">
-                  Protected by reCAPTCHA. Growing by 4,000 readers a month. Unsubscribe anytime.
+                  Protected by reCAPTCHA. Growing by about 1,000 readers a month. Unsubscribe anytime.
                 </p>
               </div>
             </ScrollReveal>

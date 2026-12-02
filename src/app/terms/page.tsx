@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.aspbranding.com/terms" },
 };
 
-const LAST_UPDATED = "August 3, 2026";
+const LAST_UPDATED = "December 2, 2026";
 
 export default function TermsPage() {
   return (
@@ -87,7 +87,7 @@ export default function TermsPage() {
 
           <h3 className="font-bold text-lg text-asp-blue mt-8 mb-3">6.2 Term and cancellation</h3>
           <p className="text-gray-600 leading-relaxed mb-6">
-            The first ninety (90) days constitute the initial term. After day 90 the client may cancel at any time. A client who continues past day 90 may elect to lock their monthly rate for twelve (12) months with no increase; that rate lock carries a corresponding twelve-month term.
+            The first six (6) months constitute the initial term. After the initial term the client may cancel at any time. A client who continues past the initial term may elect to lock their monthly rate for twelve (12) months with no increase; that rate lock carries a corresponding twelve-month term.
           </p>
 
           <h3 className="font-bold text-lg text-asp-blue mt-8 mb-3">6.3 The 30-Day Clarity Guarantee</h3>
@@ -104,7 +104,7 @@ export default function TermsPage() {
             An active CRM is a condition of this offer. Where a client does not operate one at engagement start, ASP will provision one before the install begins; attribution cannot be evidenced without it.
           </p>
           <p className="text-gray-600 leading-relaxed mb-6">
-            Where the client has met its onboarding obligations and attribution is not live by day 30, the client&apos;s first month&apos;s fee is refunded and the client is released from the remainder of the initial 90-day term. The client retains all assets built to that point.
+            Where the client has met its onboarding obligations and attribution is not live by day 30, the client&apos;s first month&apos;s fee is refunded and the client is released from the remainder of the initial six-month term. The client retains all assets built to that point.
           </p>
 
           <h3 className="font-bold text-lg text-asp-blue mt-8 mb-3">6.4 Advertising spend</h3>

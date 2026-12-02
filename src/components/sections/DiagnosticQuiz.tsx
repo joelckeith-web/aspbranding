@@ -109,7 +109,7 @@ const TIERS: Record<string, Tier> = {
   foundation: {
     name: "Foundation",
     price: "$2,500 / month",
-    headline: "Start building your growth engine.",
+    headline: "Start building your marketing system.",
     body: "You're early in building the real marketing foundation. Foundation gets you on top of local SEO, GBP, and the reporting that proves what's working — plus the HCP attribution layer so every lead is traceable to revenue. Most operators at this stage add the website add-on too.",
     includes: [
       "Local SEO Pro + Google Business Profile",

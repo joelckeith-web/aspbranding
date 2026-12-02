@@ -197,7 +197,7 @@ export default function ContentCreationPage() {
               Written by people who know the industry from the inside.
             </h2>
             <p className="text-white/80 text-lg leading-relaxed mb-5">
-              Our leadership team owns trades-based businesses. That means the content we ship doesn&apos;t read like it came from an agency that&apos;s never met a technician. It reads like it came from someone who&apos;s dispatched a truck, quoted a job, and picked up a call at 9pm on a Sunday.
+              Our leadership team owns a home service business. That means the content we ship doesn&apos;t read like it came from an agency that&apos;s never met a technician. It reads like it came from someone who&apos;s dispatched a truck, quoted a job, and picked up a call at 9pm on a Sunday.
             </p>
             <p className="text-white/60 leading-relaxed">
               AI helps our specialists ship more. Industry ownership is why what ships is worth reading.

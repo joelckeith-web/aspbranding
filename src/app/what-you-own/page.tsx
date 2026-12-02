@@ -296,14 +296,14 @@ const REASONS = [
     n: "05",
     icon: "home" as BrandIconName,
     title: "Home-service know-how",
-    body: "ASP was built by an operator and is run by operators, and our leadership team owns trades-based businesses. We work across HVAC, plumbing, roofing, electrical and the other home service trades, so the work fits how your jobs get sold, booked and done.",
+    body: "ASP was built by an operator and is run by operators, and our leadership team owns a home service business. We work across HVAC, plumbing, roofing, electrical and the other home service trades, so the work fits how your jobs get sold, booked and done.",
   },
 ];
 
 const LEAVING = [
   {
     label: "What we do when you leave",
-    intro: "Within 14 days of your notice:",
+    intro: "Starting the day you give your 30-day notice, and finished by the day your contract ends:",
     items: [
       "We hand over any logins we hold and confirm every account is in your name.",
       "We send you your content and creative files.",
@@ -333,7 +333,7 @@ const FAQS = [
   {
     question: "How long does the handover take?",
     answer:
-      "Within 14 days of your notice. Most accounts are in your name from day one, so there's little to transfer. We hand over the logins we hold, send your files and remove our access, with no fees.",
+      "About 30 days. The handover starts the day you give your 30-day notice, and you have everything by the date your contract ends. Most accounts are in your name from day one, so there's little to transfer. We hand over the logins we hold, send your files and remove our access, with no fees.",
   },
   {
     question: "Do I own my website if ASP builds it?",
