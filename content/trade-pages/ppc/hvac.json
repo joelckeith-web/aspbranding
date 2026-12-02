@@ -5,7 +5,7 @@
   "status": "published",
   "metaTitle": "HVAC Advertising and PPC: Google Ads, LSA and Meta",
   "metaDescription": "HVAC advertising and PPC from ASP: Google Search Ads split by repair and replacement, Local Services Ads, Meta retargeting and budgets that follow the season.",
-  "dateModified": "2026-11-02",
+  "dateModified": "2026-12-02",
   "hero": {
     "eyebrow": "HVAC advertising",
     "h1": "HVAC PPC and Advertising Judged by Booked Jobs",
@@ -25,13 +25,13 @@
       },
       {
         "title": "Spend tied to job value",
-        "body": "The right budget starts from what a booked job is worth to you. Ad spend goes straight to Google or Meta, separate from what you pay ASP."
+        "body": "The right budget starts from what a booked job is worth to you. Ad spend goes straight to Google or Meta, separate from what you pay ASP, and ASP never collects, holds, pays out or marks up your ad spend."
       }
     ]
   },
   "services": {
     "heading": "What we run in your HVAC ad accounts",
-    "intro": "Three paid channels carry most home service ad spend. We run all three for HVAC and judge each on cost per booked job.",
+    "intro": "Three paid channels carry most home service ad spend. We run all three for HVAC, led by Adam Kendrick, ASP's CFO and paid media lead, and judge each on cost per booked job.",
     "cards": [
       {
         "title": "Google Search Ads",
@@ -49,12 +49,12 @@
       },
       {
         "title": "Results from HVAC clients",
-        "body": "One HVAC company grew revenue 33% in its first 90 days with a new site, Google Ads and LSA. Another broke through the $3M revenue barrier.",
+        "body": "A Washington HVAC company saw $84K in revenue from marketing in its first 90 days. An Arizona HVAC company paid $29.27 per Local Services Ads lead and broke through the $3M revenue barrier.",
         "href": "/case-studies"
       },
       {
         "title": "Call and booked-job tracking",
-        "body": "Calls are tracked by source and forms carry campaign tags. On Housecall Pro, booked revenue can go back to Google Ads as an offline conversion.",
+        "body": "Tracking is live before ads run. Calls are tracked by source, forms carry campaign tags, and leads can be traced to booked jobs and revenue in Housecall Pro, Jobber, Service Fusion or HubSpot. On Housecall Pro, booked revenue can go back to Google Ads as an offline conversion.",
         "href": "/blog/marketing-attribution-home-service-businesses"
       }
     ]
@@ -64,7 +64,7 @@
     "steps": [
       {
         "title": "Audit the account",
-        "body": "Settings, search terms, geography and conversion tracking get reviewed first. You see the findings and priorities before spend changes."
+        "body": "Settings, search terms, geography and conversion tracking get reviewed first. In new accounts we often find no real tracking, ads that aren't connected properly to Google Ads or Tag Manager, and outdated or inefficient ads that keep costs high. You see the findings and priorities before spend changes."
       },
       {
         "title": "Set clean defaults",
@@ -72,18 +72,18 @@
       },
       {
         "title": "Prove, then test",
-        "body": "Search and Local Services Ads are proven first. Performance Max is tested later, with clean conversion data and branded search excluded."
+        "body": "Search and Local Services Ads are proven first. The bigger ad refinements come between days 60 and 90, based on tracked leads and sources. Performance Max is tested later, with clean conversion data and branded search excluded."
       },
       {
         "title": "Review every month",
-        "body": "Each month we go through spend by channel, booked jobs and what we change next."
+        "body": "Each month we meet to go over spend by channel, booked jobs and what we change next. Your report shows ad spend, clicks, conversions from forms and calls, and cost per conversion, each compared with the period before."
       }
     ]
   },
   "caseStudySlug": "hvac-90-days",
   "pricing": {
     "heading": "Packages that include HVAC ad management",
-    "subhead": "Paid media management for Google Ads, Meta and LSA is included from Growth up. Ad spend is separate and goes straight to the platforms."
+    "subhead": "Paid media management for Google Ads, Meta and LSA is included from Growth up. It fits HVAC companies doing about $65K or more a month, with a three- to five-person team and an owner who is still hands-on. Ad spend is separate and goes straight to the platforms."
   },
   "faqs": [
     {
@@ -92,7 +92,7 @@
     },
     {
       "question": "How much should an HVAC company spend on Google Ads and Local Services Ads?",
-      "answer": "There's no single right number. Start from what a booked job is worth to you and how competitive your market is. Local Services Ads charge per lead, and Google says the bids of similar local businesses determine how much each lead is worth. Search budgets should rise and fall with the heating and cooling seasons, and either way the spend goes straight to Google from your own account."
+      "answer": "There's no single right number. Start from what a booked job is worth to you and how competitive your market is. Local Services Ads charge per lead, and Google says the bids of similar local businesses determine how much each lead is worth. Search budgets should rise and fall with the heating and cooling seasons, and either way the spend goes straight to Google from your own account. If you have less than about $1,000 a month for ad spend, we'd usually start with your website and AEO instead of paid ads."
     },
     {
       "question": "Why do missed calls matter for LSA?",

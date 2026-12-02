@@ -101,7 +101,7 @@ const SIGNALS = [
   },
   {
     label: "Citation breadth",
-    body: "Being present and correct across the directories and data aggregators that feed everything downstream. Local SEO Pro checks 60+ of them on a 90-day cadence.",
+    body: "Being present and correct across the directories and data aggregators that feed everything downstream. As part of Local SEO Pro, we fix your name, address and phone across them.",
   },
   {
     label: "A site that answers the actual question",
@@ -171,7 +171,7 @@ const FAQS = [
   {
     question: "Do you have case studies for GEO specifically?",
     answer:
-      "Not as a controlled AI-visibility study, and you should be sceptical of anyone claiming one this early — these systems don't publish the data that would make it provable. What we do have is the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
+      "Not as a controlled AI-visibility study, and you should be skeptical of anyone claiming one this early — these systems don't publish the data that would make it provable. What we do have is a smaller check, written down. We built the service pages for an Austin outdoor living company. When we asked ChatGPT for a hardscaping company in Westlake Hills, it named them and linked one of those pages in all three checks we ran. The same company has had two website leads we can trace directly to ChatGPT, and we can show you the tracking. Beyond that, we have the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
   },
   {
     question: "What does GEO cost?",
@@ -385,9 +385,10 @@ export default function GeoPage() {
         </ul>
 
         <p className="mt-7 text-base leading-relaxed text-black/70">
-          That list is deliberately unremarkable. If someone is selling you an AI-specific file, a
-          special markup, or a phrase to bury in your page for the machines, they are selling
-          something we don&rsquo;t. The same standard is covered in our{" "}
+          That list is deliberately unremarkable. No file, markup or phrase earns a mention by
+          itself, and Google says its Search doesn&rsquo;t use AI text files such as llms.txt.
+          Every site we build still ships one, a short guide to the site for AI tools, because we
+          think chat assistants use it. The same standard is covered in our{" "}
           <Link
             href="/blog/ai-optimization-aeo-home-service-businesses-2025"
             className="text-asp-blue underline underline-offset-4"
@@ -413,6 +414,8 @@ export default function GeoPage() {
           </Link>{" "}
           already feeds. Calling it GEO names a reason to do it well, not a new invoice line. If you
           are already a client, the honest answer is that you are already paying for most of this.
+          For a new Local SEO Pro client, the work starts with a Business Profile cleanup and fixes
+          to your name, address and phone listings across the web.
         </p>
         <p className="mt-4 text-black/70 leading-relaxed">
           Google&rsquo;s own answer surfaces are a different discipline, covered on our{" "}
@@ -464,7 +467,7 @@ export default function GeoPage() {
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 SEO and paid results
               </Link>{" "}
-              are real and published; we just don&rsquo;t relabel them as AI wins.
+              are published, and we don&rsquo;t relabel them as AI wins.
             </p>
           </ScrollReveal>
 
@@ -474,10 +477,10 @@ export default function GeoPage() {
                 <h3 className="font-black text-lg text-asp-black">What we can measure today</h3>
                 <p className="mt-3 text-base leading-relaxed text-black/70">
                   Your Business Profile data and its insights. Your review count and how recent the
-                  reviews are. Your citation accuracy across 60+ directories. Your organic rankings
-                  and impressions in Search Console. We also run internal tooling that tracks
-                  Google AI Overview appearances, which covers Google&rsquo;s answer surfaces rather
-                  than the chat assistants this page is about.
+                  reviews are. Whether your name, address and phone match across your listings. Your
+                  organic rankings and impressions in Search Console. Your monthly report also counts
+                  visits to your site that came from AI assistants, which shows when an assistant sent
+                  someone, not how often it named you.
                 </p>
               </div>
               <div className="rounded-[var(--radius-asp-2xl)] border border-gray-200 bg-white p-7 shadow-asp-md">
