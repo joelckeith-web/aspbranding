@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 514" role="img" aria-labelledby="t d" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<title id="t">ASP&#x27;s usual first 90 days with a new client</title><desc id="d">Timeline of ASP&#x27;s usual first 90 days: fit call and contract, then access and audits, launch-ready by week 3, tracking confirmed by day 60, ad refinement from tracked leads by day 90.</desc>
+<rect width="1000" height="514" fill="#ffffff"/>
+<text x="30" y="44" font-size="21" fill="#002366" font-weight="700">ASP&#x27;s usual first 90 days with a new client</text>
+<text x="30" y="70" font-size="13" fill="#4b5563">What happens, in order, from the fit call to day 90 and after.</text>
+<rect x="30.0" y="96" width="178.4" height="356" rx="10" fill="#f5f7fb" stroke="#d1d5db"/>
+<rect x="30.0" y="96" width="178.4" height="34" rx="10" fill="#002366"/><rect x="30.0" y="116" width="178.4" height="14" fill="#002366"/>
+<text x="119.2" y="119" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Before you sign</text>
+<circle cx="44.0" cy="150" r="2.6" fill="#6d28d9"/>
+<text x="54.0" y="154" font-size="12" fill="#1f2937">Discovery call (fit</text>
+<text x="54.0" y="170" font-size="12" fill="#1f2937">check)</text>
+<circle cx="44.0" cy="190" r="2.6" fill="#6d28d9"/>
+<text x="54.0" y="194" font-size="12" fill="#1f2937">Contract and payment</text>
+<text x="54.0" y="210" font-size="12" fill="#1f2937">authorization</text>
+<path d="M209.4 108 l10 5 l-10 5 z" fill="#9ca3af"/>
+<rect x="220.4" y="96" width="178.4" height="356" rx="10" fill="#f5f7fb" stroke="#d1d5db"/>
+<rect x="220.4" y="96" width="178.4" height="34" rx="10" fill="#002366"/><rect x="220.4" y="116" width="178.4" height="14" fill="#002366"/>
+<text x="309.6" y="119" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Days 1–30</text>
+<circle cx="234.4" cy="150" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="154" font-size="12" fill="#1f2937">Onboarding call, 30–60</text>
+<text x="244.4" y="170" font-size="12" fill="#1f2937">min</text>
+<circle cx="234.4" cy="190" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="194" font-size="12" fill="#1f2937">Platform access, usually</text>
+<text x="244.4" y="210" font-size="12" fill="#1f2937">3–5 days</text>
+<circle cx="234.4" cy="230" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="234" font-size="12" fill="#1f2937">New site first draft,</text>
+<text x="244.4" y="250" font-size="12" fill="#1f2937">10–14 days</text>
+<circle cx="234.4" cy="270" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="274" font-size="12" fill="#1f2937">Ad platform audit and</text>
+<text x="244.4" y="290" font-size="12" fill="#1f2937">strategy</text>
+<circle cx="234.4" cy="310" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="314" font-size="12" fill="#1f2937">Ad tracking installed</text>
+<circle cx="234.4" cy="334" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="338" font-size="12" fill="#1f2937">Website and ads ready to</text>
+<text x="244.4" y="354" font-size="12" fill="#1f2937">launch: week 3</text>
+<circle cx="234.4" cy="374" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="378" font-size="12" fill="#1f2937">Social drafted, if</text>
+<text x="244.4" y="394" font-size="12" fill="#1f2937">included</text>
+<circle cx="234.4" cy="414" r="2.6" fill="#6d28d9"/>
+<text x="244.4" y="418" font-size="12" fill="#1f2937">GBP cleanup and citation</text>
+<text x="244.4" y="434" font-size="12" fill="#1f2937">fixes done: week 4</text>
+<path d="M399.8 108 l10 5 l-10 5 z" fill="#9ca3af"/>
+<rect x="410.8" y="96" width="178.4" height="356" rx="10" fill="#f5f7fb" stroke="#d1d5db"/>
+<rect x="410.8" y="96" width="178.4" height="34" rx="10" fill="#002366"/><rect x="410.8" y="116" width="178.4" height="14" fill="#002366"/>
+<text x="500.0" y="119" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Days 30–60</text>
+<circle cx="424.8" cy="150" r="2.6" fill="#6d28d9"/>
+<text x="434.8" y="154" font-size="12" fill="#1f2937">Tracking confirmed</text>
+<circle cx="424.8" cy="174" r="2.6" fill="#6d28d9"/>
+<text x="434.8" y="178" font-size="12" fill="#1f2937">Ad optimizations</text>
+<circle cx="424.8" cy="198" r="2.6" fill="#6d28d9"/>
+<text x="434.8" y="202" font-size="12" fill="#1f2937">SEO and AEO plan</text>
+<text x="434.8" y="218" font-size="12" fill="#1f2937">finalized and launched</text>
+<path d="M590.2 108 l10 5 l-10 5 z" fill="#9ca3af"/>
+<rect x="601.2" y="96" width="178.4" height="356" rx="10" fill="#f5f7fb" stroke="#d1d5db"/>
+<rect x="601.2" y="96" width="178.4" height="34" rx="10" fill="#002366"/><rect x="601.2" y="116" width="178.4" height="14" fill="#002366"/>
+<text x="690.4" y="119" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Days 60–90</text>
+<circle cx="615.2" cy="150" r="2.6" fill="#6d28d9"/>
+<text x="625.2" y="154" font-size="12" fill="#1f2937">Ad refinement from</text>
+<text x="625.2" y="170" font-size="12" fill="#1f2937">tracked leads and sources</text>
+<path d="M780.6 108 l10 5 l-10 5 z" fill="#9ca3af"/>
+<rect x="791.6" y="96" width="178.4" height="356" rx="10" fill="#f5f7fb" stroke="#d1d5db"/>
+<rect x="791.6" y="96" width="178.4" height="34" rx="10" fill="#002366"/><rect x="791.6" y="116" width="178.4" height="14" fill="#002366"/>
+<text x="880.8" y="119" font-size="13.5" fill="#ffffff" font-weight="700" text-anchor="middle">Day 90 on</text>
+<circle cx="805.6" cy="150" r="2.6" fill="#6d28d9"/>
+<text x="815.6" y="154" font-size="12" fill="#1f2937">Keep growing SEO and AEO</text>
+<circle cx="805.6" cy="174" r="2.6" fill="#6d28d9"/>
+<text x="815.6" y="178" font-size="12" fill="#1f2937">More efficient</text>
+<text x="815.6" y="194" font-size="12" fill="#1f2937">advertising</text>
+<text x="30" y="478" font-size="11.5" fill="#4b5563">Usual sequence. Timing depends on scheduling and how fast the questionnaire comes back. Not a promise of results.</text>
+</svg>
