@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 711" role="img" aria-labelledby="t d" font-family="Poppins, 'Segoe UI', Arial, sans-serif">
+<title id="t">What&#x27;s in our monthly report</title><desc id="d">Diagram of ASP&#x27;s monthly report: headline numbers compared with the previous period, then paid ads, search, local, social and AI visits.</desc>
+<rect width="900" height="711" fill="#ffffff"/>
+<text x="30" y="44" font-size="21" fill="#002366" font-weight="700">What&#x27;s in our monthly report</text>
+<text x="30" y="70" font-size="13" fill="#4b5563">The sections of ASP&#x27;s monthly report, from headline numbers to the monthly meeting.</text>
+<rect x="30" y="96" width="840" height="110" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="96" width="8" height="110" rx="4" fill="#002366"/>
+<text x="54" y="121" font-size="14.5" fill="#002366" font-weight="700">Headline numbers</text>
+<text x="54" y="142" font-size="12.5" fill="#1f2937">Total ad spend · Paid ad clicks · Conversions (form</text>
+<text x="54" y="159" font-size="12.5" fill="#1f2937">submissions + phone calls) · Overall conversion rate · Google</text>
+<text x="54" y="176" font-size="12.5" fill="#1f2937">Ads conversion rate · Organic conversion rate · Cost per</text>
+<text x="54" y="193" font-size="12.5" fill="#1f2937">conversion · Website users</text>
+<rect x="616.2" y="108" width="241.79999999999998" height="24" rx="12" fill="#ede9fe"/><text x="737.1" y="124.5" font-size="11.5" fill="#6d28d9" font-weight="700" text-anchor="middle">Compared with the previous period</text>
+<rect x="30" y="216" width="840" height="59" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="216" width="8" height="59" rx="4" fill="#002366"/>
+<text x="54" y="241" font-size="14.5" fill="#002366" font-weight="700">Paid ads</text>
+<text x="54" y="262" font-size="12.5" fill="#1f2937">By platform, with campaign detail</text>
+<rect x="30" y="285" width="840" height="59" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="285" width="8" height="59" rx="4" fill="#002366"/>
+<text x="54" y="310" font-size="14.5" fill="#002366" font-weight="700">Search</text>
+<text x="54" y="331" font-size="12.5" fill="#1f2937">Clicks · Top queries · Top pages · Search terms ranking #1 on Google</text>
+<rect x="30" y="354" width="840" height="59" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="354" width="8" height="59" rx="4" fill="#002366"/>
+<text x="54" y="379" font-size="14.5" fill="#002366" font-weight="700">Local</text>
+<text x="54" y="400" font-size="12.5" fill="#1f2937">Google Business Profile</text>
+<rect x="30" y="423" width="840" height="59" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="423" width="8" height="59" rx="4" fill="#002366"/>
+<text x="54" y="448" font-size="14.5" fill="#002366" font-weight="700">Social</text>
+<text x="54" y="469" font-size="12.5" fill="#1f2937">Followers · Impressions · Engagements · Posts published</text>
+<rect x="30" y="492" width="840" height="59" rx="10" fill="#f5f7fb" stroke="#d1d5db"/><rect x="30" y="492" width="8" height="59" rx="4" fill="#002366"/>
+<text x="54" y="517" font-size="14.5" fill="#002366" font-weight="700">AI assistants</text>
+<text x="54" y="538" font-size="12.5" fill="#1f2937">Visits referred by AI assistants</text>
+<rect x="695.4" y="504" width="162.6" height="24" rx="12" fill="#ede9fe"/><text x="776.7" y="520.5" font-size="11.5" fill="#6d28d9" font-weight="700" text-anchor="middle">Listed, no comparison</text>
+<rect x="30" y="565" width="840" height="40" rx="10" fill="#002366" stroke="#002366"/>
+<text x="450.0" y="589.5" font-size="13" fill="#ffffff" font-weight="700" text-anchor="middle">Freezes on the 1st of the month as a branded PDF</text>
+<line x1="450" y1="605" x2="450" y2="633" stroke="#9ca3af" stroke-width="2"/>
+<path d="M445 625 L450 633 L455 625 z" fill="#9ca3af"/>
+<rect x="250" y="633" width="400" height="42" rx="10" fill="#eef2ff" stroke="#c7d2fe"/>
+<text x="450.0" y="658.5" font-size="13" fill="#1f2937" font-weight="700" text-anchor="middle">Monthly meeting: the numbers and next steps</text>
+<text x="30" y="699" font-size="11.5" fill="#4b5563">Report structure, not real client data.</text>
+</svg>
