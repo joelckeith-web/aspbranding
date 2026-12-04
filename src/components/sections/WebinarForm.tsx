@@ -90,12 +90,8 @@ export function WebinarForm({
     if (fbp) payload.fbp = fbp;
     if (fbc) payload.fbc = fbc;
 
-    // Honeypot — silent success so bots don't learn the trap exists.
-    if (payload.fax) {
-      setFormState("success");
-      form.reset();
-      return;
-    }
+    // Honeypot: no client short-circuit. The server flags it instead of
+    // dropping it (same as the frameworks form since 10/16).
 
     const formTime = Date.now() - mountedAt.current;
     if (formTime < 3000) {

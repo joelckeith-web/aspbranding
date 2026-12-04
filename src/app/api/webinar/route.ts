@@ -57,15 +57,20 @@ export async function POST(request: Request) {
       fax,
     } = body;
 
+    // Joel 2026-12-04: same rule as /api/frameworks since 10/16. The honeypot,
+    // keyword and AI checks FLAG a registration and never drop it, because a
+    // dropped registrant saw "You're registered" but never got the Zoom link.
+    // reCAPTCHA, the time-gate and required fields below still block.
+    let flagged = "";
     if (typeof fax === "string" && fax.length > 0) {
       console.log("[webinar] honeypot tripped:", { email, fax });
-      return NextResponse.json({ success: true });
+      flagged = "honeypot field filled";
     }
 
     const spam = checkSpam({ name, company: websiteUrl, message: websiteUrl });
     if (spam.isSpam) {
       console.log("[webinar] spam filter matched:", { email, matched: spam.matched });
-      return NextResponse.json({ success: true });
+      flagged = flagged || `keyword filter: ${spam.matched}`;
     }
 
     if (typeof formTime === "number" && formTime < MIN_FORM_TIME_MS) {
@@ -106,7 +111,7 @@ export async function POST(request: Request) {
       });
     if (review.classification === "vendor") {
       console.log("[webinar] AI flagged as vendor:", { email, reason: review.reason });
-      return NextResponse.json({ success: true });
+      flagged = flagged || `AI vendor check: ${review.reason}`;
     }
 
     // --- Confirmation email. This is the promise made on the page. ---
@@ -138,7 +143,8 @@ export async function POST(request: Request) {
     }
 
     const [firstName, ...rest] = String(name).trim().split(/\s+/);
-    const metaStatus = await sendMetaEvent({
+    // Flagged registrations skip CAPI so likely junk doesn't train Meta's delivery.
+    const metaStatus = flagged ? "skipped (flagged)" : await sendMetaEvent({
       eventName: "CompleteRegistration",
       eventId:
         typeof body.metaEventId === "string" && /^[\w-]{8,80}$/.test(body.metaEventId)
@@ -163,10 +169,11 @@ export async function POST(request: Request) {
       .join("");
     const notify = await sendMail({
       to: "info@aspbranding.com",
-      subject: `${testLead ? "[TEST] " : ""}Webinar registration (${WEBINAR_NAME}): ${name} — ${revenueRange}`,
+      subject: `${testLead ? "[TEST] " : ""}${flagged ? "[FLAGGED] " : ""}Webinar registration (${WEBINAR_NAME}): ${name} — ${revenueRange}`,
       replyTo: email,
       html: `
         <h2>New webinar registration: ${esc(WEBINAR_NAME)}</h2>
+        ${flagged ? `<p style="color:#b45309"><strong>Spam check flagged this:</strong> ${esc(flagged)}. They were registered and sent the Zoom link anyway, so judge it yourself.</p>` : ""}
         <p><strong>Name:</strong> ${esc(name)}</p>
         <p><strong>Email:</strong> ${esc(email)}</p>
         <p><strong>Phone:</strong> ${esc(phone || "Not given")}</p>
@@ -194,13 +201,14 @@ export async function POST(request: Request) {
         marketingConsent || "",
         typeof body.utm_source === "string" ? body.utm_source : "",
         typeof body.utm_content === "string" ? body.utm_content : "",
-        testLead ? "TEST" : "Registered",
+        testLead ? "TEST" : flagged ? `Flagged: ${flagged}` : "Registered",
       ]);
       if (!queued.ok) console.error("[webinar] sheet append failed:", queued.reason, { email });
     }
 
     // Newsletter. Only people who ticked the consent box; test addresses stay off the list.
-    if (marketingConsent === "Yes" && !testLead) {
+    // Flagged registrations stay off the list until someone checks them.
+    if (marketingConsent === "Yes" && !testLead && !flagged) {
       const added = await addNewsletterSubscriber(String(email), {
         tag: "webinar-dec-9-registrant",
         utmSource: "webinar",
