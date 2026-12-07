@@ -147,6 +147,13 @@ export function AuditKitForm() {
             event_category: "audit_kit",
             event_label: "AI Search Audit Kit",
           });
+          // Its own event name, so GA4 can mark kit downloads as a key event
+          // and build a retargeting audience apart from the other lead forms,
+          // which all send generate_lead.
+          window.gtag?.("event", "audit_kit_download", {
+            event_category: "audit_kit",
+            event_label: "AI Search Audit Kit",
+          });
         }
         const ok = await res.json().catch(() => ({}));
         if (typeof ok?.downloadUrl === "string") setDownloadUrl(ok.downloadUrl);
