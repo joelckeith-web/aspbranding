@@ -119,9 +119,9 @@ export async function POST(request: Request) {
               style="display:inline-block;padding:12px 22px;border-radius:10px;
                      background:#2E7DFF;color:#ffffff;font-weight:600;
                      text-decoration:none">Download the AI Search Audit Kit</a></p>
-        <p>Start with the README. The first file is one prompt that runs everything: fill in your business
-           details, paste it into Claude with web search on, and it runs the audit, then writes a 30-day
-           plan for your business.</p>
+        <p>Start with the README. The first file is one prompt that runs everything: drop it into Claude with web
+           search on, answer five quick questions about your business, and it runs the audit, then writes a
+           30-day plan for your business.</p>
         <p>If you'd rather we ran it for you, you can book a strategy call at
            <a href="https://www.aspbranding.com/strategy-call">aspbranding.com/strategy-call</a>.</p>
         <p>Joel Keith<br/>ASP</p>

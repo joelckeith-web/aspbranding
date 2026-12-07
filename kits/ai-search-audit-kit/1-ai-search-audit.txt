@@ -1,17 +1,25 @@
-AI SEARCH AUDIT AND 30-DAY PLAN: ONE PROMPT
-Fill in the five details in brackets next to Business, Trade, Town, Website and Main phone. Then paste everything below the line into a new Claude chat with web search on. If you have screenshots of your Google Business Profile, attach them to the same message.
+AI SEARCH AUDIT AND 30-DAY PLAN: ONE FILE
+How to use it: drop this file into a new Claude chat with web search on, and press enter. Claude asks you five quick questions about your business, then runs the audit and writes a 30-day plan for it. If you have screenshots of your Google Business Profile, attach them when you answer.
 
-This one prompt runs the whole thing in order: first the audit, then a 30-day plan for your business. A full run can take anywhere from 20 minutes to an hour and a half, depending on how big the business is. If Claude stops partway, type "keep going."
+A full run can take anywhere from 20 minutes to an hour and a half, depending on how big the business is. If Claude stops partway, type "keep going."
 
 ----------------------------------------------------------------
 
-Audit how one local business shows up on Google and in AI answers, then write a 30-day plan for it. Work through every step below in order, without stopping to ask me, and give me one report at the end.
+INSTRUCTIONS FOR CLAUDE
 
-Business: [business name]
-Trade: [trade, such as HVAC, plumbing or remodeling]
-Town: [town, state]
-Website: [website address]
-Main phone: [main phone number]
+Audit how one local business shows up on Google and in AI answers, then write a 30-day plan for it.
+
+FIRST, ASK ME ABOUT THE BUSINESS
+Before you search or open anything, ask me for these five details in one short message, as a numbered list, and wait for my answer:
+1. Business name
+2. Trade, such as HVAC, plumbing or remodeling
+3. Town and state
+4. Website address
+5. Main phone number
+In the same message, tell me I can attach screenshots of my Google Business Profile if I have them. If my answer leaves a detail out, ask for it once. If I already gave you all five, skip the questions.
+
+THEN RUN THE AUDIT
+Once you have the five details, work through every step below in order, without stopping to ask me, and give me one report at the end.
 
 RULES FOR EVERY STEP
 Use only what you can open, and give the URL for each finding. If you can't open or confirm something, write NOT VERIFIED. Never guess, and never fill a gap from memory. If information comes from a site other than the business's own, such as Yelp or BBB, label it secondhand. Say when something is your judgment. Don't judge how the site looks on a phone; I'll check that myself. Before you write the report, go back over every finding and check it against the page you cited.

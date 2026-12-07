@@ -6,7 +6,7 @@ This folder has a simple structure you can use to audit how your own business sh
 WHAT'S INSIDE
 
 1-ai-search-audit.txt
-  One prompt that runs everything, step by step. Fill in your business details at the top, paste it into Claude with web search on, and it runs the audit first, then writes a 30-day plan for your business. There's nothing to paste in between.
+  One file that runs everything, step by step. Drop it into a new Claude chat with web search on and press enter. Claude asks you five quick questions about your business, then runs the audit and writes a 30-day plan for it. There's nothing to fill in or paste in between.
 
 2-free-tools.txt
   The free tools we used, with links.

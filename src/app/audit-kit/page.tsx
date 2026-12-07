@@ -23,7 +23,7 @@ const CONTENTS: { n: string; title: string; body: string }[] = [
     n: "01",
     title: "One prompt that runs everything",
     body:
-      "Fill in your business details, paste it into Claude with web search on, and it runs the audit step by step, then writes a 30-day plan for your business. There's nothing to paste in between.",
+      "Drop the file into Claude with web search on. It asks five quick questions about your business, runs the audit step by step, then writes a 30-day plan. There's nothing to fill in or paste in between.",
   },
   {
     n: "02",
@@ -41,7 +41,7 @@ const STEPS: { title: string; body: string }[] = [
   { title: "Open the README", body: "It explains what each file is for and the order to use them in." },
   {
     title: "Run the prompt",
-    body: "Paste it into a new Claude chat with web search on. Attach screenshots of your Google profile if you have them.",
+    body: "Drop the file into a new Claude chat with web search on and answer its five questions. Attach screenshots of your Google profile if you have them.",
   },
   {
     title: "Check what comes back",

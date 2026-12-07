@@ -120,7 +120,7 @@ The recording is here if you want it: {{REPLAY_LINK}}
 
 You can get the free audit kit here: ${KIT_URL}
 
-To start, fill in your business details in the prompt. Then paste it into a new Claude chat with web search on. Attach screenshots of your Google profile if you have them. It audits your business and then writes a 30-day plan.
+To start, drop the first file into a new Claude chat with web search on. It asks five quick questions about your business. Attach screenshots of your Google profile if you have them. It audits your business and then writes a 30-day plan.
 
 A full run can take anywhere from 20 minutes to an hour and a half, depending on how big your business is.
 
