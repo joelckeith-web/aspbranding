@@ -23,7 +23,7 @@ export type MetaUserInput = {
 };
 
 export type MetaServerEvent = {
-  eventName: "Lead" | "SubmitApplication" | "Contact" | "CompleteRegistration";
+  eventName: "Lead" | "SubmitApplication" | "Contact" | "CompleteRegistration" | "QualifiedRegistration";
   eventId: string;
   eventSourceUrl?: string;
   ip?: string;

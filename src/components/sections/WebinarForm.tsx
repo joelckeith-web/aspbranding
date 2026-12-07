@@ -37,10 +37,20 @@ export function WebinarForm({
   heading,
   subtext,
   submitLabel,
+  endpoint = "/api/webinar",
+  eventLabel = WEBINAR_NAME,
+  trades,
+  websiteOptional = false,
 }: {
   heading: string;
   subtext: string;
   submitLabel: string;
+  /** Registration route. Defaults to the December 9 handler. */
+  endpoint?: string;
+  eventLabel?: string;
+  /** When set, a required "What is your trade?" select is shown. */
+  trades?: readonly string[];
+  websiteOptional?: boolean;
 }) {
   const [formState, setFormState] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [errorMsg, setErrorMsg] = useState("");
@@ -121,22 +131,37 @@ export function WebinarForm({
     }
 
     try {
-      const res = await fetch("/api/webinar", {
+      const res = await fetch(endpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
       });
       if (res.ok) {
+        // Routes that report tracking (January on) say whether the sign-up
+        // counts for Meta. The December route sends no "track", so it fires
+        // as before.
+        const ok = await res.json().catch(() => ({}));
+        const track: { registration?: boolean; qualified?: boolean } | undefined = ok?.track;
         if (typeof window !== "undefined" && !isTestLead(payload.email)) {
-          window.fbq?.(
-            "track",
-            "CompleteRegistration",
-            { content_name: `Webinar: ${WEBINAR_NAME}` },
-            { eventID: metaEventId },
-          );
+          if (!track || track.registration) {
+            window.fbq?.(
+              "track",
+              "CompleteRegistration",
+              { content_name: `Webinar: ${eventLabel}` },
+              { eventID: metaEventId },
+            );
+          }
+          if (track?.qualified) {
+            window.fbq?.(
+              "trackCustom",
+              "QualifiedRegistration",
+              { content_name: `Webinar: ${eventLabel}` },
+              { eventID: `${metaEventId}-q` },
+            );
+          }
           window.gtag?.("event", "sign_up", {
             method: "webinar",
-            event_label: WEBINAR_NAME,
+            event_label: eventLabel,
           });
         }
         setFormState("success");
@@ -191,12 +216,24 @@ export function WebinarForm({
               type="text"
               name="websiteUrl"
               inputMode="url"
-              placeholder="Business Website *"
-              required
+              placeholder={websiteOptional ? "Business Website (optional)" : "Business Website *"}
+              required={!websiteOptional}
               className={inputClass}
             />
             <input type="tel" name="phone" placeholder="Phone (optional)" className={inputClass} />
           </div>
+          {trades && (
+            <select name="trade" required defaultValue="" className={inputClass}>
+              <option value="" disabled>
+                What is your trade? *
+              </option>
+              {trades.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          )}
           <select name="revenueRange" required defaultValue="" className={inputClass}>
             <option value="" disabled>
               Annual revenue *
