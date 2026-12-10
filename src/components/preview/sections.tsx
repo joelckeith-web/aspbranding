@@ -180,7 +180,7 @@ export function HeroB() {
             <span style={{ "--d": "80ms" } as CSSProperties}>Assess. Strategize.</span>
           </span>
           <span className="pv-line">
-            <span className="pv-window-word block leading-[0.82] text-[clamp(4rem,16vw,16rem)]" style={{ "--d": "240ms" } as CSSProperties}>
+            <span className="pv-window-word block leading-[0.82] text-[clamp(3.6rem,14vw,13rem)]" style={{ "--d": "240ms" } as CSSProperties}>
               PERFORM.
             </span>
           </span>
