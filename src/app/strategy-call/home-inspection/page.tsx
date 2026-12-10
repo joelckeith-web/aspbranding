@@ -65,12 +65,12 @@ const INSPECTION_COPY: StrategyCallCopy = {
     },
   ],
   fitYes: [
-    "You own a home inspection company and want to dominate your market, not just stay busy.",
+    "You own a home inspection company doing $750K or more a year and want to dominate your market.",
     "You want to grow past $1M a year in revenue.",
     "You want a monthly meeting on the numbers, and to see which channel, campaign and page produced each digital lead.",
   ],
   fitNo: [
-    "You're happy as an owner-operator and don't plan to grow.",
+    "Home inspection companies under about $750K a year.",
     "You want a one-time fix instead of marketing run every month.",
     "You want someone to promise you rankings.",
   ],
@@ -80,8 +80,8 @@ const INSPECTION_COPY: StrategyCallCopy = {
       a: "Yes. One of our clients, a multi-location home inspection company, added $1M in revenue and broke the $3M barrier, then went on to break $4M and $5M. Its conversion rate went from 7% to 18%, and it saved $10K a month in ad spend.",
     },
     {
-      q: "I'm an owner-operator under $1M. Is this call for me?",
-      a: "This call is for inspection company owners who want to dominate their market and grow past $1M a year. If that's where you're headed, book a time and Joel will go through it with you himself.",
+      q: "Who is this call for?",
+      a: "Home inspection company owners doing $750K or more a year who want to dominate their market and grow past $1M. If that's you, book a time and Joel will go through it with you himself.",
     },
     ...DEFAULT_COPY.faqs,
   ],

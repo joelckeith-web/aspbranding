@@ -77,10 +77,6 @@ const REMODELING_COPY: StrategyCallCopy = {
       q: "My projects take months to decide. How do you know what's working?",
       a: "That's why we ask you to keep your jobs in one system, so booked jobs can be traced back to the digital leads that started them. Follow our onboarding process and within 30 days you'll see which channel, campaign and page produced each digital lead.",
     },
-    {
-      q: "Do you have results from remodeling companies?",
-      a: "Not as a published case yet. The results on this page come from an outdoor living company in Austin and a commercial flooring and coatings company. Both are high-ticket trades where buyers take time to decide. On the call, Joel will walk you through how that work applies to your company.",
-    },
     ...DEFAULT_COPY.faqs,
   ],
 };
