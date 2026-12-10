@@ -49,6 +49,9 @@ export type StrategyCallCopy = {
   problem?: { eyebrow: string; heading: string; paras: string[]; hideDashboard?: boolean };
   ownership?: { eyebrow: string; heading: string; paras: string[]; image?: { src: string; alt: string; caption?: string } };
   talk?: { heading: string; paras: string[] };
+  // Niche pages (2026-12-10): replace the two default case cards. A card with
+  // a slug links to its full case study; one without a slug has no link.
+  cases?: CaseCard[];
   // Joel's talking-head video, shown right below the proof numbers.
   video?: {
     id: string;
@@ -70,7 +73,16 @@ const PROOF: StrategyCallCopy["proof"] = [
   { stat: "$10K", label: "Monthly ad spend savings", source: "Multi-location home inspection company, 12 months" },
 ];
 
-const CASES = [
+export type CaseCard = {
+  slug?: string;
+  label: string;
+  headline: string;
+  challenge: string;
+  results: { value: string; label: string }[];
+  since?: string;
+};
+
+const CASES: CaseCard[] = ([
   {
     slug: "hvac-services",
     label: "Regional HVAC company · 12 months",
@@ -96,7 +108,7 @@ const CASES = [
     // then $5M the year after.
     since: "Since then, they broke $4M, then $5M the year after.",
   },
-].map((c: { slug: string; label: string; challenge: string; results: { value: string; label: string }[]; since?: string }) => ({ ...c, headline: caseStudies.find((cs) => cs.slug === c.slug)?.headline ?? "" }));
+] as Omit<CaseCard, "headline">[]).map((c) => ({ ...c, headline: caseStudies.find((cs) => cs.slug === c.slug)?.headline ?? "" }));
 
 export const STEPS = [
   {
@@ -493,9 +505,9 @@ export function StrategyCallLanding({ copy }: { copy: StrategyCallCopy }) {
           </ScrollReveal>
           <ScrollReveal animation="stagger">
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-              {CASES.map((c) => (
+              {(copy.cases ?? CASES).map((c) => (
                 <article
-                  key={c.slug}
+                  key={c.label}
                   className="flex flex-col rounded-[var(--radius-asp-xl)] border border-gray-200 bg-white p-8 shadow-[0_12px_32px_-8px_rgba(15,23,42,0.18)]"
                 >
                   <p className="text-asp-purple text-xs font-bold uppercase tracking-widest mb-3">{c.label}</p>
@@ -519,9 +531,11 @@ export function StrategyCallLanding({ copy }: { copy: StrategyCallCopy }) {
                       {c.since}
                     </p>
                   )}
-                  <a href={`/case-studies#${c.slug}`} className="mt-auto font-bold text-asp-blue underline underline-offset-4 hover:text-asp-purple transition-colors">
-                    Read the full case study
-                  </a>
+                  {c.slug && (
+                    <a href={`/case-studies#${c.slug}`} className="mt-auto font-bold text-asp-blue underline underline-offset-4 hover:text-asp-purple transition-colors">
+                      Read the full case study
+                    </a>
+                  )}
                 </article>
               ))}
             </div>
