@@ -139,9 +139,7 @@ Joel`,
     subjects: ["The workshop recording", "The recording and a free audit kit"],
     body: `Hey {{FIRST_NAME}},
 
-Sorry we missed you at the workshop on Wednesday. The day gets away from all of us.
-
-The recording is here whenever you have time: {{REPLAY_LINK}}
+Thanks for registering for the webinar last Wednesday. In case you missed the live version, the recording is here: {{REPLAY_LINK}}
 
 In it, I audit real Google Business Profiles and websites live using Claude and look at the answers from Google AI Overviews, Google AI Mode, ChatGPT, Gemini and Perplexity.
 
