@@ -114,7 +114,7 @@ Joel`,
     subjects: ["The recording and your audit kit", "Thanks for joining the workshop"],
     body: `Hey {{FIRST_NAME}},
 
-Thanks for joining Ryan and me today.
+Thanks for joining Ryan and me on Wednesday.
 
 The recording is here if you want it: {{REPLAY_LINK}}
 
@@ -139,7 +139,7 @@ Joel`,
     subjects: ["The workshop recording", "The recording and a free audit kit"],
     body: `Hey {{FIRST_NAME}},
 
-Sorry we missed you at the workshop today. The day gets away from all of us.
+Sorry we missed you at the workshop on Wednesday. The day gets away from all of us.
 
 The recording is here whenever you have time: {{REPLAY_LINK}}
 

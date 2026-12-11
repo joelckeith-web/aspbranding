@@ -27,6 +27,7 @@ function VideoSchema() {
     description: copy.meta.description,
     thumbnailUrl: `https://i.ytimg.com/vi/${REPLAY.youtubeId}/maxresdefault.jpg`,
     uploadDate: REPLAY.uploadDate,
+    duration: "PT1H3M51S",
     embedUrl: `https://www.youtube.com/embed/${REPLAY.youtubeId}`,
     contentUrl: `https://www.youtube.com/watch?v=${REPLAY.youtubeId}`,
     transcript: REPLAY.transcript.map((p) => `${p.speaker}: ${p.text}`).join("\n"),
