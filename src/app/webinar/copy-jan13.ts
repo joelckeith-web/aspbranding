@@ -24,27 +24,31 @@ export const WEBINAR_JAN13_COPY: WebinarJan13Copy = {
   "hero": {
     "eyebrow": "This free live webinar is for home service business owners.",
     "h1": "Learn what to spend in 2027 and what a customer should cost you.",
-    "subhead": "Joel Keith, CEO of ASP, walks through benchmarks for Google Ads and Meta Ads, what it costs you to win a customer and what a customer is worth to you. Attendees take home a set of AI prompts to help them understand their own numbers.",
+    "subhead": "Joel Keith, CEO of ASP, shows the math behind a marketing budget: the share of revenue to start from in your trade, how to work out what it costs you to win a customer, and what to fix when that number is too high. Attendees take home a set of AI prompts to run the math on their own numbers.",
     "dateLine": "The webinar is live on Zoom on {{DATE}}. It lasts 60 minutes, and it is free."
   },
   "learn": {
     "header": "Here is what we will cover.",
     "items": [
       {
-        "title": "See the benchmarks for Google Ads and Meta Ads.",
-        "body": "Joel covers benchmarks for both platforms for owners who are setting a 2027 marketing budget."
+        "title": "Start from the right share of revenue for your trade.",
+        "body": "Joel covers the share of revenue to start from in your trade, and how it changes when you want to hold steady or grow."
       },
       {
-        "title": "Learn how to work out what it costs you to win a customer.",
-        "body": "Joel covers how to work out what it costs you to win a customer (CAC)."
+        "title": "Work backward from your revenue goal to a budget.",
+        "body": "Joel shows the math step by step: the jobs you need, the leads it takes to win them at your close rate, and what those leads cost."
       },
       {
-        "title": "Compare that cost with what a customer is worth to you.",
-        "body": "Joel covers how to compare what it costs you to win a customer with what a customer is worth to you over time (LTV)."
+        "title": "Work out what it costs you to win a customer.",
+        "body": "Joel covers how to work out your cost per customer the right way, counting phone calls as well as forms, and how to tell whether that cost is healthy for your business."
+      },
+      {
+        "title": "Find the weak link when the number is too high.",
+        "body": "A high cost per customer usually points to a problem somewhere between the first call and the signed job, such as missed calls, slow follow-up, pricing or sales training. Joel shows how to find it, including what your close rate says about your pricing."
       },
       {
         "title": "Use AI for the first pass, and always check its work.",
-        "body": "Joel covers how AI can help with the first pass of this cost and customer-value analysis, and why a person always checks the AI's work. Attendees take home a set of AI prompts, a light version of the system ASP uses."
+        "body": "Attendees take home a set of AI prompts, a light version of the system ASP uses, and Joel shows why a person always checks the AI's work."
       }
     ]
   },
@@ -80,6 +84,10 @@ export const WEBINAR_JAN13_COPY: WebinarJan13Copy = {
     {
       "q": "How do I get the link?",
       "a": "The Zoom link arrives in your confirmation email after you sign up."
+    },
+    {
+      "q": "Will there be a replay?",
+      "a": "Yes. The webinar is live, and the recording is available to watch on demand afterward."
     }
   ],
   "finalCta": {
@@ -94,6 +102,6 @@ export const WEBINAR_JAN13_COPY: WebinarJan13Copy = {
   },
   "confirmationEmail": {
     "subject": "You are signed up for the 2027 marketing budget webinar.",
-    "body": "Thank you for signing up for my webinar on your 2027 marketing budget.\n\nThe webinar is live on Zoom on {{DATE}} and runs 60 minutes. Use this link to join.\n\n{{ZOOM_LINK}}\n\nI will cover benchmarks for Google Ads and Meta Ads, how to work out what it costs you to win a customer and how to compare that cost with what a customer is worth to you. I will also cover how AI can help with the first pass of that analysis and why a person always checks the AI's work. You will take home a set of AI prompts to help you understand your own numbers.\n\nSee you there.\n\nJoel Keith, ASP"
+    "body": "Thank you for signing up for my webinar on your 2027 marketing budget.\n\nThe webinar is live on Zoom on {{DATE}} and runs 60 minutes. Use this link to join.\n\n{{ZOOM_LINK}}\n\nI will cover the share of revenue to start your budget from in your trade, how to work backward from your revenue goal to a budget, how to work out what it costs you to win a customer, and what to fix when that number is too high. You will take home a set of AI prompts to run the math on your own numbers.\n\nSee you there.\n\nJoel Keith, ASP"
   }
 };

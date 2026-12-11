@@ -148,7 +148,11 @@ export function WebinarBudgetPage({
           </ScrollReveal>
           <div className="max-w-5xl mx-auto grid gap-5 md:grid-cols-2">
             {copy.learn.items.map((item, i) => (
-              <ScrollReveal key={item.title} delay={i * 60}>
+              <ScrollReveal
+                key={item.title}
+                delay={i * 60}
+                className={copy.learn.items.length % 2 === 1 && i === copy.learn.items.length - 1 ? "md:col-span-2" : undefined}
+              >
                 <div className="h-full rounded-[var(--radius-asp-xl)] border border-gray-200 bg-white p-7 lg:p-8 shadow-asp-sm">
                   <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-asp-gradient-cta font-black text-white text-sm mb-5">
                     {String(i + 1).padStart(2, "0")}
