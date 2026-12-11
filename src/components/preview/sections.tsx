@@ -1,7 +1,8 @@
 /*
   Homepage redesign sections (Joel's picks, Dec 11). Copy is verbatim from the
-  live homepage components; only layout and motion change. Testimonials are
-  attributed "ASP client". The hero and client logos stay the live components.
+  live homepage components; only layout and motion change. Reviews show the
+  reviewer's first name and last initial (Joel, 2026-12-11). The hero and client
+  logos stay the live components.
 */
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -58,9 +59,12 @@ const PROOFS = [
 const CTA_BODY =
   "Schedule your ASP Growth System™ assessment to discover which proven package will systematically break through your revenue ceiling. We'll analyze your current position and recommend the system that fits where your business is now.";
 
-const verifiedQuotes = (testimonials as { quote: string; verified: boolean }[])
-  .filter((t) => t.verified)
-  .map((t) => t.quote);
+// Only reviews with a real first name and last initial (from recorded calls
+// and emails, 2026-11-18). The bare first names added in May 2026 were
+// invented and are never shown here.
+const reviews = (testimonials as { firstName: string; quote: string; verified: boolean }[])
+  .filter((t) => t.verified && /\s[A-Z]\.$/.test(t.firstName) && t.quote.length <= 300)
+  .map((t) => ({ name: t.firstName, quote: t.quote }));
 
 const wrap = "max-w-[80rem] mx-auto px-5 sm:px-8";
 
@@ -82,7 +86,7 @@ export function HomeSystem() {
           {OUTCOMES.map((o, i) => (
             <div key={o.label} className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
               <Reveal className={i % 2 ? "md:order-2" : ""}>
-                <ViewScene className={`pv-wipe ${i % 2 ? "pv-wipe-r" : ""} relative aspect-[5/4] rounded-3xl overflow-hidden border border-white/10`}>
+                <ViewScene className={`pv-wipe ${i % 2 ? "pv-wipe-r" : ""} relative aspect-[5/4] rounded-3xl overflow-hidden ring-1 ring-white/15 pv-lift-img`}>
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img src={o.img} alt="" className="pv-par-img absolute inset-x-0 -top-[8%] w-full h-[116%] object-cover" loading="lazy" />
                 </ViewScene>
@@ -103,38 +107,40 @@ export function HomeSystem() {
 
 /* ═════════════ TESTIMONIALS: featured quote + auto-scrolling row ═════════════ */
 
-function QuoteCard({ q }: { q: string }) {
+function QuoteCard({ q, name }: { q: string; name: string }) {
   return (
-    <figure className="h-full rounded-2xl p-7 flex flex-col bg-white border border-asp-blue/10 shadow-[0_20px_40px_-28px_rgba(0,35,102,0.45)]">
+    <figure className="h-full rounded-2xl p-7 flex flex-col bg-white border border-asp-blue/10 shadow-[0_14px_34px_-14px_rgba(0,35,102,0.28),0_2px_6px_rgba(0,35,102,0.06)]">
       <Stars />
       <blockquote className="mt-4 leading-relaxed flex-1 text-asp-blue/85">&ldquo;{q}&rdquo;</blockquote>
-      <figcaption className="mt-5 pt-5 border-t text-sm font-semibold border-asp-blue/10 text-asp-blue/55">ASP client</figcaption>
+      <figcaption className="mt-5 pt-5 border-t text-sm font-bold border-asp-blue/10 text-asp-blue">{name}</figcaption>
     </figure>
   );
 }
 
 export function HomeVoices() {
-  const [featured, ...rest] = verifiedQuotes.filter((q) => q.length <= 300);
+  // Nikki's quote sits beside her interview video.
+  const featured = reviews.find((r) => r.name === "Nikki B.")!;
+  const rest = reviews.filter((r) => r !== featured);
   return (
-    <section className="pv-light bg-white py-28 overflow-hidden">
+    <section className="pv-light bg-asp-surface-light py-28 overflow-hidden">
       <div className={wrap}>
         <span className="pv-eyebrow mb-10">From the operators we work with</span>
         <div className="grid lg:grid-cols-[1fr_1.05fr] gap-12 items-center mt-8">
           <Reveal>
             <Stars />
-            <blockquote className="font-bold text-2xl md:text-[2.1rem] leading-[1.25] tracking-tight text-asp-blue mt-5">&ldquo;{featured}&rdquo;</blockquote>
-            <p className="mt-6 text-sm font-semibold text-asp-blue/55">ASP client</p>
+            <blockquote className="font-bold text-2xl md:text-[2.1rem] leading-[1.25] tracking-tight text-asp-blue mt-5">&ldquo;{featured.quote}&rdquo;</blockquote>
+            <p className="mt-6 font-bold text-asp-blue">{featured.name}</p>
           </Reveal>
-          <Reveal delay={150}><VikingInterview /></Reveal>
+          <Reveal delay={150}><VikingInterview showCaption={false} /></Reveal>
         </div>
       </div>
       {/* Right-to-left loop that never stops unless hovered. The list is
           rendered twice and the track moves -50%, so the seam is invisible. */}
-      <Reveal delay={200} className="mt-16 pv-fade-edges overflow-hidden">
-        <div className="pv-marq flex w-max items-stretch py-4" style={{ "--dur": `${rest.length * 7}s` } as CSSProperties}>
+      <Reveal delay={200} className="mt-10 pv-fade-edges overflow-hidden">
+        <div className="pv-marq flex w-max items-stretch py-10" style={{ "--dur": `${rest.length * 7}s` } as CSSProperties}>
           {[...rest, ...rest].map((q, i) => (
             <div key={i} className="shrink-0 w-[85vw] sm:w-[380px] pr-5" aria-hidden={i >= rest.length || undefined}>
-              <QuoteCard q={q} />
+              <QuoteCard q={q.quote} name={q.name} />
             </div>
           ))}
         </div>
@@ -222,6 +228,8 @@ export function HomeWhy() {
         <img src="/images/backgrounds/team-at-work.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
       </div>
       <div className="absolute inset-0 bg-gradient-to-r from-[rgba(5,7,13,0.95)] via-[rgba(0,18,51,0.85)] to-[rgba(5,7,13,0.6)]" />
+      {/* Eases out of the Pricing section's dark edge instead of a hard cut. */}
+      <div aria-hidden className="absolute inset-x-0 top-0 h-48 bg-gradient-to-b from-[#05070d] to-transparent" />
       <div className={`relative ${wrap}`}>
         <Reveal className="max-w-3xl">
           <span className="pv-eyebrow mb-5">The difference</span>
@@ -259,7 +267,7 @@ export function HomeCta() {
           <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary">Call {BUSINESS.phone}</a>
         </Reveal>
         <Reveal delay={150}>
-          <div className="pv-form rounded-3xl bg-white text-asp-blue p-7 md:p-9 shadow-[0_40px_80px_-30px_rgba(0,0,0,0.8)]">
+          <div className="pv-form rounded-3xl bg-white text-asp-blue p-7 md:p-9 ring-1 ring-white/40 shadow-[0_50px_100px_-20px_rgba(0,0,0,0.85),0_30px_60px_-30px_rgba(76,201,240,0.35)] lg:-translate-y-2">
             <ContactForm label="Homepage CTA" idPrefix="cta-" />
           </div>
         </Reveal>
