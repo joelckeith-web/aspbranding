@@ -11,9 +11,7 @@ import industries from "@/data/industries.json";
 import testimonials from "@/data/testimonials.json";
 import { BUSINESS } from "@/lib/constants";
 import { HeroVideoBackground } from "@/components/sections/HeroVideoBackground";
-import { BrandIcon, type BrandIconName } from "@/components/ui/BrandIcon";
 import { VikingInterview } from "@/components/sections/VikingInterview";
-import { QcInterview } from "@/components/sections/QcInterview";
 import { CountUp, Reveal, ViewScene } from "./motion";
 import { Stars } from "./Stars";
 
@@ -415,32 +413,6 @@ function SystemHead({ light = false }: { light?: boolean }) {
   );
 }
 
-/** C — Three photo columns that rise in sequence; photos wipe open on entry. */
-export function SystemC() {
-  return (
-    <section id="system" className="py-28" style={{ background: "linear-gradient(180deg, var(--ink), #001233 55%, var(--ink))" }}>
-      <div className={wrap}>
-        <Reveal className="mb-14"><SystemHead /></Reveal>
-        <div className="grid md:grid-cols-3 gap-6">
-          {OUTCOMES.map((o, i) => (
-            <Reveal key={o.label} delay={i * 140} as="div" className="group">
-              <div className="pv-wipe relative aspect-[4/5] rounded-2xl overflow-hidden mb-6">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={o.img} alt="" className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105" loading="lazy" />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
-                <span className="absolute left-5 bottom-5 text-xs font-bold tracking-[0.2em] uppercase text-white">0{i + 1} · {o.label}</span>
-              </div>
-              <h3 className="font-black text-2xl md:text-[1.7rem] leading-tight mb-3">{o.headline}</h3>
-              <p className="text-white/65 leading-relaxed">{o.body}</p>
-            </Reveal>
-          ))}
-        </div>
-        <Link href="/solutions" className="pv-btn pv-btn-ghost mt-12">How the system works <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
-      </div>
-    </section>
-  );
-}
-
 /** D — Zig-zag rows on a light background; photos wipe in from the side and drift slightly. */
 export function SystemD() {
   return (
@@ -482,30 +454,6 @@ function QuoteCard({ q, light = true }: { q: string; light?: boolean }) {
   );
 }
 
-/** C — Video interviews first, short quotes underneath. */
-export function VoicesC() {
-  const short = verifiedQuotes.filter((q) => q.length <= 220).slice(0, 3);
-  return (
-    <section className="pv-light bg-asp-surface-light py-28">
-      <div className={wrap}>
-        <Reveal className="max-w-3xl mb-12">
-          <span className="pv-eyebrow mb-5">From the operators we work with</span>
-          <h2 className="font-black text-4xl md:text-6xl leading-[0.95] text-asp-blue mt-4">Real operators. Real results.</h2>
-        </Reveal>
-        <div className="grid md:grid-cols-2 gap-8">
-          <Reveal><VikingInterview /></Reveal>
-          <Reveal delay={150}><QcInterview /></Reveal>
-        </div>
-        <div className="grid md:grid-cols-3 gap-5 mt-12">
-          {short.map((q, i) => (
-            <Reveal key={i} delay={i * 120}><QuoteCard q={q} /></Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
-
 /** D — One featured quote beside an interview, then a swipeable row of the rest. */
 export function VoicesD() {
   const [featured, ...rest] = verifiedQuotes.filter((q) => q.length <= 300);
@@ -535,34 +483,6 @@ export function VoicesD() {
 }
 
 /* ═════════════ OWNERSHIP (Why ASP) ═════════════ */
-
-const PROOF_ICONS: BrandIconName[] = ["key", "respond", "ai", "results"];
-
-/** C — Light section: the ownership promise on the left, four icon cards on the right. */
-export function WhyC() {
-  return (
-    <section className="pv-light bg-asp-surface-light py-28">
-      <div className={`grid lg:grid-cols-[0.9fr_1.1fr] gap-14 ${wrap}`}>
-        <Reveal className="self-start lg:sticky lg:top-28">
-          <span className="pv-eyebrow mb-5">The difference</span>
-          <h2 className="font-black text-4xl md:text-5xl leading-[0.98] text-asp-blue mt-4 mb-6">{WHY_HEAD}</h2>
-          <p className="text-asp-blue/70 text-lg leading-relaxed">{WHY_BODY}</p>
-        </Reveal>
-        <div className="grid sm:grid-cols-2 gap-5">
-          {PROOFS.map((p, i) => (
-            <Reveal key={p.title} delay={i * 110}>
-              <div className="h-full rounded-2xl bg-white border border-asp-blue/10 p-7 transition-transform duration-300 hover:-translate-y-1 shadow-[0_20px_40px_-30px_rgba(0,35,102,0.5)]">
-                <BrandIcon name={PROOF_ICONS[i]} />
-                <h3 className="font-black text-xl text-asp-blue mt-5 mb-2">{p.title}</h3>
-                <p className="text-asp-blue/70 leading-relaxed text-[0.95rem]">{p.body}</p>
-              </div>
-            </Reveal>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}
 
 /** D — Team photo behind the promise, slow drift; the four proofs line up along the bottom. */
 export function WhyD() {

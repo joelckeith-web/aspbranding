@@ -14,11 +14,8 @@ import {
   ProofD,
   ResultsA,
   ResultsB,
-  SystemC,
   SystemD,
-  VoicesC,
   VoicesD,
-  WhyC,
   WhyD,
 } from "@/components/preview/sections";
 import { OptionSwitcher, type Segment } from "@/components/preview/OptionSwitcher";
@@ -29,29 +26,28 @@ export const metadata: Metadata = {
 };
 
 /*
-  Round 2 (Dec 11). Joel kept Industries, Results and Our Work; the other
-  segments carry new options, lettered C and D so they never get confused
-  with the round-1 options he passed on.
+  Round 2 (Dec 11). Joel kept Industries, Results and Our Work, then picked
+  System D, Testimonials D and Ownership D. Hero, logos and CTA still open.
 */
 const SEGMENTS: Segment[] = [
   { key: "hero", name: "Hero", options: { c: "Video + results bar", d: "Split with job photos" } },
   { key: "proof", name: "Client logos", options: { c: "White strip, grey to colour", d: "Logo grid + partner badges" } },
-  { key: "system", name: "Growth System", options: { c: "Three photo columns", d: "Zig-zag rows (light)" } },
-  { key: "voices", name: "Testimonials", options: { c: "Video interviews first", d: "Featured quote + swipe row" } },
+  { key: "system", name: "Growth System (picked)", options: { d: "Zig-zag rows (light)" } },
+  { key: "voices", name: "Testimonials (picked)", options: { d: "Featured quote + swipe row" } },
   { key: "industries", name: "Industries (kept)", options: { a: "Expanding panels", b: "Kinetic type drift" } },
   { key: "results", name: "Results (kept)", options: { a: "Ledger count-up", b: "Stacked cards" } },
-  { key: "why", name: "Ownership", options: { c: "Icon cards (light)", d: "Team photo backdrop" } },
+  { key: "why", name: "Ownership (picked)", options: { d: "Team photo backdrop" } },
   { key: "cta", name: "Final CTA", options: { c: "Joel beside the offer", d: "Full-bleed job photo" } },
 ];
 
 const PICK: Record<string, Record<string, () => React.ReactElement>> = {
   hero: { c: HeroC, d: HeroD },
   proof: { c: ProofC, d: ProofD },
-  system: { c: SystemC, d: SystemD },
-  voices: { c: VoicesC, d: VoicesD },
+  system: { d: SystemD },
+  voices: { d: VoicesD },
   industries: { a: IndustriesA, b: IndustriesB },
   results: { a: ResultsA, b: ResultsB },
-  why: { c: WhyC, d: WhyD },
+  why: { d: WhyD },
   cta: { c: CtaC, d: CtaD },
 };
 
