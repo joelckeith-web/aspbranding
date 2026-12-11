@@ -288,7 +288,8 @@ export default function CallReviewPage() {
     <main id="primary" className="site-main">
       <Hero
         eyebrow="Customer call review"
-        heading="What customers say<br><span class='hero-text-gradient'>when they call.</span>"
+        heading="<span class='whitespace-nowrap'>What customers say</span><br><span class='hero-text-gradient whitespace-nowrap'>when they call.</span>"
+        headingClassName="font-black text-[1.75rem] sm:text-5xl lg:text-6xl 2xl:text-[4.25rem] leading-none mb-6"
         subheading="Twelve months of recorded inbound calls at one home inspection company: when calls get missed, why people call, what they ask and what stops them booking. The company and every caller's details are left out, and totals are rounded."
         ctaText="Download the PDF"
         ctaUrl={PDF}
