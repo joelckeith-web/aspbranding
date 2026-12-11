@@ -523,7 +523,7 @@ export function VoicesD() {
         </div>
       </div>
       <Reveal delay={200} className="mt-16">
-        <div className="pv-snap flex gap-5 overflow-x-auto snap-x snap-mandatory pb-6 px-[max(1.25rem,calc((100vw-80rem)/2+2rem))]">
+        <div className="pv-snap flex gap-5 overflow-x-auto snap-x snap-mandatory pb-6 px-[max(1.25rem,calc((100vw-80rem)/2+2rem))] scroll-px-[max(1.25rem,calc((100vw-80rem)/2+2rem))]">
           {rest.map((q, i) => (
             <div key={i} className="snap-start shrink-0 w-[85vw] sm:w-[380px]"><QuoteCard q={q} /></div>
           ))}
