@@ -190,7 +190,7 @@ export function Header() {
 
           {/* Desktop Navigation — contained pill */}
           <nav
-            className="hidden lg:flex items-center gap-7 bg-white/10 backdrop-blur-md border border-white/15 rounded-full px-8 py-2.5"
+            className="hidden lg:flex items-center gap-7 bg-asp-blue/90 backdrop-blur-md border border-white/15 rounded-full px-8 py-2.5 shadow-[0_10px_30px_-12px_rgba(0,18,51,0.7)]"
             aria-label="Primary Navigation"
           >
             {NAV_LINKS.map((item) =>

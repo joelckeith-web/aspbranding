@@ -1,91 +1,57 @@
 import type { Metadata } from "next";
 import "@/components/preview/preview.css";
+import { Hero } from "@/components/sections/Hero";
+import { ClientLogos } from "@/components/sections/ClientLogos";
 import { PortfolioShowcase } from "@/components/sections/PortfolioShowcase";
 import { PricingCards } from "@/components/sections/PricingCards";
 import { FAQSection } from "@/components/sections/FAQSection";
 import {
-  CtaC,
-  CtaD,
-  HeroC,
-  HeroD,
-  IndustriesA,
-  IndustriesB,
-  ProofC,
-  ProofD,
-  ResultsA,
-  ResultsB,
-  SystemD,
-  VoicesD,
-  WhyD,
+  HomeCta,
+  HomeIndustries,
+  HomeResults,
+  HomeSystem,
+  HomeVoices,
+  HomeWhy,
 } from "@/components/preview/sections";
-import { OptionSwitcher, type Segment } from "@/components/preview/OptionSwitcher";
 
 export const metadata: Metadata = {
-  title: "Homepage design study (preview)",
+  title: "Homepage redesign (preview)",
   robots: { index: false, follow: false },
 };
 
 /*
-  Round 2 (Dec 11). Joel kept Industries, Results and Our Work, then picked
-  System D, Testimonials D and Ownership D. Hero, logos and CTA still open.
+  Homepage redesign, Joel's picks (Dec 11). Hero and client logos are the live
+  components with the live props; the new sections sit between the live
+  Portfolio, Pricing and FAQ sections.
 */
-const SEGMENTS: Segment[] = [
-  { key: "hero", name: "Hero", options: { c: "Video + results bar", d: "Split with job photos" } },
-  { key: "proof", name: "Client logos", options: { c: "White strip, grey to colour", d: "Logo grid + partner badges" } },
-  { key: "system", name: "Growth System (picked)", options: { d: "Zig-zag rows (light)" } },
-  { key: "voices", name: "Testimonials (picked)", options: { d: "Featured quote + swipe row" } },
-  { key: "industries", name: "Industries (kept)", options: { a: "Expanding panels", b: "Kinetic type drift" } },
-  { key: "results", name: "Results (kept)", options: { a: "Ledger count-up", b: "Stacked cards" } },
-  { key: "why", name: "Ownership (picked)", options: { d: "Team photo backdrop" } },
-  { key: "cta", name: "Final CTA", options: { c: "Joel beside the offer", d: "Full-bleed job photo" } },
-];
-
-const PICK: Record<string, Record<string, () => React.ReactElement>> = {
-  hero: { c: HeroC, d: HeroD },
-  proof: { c: ProofC, d: ProofD },
-  system: { d: SystemD },
-  voices: { d: VoicesD },
-  industries: { a: IndustriesA, b: IndustriesB },
-  results: { a: ResultsA, b: ResultsB },
-  why: { d: WhyD },
-  cta: { c: CtaC, d: CtaD },
-};
-
-export default async function HomePreview({
-  searchParams,
-}: {
-  searchParams: Promise<Record<string, string | string[] | undefined>>;
-}) {
-  const sp = await searchParams;
-  const choice = Object.fromEntries(
-    SEGMENTS.map((s) => {
-      const keys = Object.keys(s.options);
-      const v = sp[s.key];
-      return [s.key, typeof v === "string" && keys.includes(v) ? v : keys[0]];
-    })
-  ) as Record<string, string>;
-  const render = (k: string) => {
-    const C = PICK[k][choice[k]];
-    return <C />;
-  };
-
+export default function HomePreview() {
   return (
     <main id="primary" className="pv site-main">
-      {render("hero")}
-      {render("proof")}
-      {render("system")}
-      {render("voices")}
-      {render("industries")}
-      {render("results")}
-      {/* Unchanged live sections, kept so the page reads end to end */}
+      <Hero
+        eyebrow="AI integrators for home service businesses"
+        heading='Assess. Strategize.<br><span class="hero-text-gradient">PERFORM.</span>'
+        subheading="We integrate AI, marketing, and operations into the growth systems modern home service businesses run on every day. More leads. More closed jobs. More margin — without trading away your data or your brand."
+        ctaText="Book a growth audit"
+        ctaUrl="/contact"
+        cta2Text="See the Growth System"
+        cta2Url="#pricing"
+        bgType="video"
+        youtubeId="qpT2xpI5Lu4"
+        showTrustLogos
+        size="home"
+      />
+      <ClientLogos />
+      <HomeSystem />
+      <HomeVoices />
+      <HomeIndustries />
+      <HomeResults />
       <PortfolioShowcase />
       <div className="bg-gradient-to-b from-[#05070d] via-[#001233] to-[#05070d]">
         <PricingCards />
       </div>
-      {render("why")}
+      <HomeWhy />
       <FAQSection />
-      {render("cta")}
-      <OptionSwitcher segments={SEGMENTS} choice={choice} />
+      <HomeCta />
     </main>
   );
 }

@@ -148,9 +148,6 @@
 .pv-marq {
   animation: pv-marq var(--dur, 40s) linear infinite;
 }
-.pv-marq-rev {
-  animation-direction: reverse;
-}
 .pv-fade-edges {
   -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
   mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
@@ -183,8 +180,8 @@
 .pv-panels {
   display: flex;
   gap: 0.5rem;
-  height: 70vh;
-  min-height: 460px;
+  height: 52vh;
+  min-height: 380px;
 }
 .pv-panel {
   position: relative;
@@ -252,26 +249,6 @@
   }
 }
 
-/* ── Industries B: kinetic outline type ── */
-.pv-outline-type {
-  color: transparent;
-  -webkit-text-stroke: 1.5px rgba(255, 255, 255, 0.28);
-}
-.pv-drift-l {
-  transform: translate3d(calc(var(--p) * -40%), 0, 0);
-}
-.pv-drift-r {
-  transform: translate3d(calc(-30% + var(--p) * 30%), 0, 0);
-}
-
-/* ── Results B: sticky stacking cards ── */
-.pv-stack-card {
-  position: sticky;
-  top: calc(14vh + var(--i) * 28px);
-}
-
-/* ── Round 2 (Dec 11) ── */
-
 /* Light sections: navy text, purple accents (matches the live "Our work" strip). */
 .pv-light {
   color: #002366;
@@ -279,37 +256,12 @@
 .pv-light .pv-eyebrow {
   color: #9f4cff;
 }
-.pv-btn-navy {
-  background: #002366;
-  color: #fff;
-  box-shadow: 0 14px 34px -14px rgba(0, 35, 102, 0.7);
-}
-.pv-btn-navy:hover {
-  background: #0b3f8c;
-}
-.pv-btn-navy-ghost {
-  color: #002366;
-  border: 1px solid rgba(0, 35, 102, 0.3);
-}
-
 /* Slow drift for full-bleed photos inside a ViewScene (never pinned). */
 .pv-par-media {
   transform: translate3d(0, calc((var(--p) - 0.5) * 12%), 0) scale(1.14);
 }
 .pv-par-img {
   transform: translate3d(0, calc((var(--p) - 0.5) * -10%), 0);
-}
-
-/* Hero D: the two photo columns drift in opposite directions. */
-.pv-mosaic {
-  -webkit-mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
-  mask-image: linear-gradient(180deg, transparent, #000 12%, #000 88%, transparent);
-}
-.pv-col-up {
-  transform: translate3d(0, calc(var(--p) * -14vh), 0);
-}
-.pv-col-down {
-  transform: translate3d(0, calc(-10vh + var(--p) * 14vh), 0);
 }
 
 /* Photos wipe open on entry (left-to-right, or right-to-left with -r). */
@@ -324,33 +276,16 @@
   clip-path: inset(0 0 0 0 round 1.25rem);
 }
 
-/* Client logos: grey until hover. */
-.pv-logo-grey {
-  filter: grayscale(1);
-  opacity: 0.65;
-  transition: filter 0.4s, opacity 0.4s;
-}
-.pv-logo-grey:hover {
-  filter: none;
-  opacity: 1;
-}
+/* Loops pause while hovered so a quote can be read. */
 .pv-marq:hover {
   animation-play-state: paused;
 }
 
-/* Quote row: thin scrollbar. */
-.pv-snap {
-  scrollbar-width: thin;
-  scrollbar-color: rgba(0, 35, 102, 0.25) transparent;
-}
-
-/* CTA C: portrait rises into place. */
-.pv-rise-img {
-  transform: translate3d(0, 12%, 0);
-  transition: transform 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.2s;
-}
-.pv-reveal[data-in="true"] .pv-rise-img {
-  transform: none;
+/* The contact form sits on white inside the dark page: dark field text. */
+.pv-form input,
+.pv-form select,
+.pv-form textarea {
+  color: #1f2937;
 }
 
 /* Reduced motion: keep layout, drop the travel. */
@@ -360,13 +295,8 @@
   .pv-marq {
     animation: none;
   }
-  .pv-drift-l,
-  .pv-drift-r,
   .pv-par-media,
-  .pv-par-img,
-  .pv-col-up,
-  .pv-col-down,
-  .pv-rise-img {
+  .pv-par-img {
     transform: none;
   }
   .pv-wipe,
