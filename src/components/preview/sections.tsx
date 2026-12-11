@@ -2,7 +2,8 @@
   Segment options for the /preview/home design study. Copy is reused verbatim
   from the live homepage components (Hero, GrowthSystem, ResultsBanner,
   Industries, Testimonials, WhyChoose, ConsultationCTA, ClientLogos). Only the
-  presentation and motion change. Testimonials are attributed "ASP client".
+  presentation and motion change. Round 2 (Dec 11): Industries and
+  Results kept as built; the other segments replaced with new options. Testimonials are attributed "ASP client".
 */
 import Link from "next/link";
 import type { CSSProperties } from "react";
@@ -10,16 +11,11 @@ import industries from "@/data/industries.json";
 import testimonials from "@/data/testimonials.json";
 import { BUSINESS } from "@/lib/constants";
 import { HeroVideoBackground } from "@/components/sections/HeroVideoBackground";
-import {
-  CountUp,
-  HorizontalScene,
-  PinnedScene,
-  Reveal,
-  Spotlight,
-  ViewScene,
-  WordScrub,
-} from "./motion";
-import { QuoteRotator, Stars } from "./QuoteRotator";
+import { BrandIcon, type BrandIconName } from "@/components/ui/BrandIcon";
+import { VikingInterview } from "@/components/sections/VikingInterview";
+import { QcInterview } from "@/components/sections/QcInterview";
+import { CountUp, Reveal, ViewScene } from "./motion";
+import { Stars } from "./Stars";
 
 /* ── Shared copy (verbatim from live components) ── */
 const HERO = {
@@ -105,249 +101,6 @@ const verifiedQuotes = (testimonials as { quote: string; verified: boolean }[])
   .map((t) => t.quote);
 
 const wrap = "max-w-[80rem] mx-auto px-5 sm:px-8";
-
-function HeroCtas() {
-  return (
-    <div className="flex flex-wrap items-center gap-4">
-      <Link href="/contact" className="pv-btn pv-btn-primary">
-        Book a growth audit <span className="pv-arrow" aria-hidden>&rarr;</span>
-      </Link>
-      <Link href="#pricing" className="pv-btn pv-btn-ghost">
-        See the Growth System
-      </Link>
-      <a href={`tel:${BUSINESS.phoneLink}`} className="text-white/70 hover:text-white font-semibold underline underline-offset-4 decoration-white/30">
-        or call {BUSINESS.phone}
-      </a>
-    </div>
-  );
-}
-
-function Badges({ className = "" }: { className?: string }) {
-  return (
-    <div className={`flex flex-wrap items-center gap-8 md:gap-10 ${className}`}>
-      {BADGES.map((b) => (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img key={b.file} src={`/images/badges/${b.file}`} alt={b.alt} className="h-10 md:h-12 w-auto object-contain opacity-80" loading="lazy" />
-      ))}
-    </div>
-  );
-}
-
-/* ═════════════ HERO ═════════════ */
-
-/** A — Cinematic shrink: full-bleed footage contracts into a framed card. */
-export function HeroA() {
-  return (
-    <PinnedScene length={2} stageClassName="bg-[var(--ink)]">
-      <div className="pv-hero-a-frame absolute inset-0 overflow-hidden">
-        <div className="pv-hero-a-media absolute inset-0">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/backgrounds/hero-poster.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
-          <HeroVideoBackground youtubeId="qpT2xpI5Lu4" />
-        </div>
-        <div className="absolute inset-0 bg-gradient-to-t from-[var(--ink)] via-[rgba(5,7,13,0.35)] to-[rgba(5,7,13,0.55)]" />
-      </div>
-
-      <div className={`pv-hero-a-copy relative z-10 h-full flex flex-col justify-end pb-[14vh] ${wrap}`}>
-        <span className="pv-eyebrow mb-6">{HERO.eyebrow}</span>
-        <h1 className="font-black leading-[0.88] text-[clamp(3.2rem,10vw,9.5rem)]">
-          <span className="pv-line"><span style={{ "--d": "100ms" } as CSSProperties}>Assess.</span></span>
-          <span className="pv-line"><span style={{ "--d": "260ms" } as CSSProperties}>Strategize.</span></span>
-          <span className="pv-line"><span className="pv-grad-text" style={{ "--d": "420ms" } as CSSProperties}>PERFORM.</span></span>
-        </h1>
-      </div>
-
-      <div className={`pv-hero-a-after absolute inset-0 z-10 flex items-center ${wrap}`}>
-        <div className="max-w-2xl rounded-3xl bg-[rgba(5,7,13,0.72)] backdrop-blur-md border border-white/10 p-8 md:p-12 shadow-[0_30px_80px_-20px_rgba(0,35,102,0.8)]">
-          <p className="text-xl md:text-2xl leading-relaxed text-white/90 mb-8 max-w-[60ch]">{HERO.sub}</p>
-          <HeroCtas />
-          <Badges className="mt-10" />
-        </div>
-      </div>
-    </PinnedScene>
-  );
-}
-
-/** B — Type as a window: PERFORM. carries the footage inside its letters. */
-export function HeroB() {
-  return (
-    <ViewScene as="section" className="relative min-h-[100dvh] pt-32 pb-20 overflow-hidden">
-      <div aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(ellipse 70% 50% at 50% 30%, rgba(76,201,240,0.16), transparent 70%), radial-gradient(ellipse 60% 40% at 80% 90%, rgba(159,76,255,0.18), transparent 70%)" }} />
-      <div className={`relative ${wrap}`}>
-        <span className="pv-eyebrow mb-6">{HERO.eyebrow}</span>
-        <h1 className="font-black">
-          <span className="pv-line text-[clamp(2rem,5vw,4.5rem)] leading-none text-white/85">
-            <span style={{ "--d": "80ms" } as CSSProperties}>Assess. Strategize.</span>
-          </span>
-          <span className="pv-line">
-            <span className="pv-window-word block leading-[0.82] text-[clamp(3.6rem,14vw,13rem)]" style={{ "--d": "240ms" } as CSSProperties}>
-              PERFORM.
-            </span>
-          </span>
-        </h1>
-        <div className="grid md:grid-cols-[1.2fr_1fr] gap-10 items-end mt-6">
-          <Reveal delay={500}>
-            <p className="text-lg md:text-xl leading-relaxed text-white/75 max-w-[58ch]">{HERO.sub}</p>
-          </Reveal>
-          <Reveal delay={650}>
-            <HeroCtas />
-          </Reveal>
-        </div>
-        <Reveal delay={800}>
-          <Badges className="mt-14 pt-10 border-t border-white/10" />
-        </Reveal>
-      </div>
-    </ViewScene>
-  );
-}
-
-/* ═════════════ PROOF (client logos) ═════════════ */
-
-function LogoRow({ reverse = false }: { reverse?: boolean }) {
-  const list = reverse ? [...CLIENTS].reverse() : CLIENTS;
-  return (
-    <div className="pv-fade-edges overflow-hidden">
-      <div className={`pv-marq ${reverse ? "pv-marq-rev" : ""} flex w-max items-center`} style={{ "--dur": reverse ? "55s" : "45s" } as CSSProperties}>
-        {[...list, ...list].map((c, i) => (
-          <div key={i} className="shrink-0 pr-6" aria-hidden={i >= list.length || undefined}>
-            <div className="h-24 w-44 rounded-2xl bg-white flex items-center justify-center p-4">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/images/clients/${c.file}`} alt={i >= list.length ? "" : c.name} className="max-h-full max-w-full object-contain" loading="lazy" />
-            </div>
-          </div>
-        ))}
-      </div>
-    </div>
-  );
-}
-
-/** A — Counter-rotating logo rails. */
-export function ProofA() {
-  return (
-    <section className="py-20 space-y-5">
-      <div className={`${wrap} mb-6`}><span className="pv-eyebrow">Trusted by Growing Businesses</span></div>
-      <LogoRow />
-      <LogoRow reverse />
-    </section>
-  );
-}
-
-/** B — Logo wall, tiles flip up in sequence. */
-export function ProofB() {
-  return (
-    <section className={`py-24 ${wrap}`}>
-      <div className="grid md:grid-cols-[1fr_2fr] gap-12 items-center">
-        <Reveal>
-          <span className="pv-eyebrow mb-5">Trusted by Growing Businesses</span>
-          <h2 className="font-black text-4xl md:text-5xl leading-[0.95] mt-4">
-            Real operators. <span className="text-white/40">Real results.</span>
-          </h2>
-        </Reveal>
-        <Reveal className="pv-tile-wrap">
-          <div className="grid grid-cols-3 sm:grid-cols-4 gap-3">
-            {CLIENTS.map((c, i) => (
-              <div key={c.file} className="pv-tile aspect-[4/3] rounded-xl bg-white flex items-center justify-center p-4 hover:-translate-y-1 transition-transform" style={{ "--d": `${i * 70}ms` } as CSSProperties}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={`/images/clients/${c.file}`} alt={c.name} className="max-h-full max-w-full object-contain" loading="lazy" />
-              </div>
-            ))}
-          </div>
-        </Reveal>
-      </div>
-    </section>
-  );
-}
-
-/* ═════════════ GROWTH SYSTEM ═════════════ */
-
-function SystemHead({ center = false }: { center?: boolean }) {
-  return (
-    <div className={center ? "text-center max-w-3xl mx-auto" : "max-w-2xl"}>
-      <span className="pv-eyebrow mb-5">The product</span>
-      <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-5">One system. Three outcomes.</h2>
-      <p className="text-white/65 text-lg leading-relaxed">
-        {SYSTEM_INTRO}{" "}
-        <span className="text-[var(--cyan)] font-semibold">You own the data. You own the assets. We deliver the results.</span>
-      </p>
-    </div>
-  );
-}
-
-/** A — Pinned story: the stage holds while three outcomes play through. */
-export function SystemA() {
-  return (
-    <section id="system">
-      <div className={`${wrap} pt-28 pb-10`}>
-        <Reveal><SystemHead /></Reveal>
-      </div>
-      <PinnedScene length={3.2} steps={3}>
-        <div className={`h-full grid md:grid-cols-[0.8fr_1.2fr] gap-10 items-center ${wrap}`}>
-          <div className="flex gap-6">
-            <div className="w-px bg-white/10 relative">
-              <div className="pv-rail-fill absolute inset-0 bg-gradient-to-b from-[var(--cyan)] to-[var(--violet)]" />
-            </div>
-            <ol className="space-y-8">
-              {OUTCOMES.map((o, i) => (
-                <li key={o.label} className="pv-step-tab font-black text-3xl md:text-5xl leading-none" data-i={i}>
-                  <span className="block text-xs tracking-[0.2em] font-bold mb-2 opacity-60">0{i + 1}</span>
-                  {o.label}
-                </li>
-              ))}
-            </ol>
-          </div>
-          <div className="relative h-[62vh]">
-            {OUTCOMES.map((o, i) => (
-              <article key={o.label} className="pv-step-panel rounded-3xl overflow-hidden" data-i={i}>
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={o.img} alt="" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-                <div className="absolute inset-0 bg-gradient-to-t from-[var(--ink)] via-[rgba(5,7,13,0.6)] to-transparent" />
-                <div className="absolute inset-x-0 bottom-0 p-8 md:p-12">
-                  <h3 className="font-black text-3xl md:text-5xl leading-[1] mb-4">{o.headline}</h3>
-                  <p className="text-white/75 text-lg leading-relaxed max-w-[52ch]">{o.body}</p>
-                </div>
-              </article>
-            ))}
-          </div>
-        </div>
-      </PinnedScene>
-      <div className={`${wrap} pb-16`}>
-        <Link href="/solutions" className="pv-btn pv-btn-ghost">How the system works <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
-      </div>
-    </section>
-  );
-}
-
-/** B — Horizontal rail: vertical scroll drives the three outcomes sideways. */
-export function SystemB() {
-  return (
-    <section id="system">
-      <HorizontalScene
-        head={
-          <div className={`${wrap} w-full mb-10`}>
-            <SystemHead />
-          </div>
-        }
-      >
-        {OUTCOMES.map((o, i) => (
-          <article key={o.label} className="relative w-[82vw] md:w-[52vw] h-[52vh] rounded-3xl overflow-hidden shrink-0 border border-white/10">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={o.img} alt="" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
-            <div className="absolute inset-0 bg-gradient-to-tr from-[var(--ink)] via-[rgba(5,7,13,0.7)] to-transparent" />
-            <div className="absolute top-6 left-8 font-black text-[7rem] leading-none text-transparent [-webkit-text-stroke:1.5px_rgba(255,255,255,0.35)]">0{i + 1}</div>
-            <div className="absolute inset-x-0 bottom-0 p-8 md:p-10">
-              <span className="pv-eyebrow mb-3">{o.label}</span>
-              <h3 className="font-black text-2xl md:text-4xl leading-[1.02] mt-3 mb-3">{o.headline}</h3>
-              <p className="text-white/75 leading-relaxed max-w-[52ch]">{o.body}</p>
-            </div>
-          </article>
-        ))}
-        <div className="w-[60vw] md:w-[30vw] h-[52vh] shrink-0 flex items-center">
-          <Link href="/solutions" className="pv-btn pv-btn-primary">How the system works <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
-        </div>
-      </HorizontalScene>
-    </section>
-  );
-}
 
 /* ═════════════ RESULTS ═════════════ */
 
@@ -476,103 +229,378 @@ export function IndustriesB() {
   );
 }
 
-/* ═════════════ TESTIMONIALS ═════════════ */
+/* ═════════════ Round 2 (Dec 11): new options for the segments Joel passed on.
+   Direction taken from what he kept (Industries, Results, Our Work): real
+   photos and real numbers, light sections between dark ones, motion on entry
+   only. Nothing pins the page or holds the scroll. ═════════════ */
 
-/** A — One quote, stage-sized, auto-advancing. */
-export function VoicesA() {
-  const quotes = verifiedQuotes.filter((q) => q.length <= 300);
+function HeroCtas({ light = false }: { light?: boolean }) {
   return (
-    <section className={`py-28 ${wrap}`}>
-      <span className="pv-eyebrow mb-10">From the operators we work with</span>
-      <div className="mt-10"><QuoteRotator quotes={quotes} /></div>
+    <div className="flex flex-wrap items-center gap-4">
+      <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary">
+        Call {BUSINESS.phone}
+      </a>
+      <Link href="/contact" className={`pv-btn ${light ? "pv-btn-navy-ghost" : "pv-btn-ghost"}`}>
+        Book a growth audit <span className="pv-arrow" aria-hidden>&rarr;</span>
+      </Link>
+    </div>
+  );
+}
+
+function Badges({ className = "" }: { className?: string }) {
+  return (
+    <div className={`flex flex-wrap items-center gap-8 md:gap-10 ${className}`}>
+      {BADGES.map((b) => (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img key={b.file} src={`/images/badges/${b.file}`} alt={b.alt} className="h-10 md:h-12 w-auto object-contain opacity-80" loading="lazy" />
+      ))}
+    </div>
+  );
+}
+
+function HeroHeading({ size }: { size: string }) {
+  return (
+    <h1 className={`font-black leading-[0.9] ${size}`}>
+      <span className="pv-line"><span style={{ "--d": "80ms" } as CSSProperties}>Assess.</span></span>
+      <span className="pv-line"><span style={{ "--d": "200ms" } as CSSProperties}>Strategize.</span></span>
+      <span className="pv-line"><span className="pv-grad-text" style={{ "--d": "320ms" } as CSSProperties}>PERFORM.</span></span>
+    </h1>
+  );
+}
+
+/* ═════════════ HERO ═════════════ */
+
+/** C — Video hero with a results bar: the footage stays, the proof sits on top of it. */
+export function HeroC() {
+  return (
+    <ViewScene as="section" className="relative min-h-[100dvh] flex flex-col overflow-hidden">
+      <div className="pv-par-media absolute inset-0">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/backgrounds/hero-poster.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" />
+        <HeroVideoBackground youtubeId="qpT2xpI5Lu4" />
+      </div>
+      <div className="absolute inset-0 bg-gradient-to-r from-[rgba(5,7,13,0.92)] via-[rgba(5,7,13,0.6)] to-[rgba(5,7,13,0.15)]" />
+      <div className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[var(--ink)] to-transparent" />
+
+      <div className={`relative z-10 flex-1 flex flex-col justify-center pt-32 pb-10 w-full ${wrap}`}>
+        <span className="pv-eyebrow mb-6">{HERO.eyebrow}</span>
+        <HeroHeading size="text-[clamp(3rem,7.5vw,7rem)]" />
+        <Reveal delay={450} className="mt-8 max-w-[56ch]">
+          <p className="text-lg md:text-xl leading-relaxed text-white/85">{HERO.sub}</p>
+        </Reveal>
+        <Reveal delay={600} className="mt-9"><HeroCtas /></Reveal>
+      </div>
+
+      <Reveal delay={750} className={`relative z-10 w-full pb-10 ${wrap}`}>
+        <div className="rounded-2xl border border-white/15 bg-[rgba(5,7,13,0.55)] backdrop-blur-md grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-white/10">
+          {TILES.slice(0, 3).map((t) => (
+            <div key={t.unit} className="px-6 py-5 flex items-baseline gap-3">
+              <span className="font-black text-3xl md:text-4xl text-white tabular-nums"><CountUp value={t.stat} /></span>
+              <span className="text-xs font-bold tracking-[0.18em] uppercase text-[var(--cyan)]">{t.unit}</span>
+            </div>
+          ))}
+        </div>
+      </Reveal>
+    </ViewScene>
+  );
+}
+
+const MOSAIC = [
+  ["/images/trades/hvac-0.jpg", "/images/backgrounds/viking-attic-tech.jpg", "/images/trades/roofing-1.jpg"],
+  ["/images/proof/dashboard-results.jpg", "/images/trades/plumbing-1.jpg", "/images/trades/landscaping-1.jpg"],
+];
+
+/** D — Split with the work: copy on the left, real job photos drifting on the right. */
+export function HeroD() {
+  return (
+    <ViewScene as="section" className="relative min-h-[100dvh] overflow-hidden">
+      <div aria-hidden className="absolute inset-0" style={{ background: "radial-gradient(ellipse 60% 60% at 15% 40%, rgba(0,35,102,0.75), transparent 70%), radial-gradient(ellipse 50% 50% at 90% 80%, rgba(159,76,255,0.18), transparent 70%)" }} />
+      <div className={`relative grid lg:grid-cols-[1.05fr_0.95fr] gap-12 items-center min-h-[100dvh] pt-32 pb-16 ${wrap}`}>
+        <div>
+          <span className="pv-eyebrow mb-6">{HERO.eyebrow}</span>
+          <HeroHeading size="text-[clamp(3rem,6.5vw,6.25rem)]" />
+          <Reveal delay={450} className="mt-8 max-w-[54ch]">
+            <p className="text-lg md:text-xl leading-relaxed text-white/80">{HERO.sub}</p>
+          </Reveal>
+          <Reveal delay={600} className="mt-9"><HeroCtas /></Reveal>
+          <Reveal delay={750}><Badges className="mt-12 !gap-6 [&_img]:!h-8 lg:flex-nowrap" /></Reveal>
+        </div>
+        <div className="pv-mosaic relative h-[78vh] min-h-[520px] hidden lg:grid grid-cols-2 gap-4">
+          {MOSAIC.map((col, c) => (
+            <div key={c} className={`flex flex-col gap-4 ${c === 0 ? "pv-col-up" : "pv-col-down pt-16"}`}>
+              {col.map((src, i) => (
+                <Reveal key={src} delay={300 + (c * 3 + i) * 110} className="relative aspect-[4/5] rounded-2xl overflow-hidden border border-white/10">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt="" className="absolute inset-0 w-full h-full object-cover" />
+                </Reveal>
+              ))}
+            </div>
+          ))}
+        </div>
+      </div>
+    </ViewScene>
+  );
+}
+
+/* ═════════════ PROOF (client logos) ═════════════ */
+
+const LOGO_AREA = 5200;
+const RATIOS: Record<string, number> = {
+  "titan-inspection.jpg": 1.49, "viking-hvac.jpg": 2.46, "good-faith-inspections.png": 1.03,
+  "mrwright-flooring.png": 1.15, "outdoor-renovations.jpg": 1.04, "airstrike-hvac.jpg": 1.87,
+  "1874-design-studio.svg": 1.0, "extraordinary-flooring-logo.svg": 1.21, "mrr-color-logo.svg": 1.71,
+  "brand-logo.svg": 2.87, "alpha-solutions.webp": 2.87, "qc-mechanical.png": 3.74,
+};
+function logoSize(file: string, area = LOGO_AREA) {
+  const r = RATIOS[file] ?? 1.5;
+  const h = Math.sqrt(area / r);
+  return { height: `${Math.round(h)}px`, width: `${Math.round(h * r)}px` };
+}
+
+/** C — White strip (the live layout), logos in grey that colour in on hover. */
+export function ProofC() {
+  return (
+    <section className="pv-light bg-white py-12">
+      <p className="text-center text-xs uppercase tracking-[0.22em] text-asp-blue/55 font-bold mb-8 px-4">Trusted by Growing Businesses</p>
+      <div className="pv-fade-edges overflow-hidden">
+        <div className="pv-marq flex w-max items-center" style={{ "--dur": "50s" } as CSSProperties}>
+          {[...CLIENTS, ...CLIENTS].map((c, i) => (
+            <div key={i} className="shrink-0 px-8 md:px-10 flex items-center" aria-hidden={i >= CLIENTS.length || undefined}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/images/clients/${c.file}`} alt={i >= CLIENTS.length ? "" : c.name} style={logoSize(c.file)} className="pv-logo-grey object-contain" loading="lazy" />
+            </div>
+          ))}
+        </div>
+      </div>
     </section>
   );
 }
 
-/** B — Masonry wall with staggered entry. */
-export function VoicesB() {
+/** D — Logo grid on white, cells fade up in sequence, partner badges underneath. */
+export function ProofD() {
   return (
-    <section className={`py-28 ${wrap}`}>
-      <Reveal className="mb-12">
-        <span className="pv-eyebrow mb-5">From the operators we work with</span>
-        <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4">Real operators. Real results.</h2>
-      </Reveal>
-      <div className="columns-1 md:columns-2 lg:columns-3 gap-5">
-        {verifiedQuotes.map((q, i) => (
-          <Reveal key={i} delay={(i % 3) * 120} className="break-inside-avoid mb-5">
-            <figure className="rounded-2xl bg-white/[0.04] border border-white/10 p-7 hover:border-white/25 transition-colors">
-              <blockquote className="text-white/85 leading-relaxed">&ldquo;{q}&rdquo;</blockquote>
-              <figcaption className="mt-5 pt-5 border-t border-white/10 flex items-center justify-between text-sm text-white/55 font-semibold">
-                <Stars /> ASP client
-              </figcaption>
-            </figure>
-          </Reveal>
-        ))}
+    <section className="pv-light bg-white py-20">
+      <div className={wrap}>
+        <Reveal className="text-center mb-10">
+          <span className="pv-eyebrow">Trusted by Growing Businesses</span>
+        </Reveal>
+        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 border-t border-l border-asp-blue/10">
+          {CLIENTS.map((c, i) => (
+            <Reveal key={c.file} delay={i * 60} className="border-r border-b border-asp-blue/10 h-32 flex items-center justify-center p-5 group">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={`/images/clients/${c.file}`} alt={c.name} style={logoSize(c.file, 4200)} className="object-contain transition-transform duration-500 group-hover:scale-110" loading="lazy" />
+            </Reveal>
+          ))}
+        </div>
+        <Reveal delay={300} className="mt-10 rounded-2xl bg-asp-blue px-8 py-6">
+          <Badges className="justify-center" />
+        </Reveal>
       </div>
+    </section>
+  );
+}
+
+/* ═════════════ GROWTH SYSTEM ═════════════ */
+
+function SystemHead({ light = false }: { light?: boolean }) {
+  return (
+    <div className="max-w-3xl">
+      <span className="pv-eyebrow mb-5">The product</span>
+      <h2 className={`font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-5 ${light ? "text-asp-blue" : ""}`}>One system. Three outcomes.</h2>
+      <p className={`text-lg leading-relaxed ${light ? "text-asp-blue/70" : "text-white/65"}`}>
+        {SYSTEM_INTRO}{" "}
+        <span className={`font-semibold ${light ? "text-asp-purple" : "text-[var(--cyan)]"}`}>You own the data. You own the assets. We deliver the results.</span>
+      </p>
+    </div>
+  );
+}
+
+/** C — Three photo columns that rise in sequence; photos wipe open on entry. */
+export function SystemC() {
+  return (
+    <section id="system" className="py-28" style={{ background: "linear-gradient(180deg, var(--ink), #001233 55%, var(--ink))" }}>
+      <div className={wrap}>
+        <Reveal className="mb-14"><SystemHead /></Reveal>
+        <div className="grid md:grid-cols-3 gap-6">
+          {OUTCOMES.map((o, i) => (
+            <Reveal key={o.label} delay={i * 140} as="div" className="group">
+              <div className="pv-wipe relative aspect-[4/5] rounded-2xl overflow-hidden mb-6">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={o.img} alt="" className="absolute inset-0 w-full h-full object-cover transition-transform duration-[1.2s] ease-[cubic-bezier(.16,1,.3,1)] group-hover:scale-105" loading="lazy" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
+                <span className="absolute left-5 bottom-5 text-xs font-bold tracking-[0.2em] uppercase text-white">0{i + 1} · {o.label}</span>
+              </div>
+              <h3 className="font-black text-2xl md:text-[1.7rem] leading-tight mb-3">{o.headline}</h3>
+              <p className="text-white/65 leading-relaxed">{o.body}</p>
+            </Reveal>
+          ))}
+        </div>
+        <Link href="/solutions" className="pv-btn pv-btn-ghost mt-12">How the system works <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
+      </div>
+    </section>
+  );
+}
+
+/** D — Zig-zag rows on a light background; photos wipe in from the side and drift slightly. */
+export function SystemD() {
+  return (
+    <section id="system" className="pv-light bg-asp-surface-light py-28">
+      <div className={wrap}>
+        <Reveal className="mb-16"><SystemHead light /></Reveal>
+        <div className="space-y-20 md:space-y-28">
+          {OUTCOMES.map((o, i) => (
+            <div key={o.label} className="grid md:grid-cols-2 gap-10 md:gap-16 items-center">
+              <Reveal className={i % 2 ? "md:order-2" : ""}>
+                <ViewScene className={`pv-wipe ${i % 2 ? "pv-wipe-r" : ""} relative aspect-[5/4] rounded-3xl overflow-hidden shadow-[0_30px_60px_-30px_rgba(0,35,102,0.55)]`}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={o.img} alt="" className="pv-par-img absolute inset-x-0 -top-[8%] w-full h-[116%] object-cover" loading="lazy" />
+                </ViewScene>
+              </Reveal>
+              <Reveal delay={150}>
+                <span className="text-xs font-bold tracking-[0.2em] uppercase text-asp-purple">0{i + 1} · {o.label}</span>
+                <h3 className="font-black text-3xl md:text-5xl leading-[1] text-asp-blue mt-4 mb-5">{o.headline}</h3>
+                <p className="text-asp-blue/70 text-lg leading-relaxed max-w-[52ch]">{o.body}</p>
+              </Reveal>
+            </div>
+          ))}
+        </div>
+        <Link href="/solutions" className="pv-btn pv-btn-navy mt-16">How the system works <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
+      </div>
+    </section>
+  );
+}
+
+/* ═════════════ TESTIMONIALS ═════════════ */
+
+function QuoteCard({ q, light = true }: { q: string; light?: boolean }) {
+  return (
+    <figure className={`h-full rounded-2xl p-7 flex flex-col ${light ? "bg-white border border-asp-blue/10 shadow-[0_20px_40px_-28px_rgba(0,35,102,0.45)]" : "bg-white/[0.04] border border-white/10"}`}>
+      <Stars />
+      <blockquote className={`mt-4 leading-relaxed flex-1 ${light ? "text-asp-blue/85" : "text-white/85"}`}>&ldquo;{q}&rdquo;</blockquote>
+      <figcaption className={`mt-5 pt-5 border-t text-sm font-semibold ${light ? "border-asp-blue/10 text-asp-blue/55" : "border-white/10 text-white/55"}`}>ASP client</figcaption>
+    </figure>
+  );
+}
+
+/** C — Video interviews first, short quotes underneath. */
+export function VoicesC() {
+  const short = verifiedQuotes.filter((q) => q.length <= 220).slice(0, 3);
+  return (
+    <section className="pv-light bg-asp-surface-light py-28">
+      <div className={wrap}>
+        <Reveal className="max-w-3xl mb-12">
+          <span className="pv-eyebrow mb-5">From the operators we work with</span>
+          <h2 className="font-black text-4xl md:text-6xl leading-[0.95] text-asp-blue mt-4">Real operators. Real results.</h2>
+        </Reveal>
+        <div className="grid md:grid-cols-2 gap-8">
+          <Reveal><VikingInterview /></Reveal>
+          <Reveal delay={150}><QcInterview /></Reveal>
+        </div>
+        <div className="grid md:grid-cols-3 gap-5 mt-12">
+          {short.map((q, i) => (
+            <Reveal key={i} delay={i * 120}><QuoteCard q={q} /></Reveal>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
+/** D — One featured quote beside an interview, then a swipeable row of the rest. */
+export function VoicesD() {
+  const [featured, ...rest] = verifiedQuotes.filter((q) => q.length <= 300);
+  return (
+    <section className="pv-light bg-white py-28 overflow-hidden">
+      <div className={wrap}>
+        <span className="pv-eyebrow mb-10">From the operators we work with</span>
+        <div className="grid lg:grid-cols-[1fr_1.05fr] gap-12 items-center mt-8">
+          <Reveal>
+            <Stars />
+            <blockquote className="font-bold text-2xl md:text-[2.1rem] leading-[1.25] tracking-tight text-asp-blue mt-5">&ldquo;{featured}&rdquo;</blockquote>
+            <p className="mt-6 text-sm font-semibold text-asp-blue/55">ASP client</p>
+          </Reveal>
+          <Reveal delay={150}><VikingInterview /></Reveal>
+        </div>
+      </div>
+      <Reveal delay={200} className="mt-16">
+        <div className="pv-snap flex gap-5 overflow-x-auto snap-x snap-mandatory pb-6 px-[max(1.25rem,calc((100vw-80rem)/2+2rem))]">
+          {rest.map((q, i) => (
+            <div key={i} className="snap-start shrink-0 w-[85vw] sm:w-[380px]"><QuoteCard q={q} /></div>
+          ))}
+        </div>
+        <p className={`${wrap} text-sm text-asp-blue/45 mt-2`}>Swipe or scroll sideways for more.</p>
+      </Reveal>
     </section>
   );
 }
 
 /* ═════════════ OWNERSHIP (Why ASP) ═════════════ */
 
-/** A — Manifesto: the ownership paragraph lights word by word as you scroll. */
-export function WhyA() {
+const PROOF_ICONS: BrandIconName[] = ["key", "respond", "ai", "results"];
+
+/** C — Light section: the ownership promise on the left, four icon cards on the right. */
+export function WhyC() {
   return (
-    <section>
-      <PinnedScene length={2.4}>
-        <div className={`h-full flex flex-col justify-center ${wrap}`}>
-          <span className="pv-eyebrow mb-8">The difference</span>
-          <h2 className="font-black text-2xl md:text-3xl text-[var(--cyan)] mb-8">{WHY_HEAD}</h2>
-          <WordScrub text={WHY_BODY} className="font-bold text-[clamp(1.6rem,3.4vw,3.2rem)] leading-[1.18] tracking-tight max-w-[30ch] md:max-w-none" />
-        </div>
-      </PinnedScene>
-      <div className={`${wrap} grid md:grid-cols-2 gap-x-16 pb-28`}>
-        {PROOFS.map((p, i) => (
-          <Reveal key={p.title} delay={(i % 2) * 120} className="border-t border-white/10 py-10">
-            <div className="flex gap-6">
-              <span className="font-black text-[var(--cyan)] tabular-nums">0{i + 1}</span>
-              <div>
-                <h3 className="font-black text-2xl mb-3">{p.title}</h3>
-                <p className="text-white/65 leading-relaxed">{p.body}</p>
+    <section className="pv-light bg-asp-surface-light py-28">
+      <div className={`grid lg:grid-cols-[0.9fr_1.1fr] gap-14 ${wrap}`}>
+        <Reveal className="self-start lg:sticky lg:top-28">
+          <span className="pv-eyebrow mb-5">The difference</span>
+          <h2 className="font-black text-4xl md:text-5xl leading-[0.98] text-asp-blue mt-4 mb-6">{WHY_HEAD}</h2>
+          <p className="text-asp-blue/70 text-lg leading-relaxed">{WHY_BODY}</p>
+        </Reveal>
+        <div className="grid sm:grid-cols-2 gap-5">
+          {PROOFS.map((p, i) => (
+            <Reveal key={p.title} delay={i * 110}>
+              <div className="h-full rounded-2xl bg-white border border-asp-blue/10 p-7 transition-transform duration-300 hover:-translate-y-1 shadow-[0_20px_40px_-30px_rgba(0,35,102,0.5)]">
+                <BrandIcon name={PROOF_ICONS[i]} />
+                <h3 className="font-black text-xl text-asp-blue mt-5 mb-2">{p.title}</h3>
+                <p className="text-asp-blue/70 leading-relaxed text-[0.95rem]">{p.body}</p>
               </div>
-            </div>
-          </Reveal>
-        ))}
+            </Reveal>
+          ))}
+        </div>
       </div>
     </section>
   );
 }
 
-/** B — Split screen: headline holds on the left while the proof cards stack on the right. */
-export function WhyB() {
+/** D — Team photo behind the promise, slow drift; the four proofs line up along the bottom. */
+export function WhyD() {
   return (
-    <section className={`py-28 ${wrap} grid md:grid-cols-2 gap-12`}>
-      <div className="md:sticky md:top-[16vh] self-start">
-        <span className="pv-eyebrow mb-5">The difference</span>
-        <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-6">{WHY_HEAD}</h2>
-        <p className="text-white/65 text-lg leading-relaxed max-w-[56ch]">{WHY_BODY}</p>
+    <ViewScene as="section" className="relative overflow-hidden py-32">
+      <div className="pv-par-media absolute inset-0">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/backgrounds/team-at-work.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
       </div>
-      <div className="space-y-[10vh] pb-[6vh]">
-        {PROOFS.map((p, i) => (
-          <div key={p.title} className="pv-stack-card rounded-3xl p-10 bg-[var(--ink-2)] border border-white/10 shadow-[0_-24px_60px_-24px_rgba(0,0,0,0.95)]" style={{ "--i": i } as CSSProperties}>
-            <div className="font-black text-6xl text-transparent [-webkit-text-stroke:1.5px_rgba(76,201,240,0.7)] mb-6">0{i + 1}</div>
-            <h3 className="font-black text-3xl mb-3">{p.title}</h3>
-            <p className="text-white/70 text-lg leading-relaxed">{p.body}</p>
-          </div>
-        ))}
+      <div className="absolute inset-0 bg-gradient-to-r from-[rgba(5,7,13,0.95)] via-[rgba(0,18,51,0.85)] to-[rgba(5,7,13,0.6)]" />
+      <div className={`relative ${wrap}`}>
+        <Reveal className="max-w-3xl">
+          <span className="pv-eyebrow mb-5">The difference</span>
+          <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-6">{WHY_HEAD}</h2>
+          <p className="text-white/75 text-lg leading-relaxed">{WHY_BODY}</p>
+        </Reveal>
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-20">
+          {PROOFS.map((p, i) => (
+            <Reveal key={p.title} delay={i * 120}>
+              <div className="pv-rule h-px bg-gradient-to-r from-[var(--cyan)] to-transparent mb-6" />
+              <h3 className="font-black text-xl mb-3">{p.title}</h3>
+              <p className="text-white/65 leading-relaxed text-[0.95rem]">{p.body}</p>
+            </Reveal>
+          ))}
+        </div>
       </div>
-    </section>
+    </ViewScene>
   );
 }
 
 /* ═════════════ FINAL CTA ═════════════ */
 
-function CtaList() {
+function CtaList({ light = false }: { light?: boolean }) {
   return (
     <ul className="space-y-3">
       {DELIVERABLES.map((d) => (
-        <li key={d} className="flex gap-3 text-white/80">
-          <span className="text-[var(--cyan)]" aria-hidden>&#10003;</span>
+        <li key={d} className={`flex gap-3 ${light ? "text-asp-blue/80" : "text-white/80"}`}>
+          <span className={light ? "text-asp-purple" : "text-[var(--cyan)]"} aria-hidden>&#10003;</span>
           {d}
         </li>
       ))}
@@ -580,53 +608,58 @@ function CtaList() {
   );
 }
 
-/** A — Circle wipe: the brand gradient opens out from the centre as the headline settles. */
-export function CtaA() {
+/** C — Joel beside the offer: a person to call, not a form. */
+export function CtaC() {
   return (
-    <PinnedScene length={2}>
-      <div className="pv-cta-a-bg absolute inset-0" style={{ background: "radial-gradient(ellipse at 30% 20%, #0a2a6b, #002366 40%, #1a0b3d 100%)" }} />
-      <div className={`relative h-full flex flex-col justify-center ${wrap}`}>
-        <span className="pv-eyebrow mb-6">Take the Next Step</span>
-        <h2 className="pv-cta-a-title origin-left font-black text-[clamp(2.6rem,6.5vw,6rem)] leading-[0.95] max-w-[16ch]">
-          Ready to Take Control of Your Marketing?
-        </h2>
-        <div className="pv-cta-a-rest grid md:grid-cols-2 gap-10 mt-10">
-          <div>
-            <p className="text-white/80 text-lg leading-relaxed mb-8 max-w-[52ch]">{CTA_BODY}</p>
-            <div className="flex flex-wrap gap-4">
-              <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary">Call {BUSINESS.phone}</a>
-              <Link href="/contact" className="pv-btn pv-btn-ghost">Get Started Now <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
-            </div>
+    <section className="relative overflow-hidden" style={{ background: "radial-gradient(ellipse 70% 80% at 80% 60%, #0b3f8c, #002366 45%, #001233 100%)" }}>
+      <div className={`relative grid lg:grid-cols-[1.15fr_0.85fr] gap-10 items-end pt-24 ${wrap}`}>
+        <Reveal className="pb-24">
+          <span className="pv-eyebrow mb-6">Take the Next Step</span>
+          <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-4">Ready to Take Control of Your Marketing?</h2>
+          <p className="text-[var(--cyan)] font-bold text-lg mb-4">Ready to Break Your Revenue Barrier?</p>
+          <p className="text-white/75 leading-relaxed mb-8 max-w-[56ch]">{CTA_BODY}</p>
+          <div className="flex flex-wrap gap-4 mb-10">
+            <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary">Call {BUSINESS.phone}</a>
+            <Link href="/contact" className="pv-btn pv-btn-ghost">Get Started Now <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
           </div>
+          <h3 className="font-bold text-lg mb-4">What You&apos;ll Get:</h3>
           <CtaList />
-        </div>
+        </Reveal>
+        <Reveal delay={200} className="relative hidden lg:block self-end">
+          <div aria-hidden className="absolute inset-x-6 bottom-0 h-3/4 rounded-t-full" style={{ background: "radial-gradient(circle at 50% 70%, rgba(76,201,240,0.45), rgba(159,76,255,0.25) 45%, transparent 70%)" }} />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/team/joel-cutout.webp" alt="Joel Keith, ASP" className="pv-rise-img rounded-t-[2rem] relative w-full max-w-[460px] mx-auto h-auto" loading="lazy" />
+        </Reveal>
       </div>
-    </PinnedScene>
+    </section>
   );
 }
 
-/** B — Spotlight card: the border follows the cursor. */
-export function CtaB() {
+/** D — Full-bleed job-site photo with a slow drift and a single, large call button. */
+export function CtaD() {
   return (
-    <section className={`py-28 ${wrap}`}>
-      <Reveal>
-        <Spotlight className="rounded-[2rem] bg-[var(--ink-2)] p-10 md:p-16 grid md:grid-cols-[1.2fr_1fr] gap-12">
-          <div>
-            <span className="pv-eyebrow mb-6">Take the Next Step</span>
-            <h2 className="font-black text-4xl md:text-6xl leading-[0.95] mt-4 mb-4">Ready to Take Control of Your Marketing?</h2>
-            <p className="text-[var(--cyan)] font-bold text-lg mb-4">Ready to Break Your Revenue Barrier?</p>
-            <p className="text-white/70 leading-relaxed mb-8 max-w-[52ch]">{CTA_BODY}</p>
-            <div className="flex flex-wrap gap-4">
-              <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary">Call {BUSINESS.phone}</a>
-              <Link href="/contact" className="pv-btn pv-btn-ghost">Get Started Now <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
-            </div>
-          </div>
-          <div className="rounded-2xl bg-white/[0.03] border border-white/10 p-8 self-center">
-            <h3 className="font-bold text-xl mb-6">What You&apos;ll Get:</h3>
-            <CtaList />
-          </div>
-        </Spotlight>
-      </Reveal>
-    </section>
+    <ViewScene as="section" className="relative overflow-hidden py-32 md:py-40 text-center">
+      <div className="pv-par-media absolute inset-0">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img src="/images/backgrounds/viking-rooftop-crew.jpg" alt="" className="absolute inset-0 w-full h-full object-cover" loading="lazy" />
+      </div>
+      <div className="absolute inset-0 bg-[rgba(0,18,51,0.82)]" />
+      <div className={`relative ${wrap} max-w-4xl`}>
+        <Reveal>
+          <span className="pv-eyebrow mb-6">Take the Next Step</span>
+          <h2 className="font-black text-4xl md:text-7xl leading-[0.95] mt-4 mb-6">Ready to Take Control of Your Marketing?</h2>
+          <p className="text-white/80 text-lg leading-relaxed mb-10 max-w-[60ch] mx-auto">{CTA_BODY}</p>
+        </Reveal>
+        <Reveal delay={150} className="flex flex-wrap justify-center gap-4">
+          <a href={`tel:${BUSINESS.phoneLink}`} className="pv-btn pv-btn-primary text-lg px-9 py-5">Call {BUSINESS.phone}</a>
+          <Link href="/contact" className="pv-btn pv-btn-ghost text-lg px-9 py-5">Get Started Now <span className="pv-arrow" aria-hidden>&rarr;</span></Link>
+        </Reveal>
+        <Reveal delay={300} className="mt-12 flex flex-wrap justify-center gap-3">
+          {DELIVERABLES.map((d) => (
+            <span key={d} className="rounded-full border border-white/20 bg-white/5 backdrop-blur px-4 py-2 text-sm text-white/85">{d}</span>
+          ))}
+        </Reveal>
+      </div>
+    </ViewScene>
   );
 }

@@ -4,22 +4,22 @@ import { PortfolioShowcase } from "@/components/sections/PortfolioShowcase";
 import { PricingCards } from "@/components/sections/PricingCards";
 import { FAQSection } from "@/components/sections/FAQSection";
 import {
-  CtaA,
-  CtaB,
-  HeroA,
-  HeroB,
+  CtaC,
+  CtaD,
+  HeroC,
+  HeroD,
   IndustriesA,
   IndustriesB,
-  ProofA,
-  ProofB,
+  ProofC,
+  ProofD,
   ResultsA,
   ResultsB,
-  SystemA,
-  SystemB,
-  VoicesA,
-  VoicesB,
-  WhyA,
-  WhyB,
+  SystemC,
+  SystemD,
+  VoicesC,
+  VoicesD,
+  WhyC,
+  WhyD,
 } from "@/components/preview/sections";
 import { OptionSwitcher, type Segment } from "@/components/preview/OptionSwitcher";
 
@@ -28,29 +28,32 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+/*
+  Round 2 (Dec 11). Joel kept Industries, Results and Our Work; the other
+  segments carry new options, lettered C and D so they never get confused
+  with the round-1 options he passed on.
+*/
 const SEGMENTS: Segment[] = [
-  { key: "hero", name: "Hero", a: "Cinematic shrink", b: "Type as a window" },
-  { key: "proof", name: "Client logos", a: "Counter-rotating rails", b: "Logo wall flip-in" },
-  { key: "system", name: "Growth System", a: "Pinned story", b: "Horizontal rail" },
-  { key: "voices", name: "Testimonials", a: "Single spotlight quote", b: "Masonry wall" },
-  { key: "industries", name: "Industries", a: "Expanding panels", b: "Kinetic type drift" },
-  { key: "results", name: "Results", a: "Ledger count-up", b: "Stacked cards" },
-  { key: "why", name: "Ownership", a: "Scroll-lit manifesto", b: "Split sticky stack" },
-  { key: "cta", name: "Final CTA", a: "Circle wipe", b: "Cursor spotlight" },
+  { key: "hero", name: "Hero", options: { c: "Video + results bar", d: "Split with job photos" } },
+  { key: "proof", name: "Client logos", options: { c: "White strip, grey to colour", d: "Logo grid + partner badges" } },
+  { key: "system", name: "Growth System", options: { c: "Three photo columns", d: "Zig-zag rows (light)" } },
+  { key: "voices", name: "Testimonials", options: { c: "Video interviews first", d: "Featured quote + swipe row" } },
+  { key: "industries", name: "Industries (kept)", options: { a: "Expanding panels", b: "Kinetic type drift" } },
+  { key: "results", name: "Results (kept)", options: { a: "Ledger count-up", b: "Stacked cards" } },
+  { key: "why", name: "Ownership", options: { c: "Icon cards (light)", d: "Team photo backdrop" } },
+  { key: "cta", name: "Final CTA", options: { c: "Joel beside the offer", d: "Full-bleed job photo" } },
 ];
 
-const PICK = {
-  hero: [HeroA, HeroB],
-  proof: [ProofA, ProofB],
-  system: [SystemA, SystemB],
-  voices: [VoicesA, VoicesB],
-  industries: [IndustriesA, IndustriesB],
-  results: [ResultsA, ResultsB],
-  why: [WhyA, WhyB],
-  cta: [CtaA, CtaB],
-} as const;
-
-type Key = keyof typeof PICK;
+const PICK: Record<string, Record<string, () => React.ReactElement>> = {
+  hero: { c: HeroC, d: HeroD },
+  proof: { c: ProofC, d: ProofD },
+  system: { c: SystemC, d: SystemD },
+  voices: { c: VoicesC, d: VoicesD },
+  industries: { a: IndustriesA, b: IndustriesB },
+  results: { a: ResultsA, b: ResultsB },
+  why: { c: WhyC, d: WhyD },
+  cta: { c: CtaC, d: CtaD },
+};
 
 export default async function HomePreview({
   searchParams,
@@ -59,10 +62,14 @@ export default async function HomePreview({
 }) {
   const sp = await searchParams;
   const choice = Object.fromEntries(
-    SEGMENTS.map((s) => [s.key, sp[s.key] === "b" ? "b" : "a"])
-  ) as Record<Key, "a" | "b">;
-  const render = (k: Key) => {
-    const C = PICK[k][choice[k] === "b" ? 1 : 0];
+    SEGMENTS.map((s) => {
+      const keys = Object.keys(s.options);
+      const v = sp[s.key];
+      return [s.key, typeof v === "string" && keys.includes(v) ? v : keys[0]];
+    })
+  ) as Record<string, string>;
+  const render = (k: string) => {
+    const C = PICK[k][choice[k]];
     return <C />;
   };
 

@@ -2,24 +2,25 @@
 
 import { useState } from "react";
 
-export type Segment = { key: string; name: string; a: string; b: string };
+export type Segment = { key: string; name: string; options: Record<string, string> };
 
-/** Floating review panel: pick option A or B per segment; choice lives in the URL. */
+/** Floating review panel: pick an option per segment; choice lives in the URL. */
 export function OptionSwitcher({
   segments,
   choice,
 }: {
   segments: Segment[];
-  choice: Record<string, "a" | "b">;
+  choice: Record<string, string>;
 }) {
   const [open, setOpen] = useState(true);
-  const href = (key: string, v: "a" | "b") => {
+  const href = (key: string, v: string) => {
     const p = new URLSearchParams(choice);
     p.set(key, v);
     return `?${p.toString()}`;
   };
-  const allHref = (v: "a" | "b") =>
-    `?${new URLSearchParams(Object.fromEntries(segments.map((s) => [s.key, v]))).toString()}`;
+  // "All first" / "All second" pick the same column in every segment.
+  const allHref = (n: 0 | 1) =>
+    `?${new URLSearchParams(Object.fromEntries(segments.map((s) => [s.key, Object.keys(s.options)[n]]))).toString()}`;
 
   return (
     <aside className="fixed bottom-4 right-4 z-50 text-sm text-white font-sans">
@@ -32,15 +33,15 @@ export function OptionSwitcher({
             </button>
           </div>
           <div className="flex gap-2 mb-4">
-            <a href={allHref("a")} className="flex-1 text-center rounded-lg border border-white/15 py-1.5 hover:bg-white/10">All A</a>
-            <a href={allHref("b")} className="flex-1 text-center rounded-lg border border-white/15 py-1.5 hover:bg-white/10">All B</a>
+            <a href={allHref(0)} className="flex-1 text-center rounded-lg border border-white/15 py-1.5 hover:bg-white/10">All first</a>
+            <a href={allHref(1)} className="flex-1 text-center rounded-lg border border-white/15 py-1.5 hover:bg-white/10">All second</a>
           </div>
           <ul className="space-y-3">
             {segments.map((s) => (
               <li key={s.key}>
                 <div className="text-white/50 text-[11px] uppercase tracking-wider mb-1">{s.name}</div>
                 <div className="grid grid-cols-2 gap-1.5">
-                  {(["a", "b"] as const).map((v) => (
+                  {Object.entries(s.options).map(([v, label]) => (
                     <a
                       key={v}
                       href={href(s.key, v)}
@@ -51,7 +52,7 @@ export function OptionSwitcher({
                           : "border-white/15 text-white/75 hover:bg-white/10"
                       }`}
                     >
-                      {v.toUpperCase()} · {v === "a" ? s.a : s.b}
+                      {v.toUpperCase()} · {label}
                     </a>
                   ))}
                 </div>

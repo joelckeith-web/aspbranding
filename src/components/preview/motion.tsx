@@ -48,50 +48,6 @@ function useFrame(cb: () => void) {
   }, []);
 }
 
-/**
- * A pinned scene: the outer block is `length` viewports tall, the inner stage
- * sticks for the duration. Writes --p (0..1) and data-step (0..steps-1).
- */
-export function PinnedScene({
-  length = 2.5,
-  steps,
-  className = "",
-  stageClassName = "",
-  children,
-}: {
-  length?: number;
-  steps?: number;
-  className?: string;
-  stageClassName?: string;
-  children: ReactNode;
-}) {
-  const ref = useRef<HTMLDivElement>(null);
-  useFrame(() => {
-    const el = ref.current;
-    if (!el) return;
-    const r = el.getBoundingClientRect();
-    const travel = r.height - window.innerHeight;
-    const p = travel > 0 ? clamp(-r.top / travel) : 1;
-    el.style.setProperty("--p", p.toFixed(4));
-    if (steps) {
-      const s = Math.min(steps - 1, Math.floor(p * steps));
-      if (el.dataset.step !== String(s)) el.dataset.step = String(s);
-    }
-  });
-  return (
-    <div
-      ref={ref}
-      className={`pv-pin relative ${className}`}
-      data-step="0"
-      style={{ height: `${length * 100}dvh`, "--p": 0 } as CSSProperties}
-    >
-      <div className={`sticky top-0 h-[100dvh] overflow-hidden ${stageClassName}`}>
-        {children}
-      </div>
-    </div>
-  );
-}
-
 /** Progress of an element passing through the viewport (enter bottom → leave top). */
 export function ViewScene({
   className = "",
@@ -114,54 +70,6 @@ export function ViewScene({
     <Tag ref={ref} className={className} style={{ "--p": 0 } as CSSProperties}>
       {children}
     </Tag>
-  );
-}
-
-/** Horizontal rail driven by vertical scroll. Measures its own travel. */
-export function HorizontalScene({
-  className = "",
-  children,
-  head,
-}: {
-  className?: string;
-  children: ReactNode;
-  head?: ReactNode;
-}) {
-  const outer = useRef<HTMLDivElement>(null);
-  const track = useRef<HTMLDivElement>(null);
-  const [h, setH] = useState("300dvh");
-  useEffect(() => {
-    const measure = () => {
-      const t = track.current;
-      if (!t) return;
-      const dx = Math.max(0, t.scrollWidth - window.innerWidth);
-      outer.current?.style.setProperty("--dx", `${dx}px`);
-      setH(`calc(100dvh + ${dx}px)`);
-    };
-    measure();
-    window.addEventListener("resize", measure);
-    return () => window.removeEventListener("resize", measure);
-  }, []);
-  useFrame(() => {
-    const el = outer.current;
-    if (!el) return;
-    const r = el.getBoundingClientRect();
-    const travel = r.height - window.innerHeight;
-    el.style.setProperty("--p", (travel > 0 ? clamp(-r.top / travel) : 0).toFixed(4));
-  });
-  return (
-    <div ref={outer} className={`relative ${className}`} style={{ height: h, "--p": 0 } as CSSProperties}>
-      <div className="sticky top-0 h-[100dvh] overflow-hidden flex flex-col justify-center">
-        {head}
-        <div
-          ref={track}
-          className="flex w-max gap-6 lg:gap-10 px-[6vw] will-change-transform"
-          style={{ transform: "translate3d(calc(var(--p) * var(--dx, 0px) * -1), 0, 0)" }}
-        >
-          {children}
-        </div>
-      </div>
-    </div>
   );
 }
 
@@ -248,46 +156,5 @@ export function CountUp({ value, className = "" }: { value: string; className?: 
     <span ref={ref} className={`tabular-nums ${className}`} aria-label={value}>
       <span aria-hidden>{m ? `${m[1]}${n}${m[3]}` : value}</span>
     </span>
-  );
-}
-
-/**
- * Scroll-scrubbed reading: each word brightens as the pinned scene advances.
- * Word i lights when --p passes i/total.
- */
-export function WordScrub({ text, className = "" }: { text: string; className?: string }) {
-  const words = text.split(" ");
-  return (
-    <p className={className}>
-      {words.map((w, i) => (
-        <span
-          key={i}
-          className="pv-word"
-          style={{ "--i": i / words.length } as CSSProperties}
-        >
-          {w}{" "}
-        </span>
-      ))}
-    </p>
-  );
-}
-
-/** Cursor-follow spotlight: writes --mx/--my on pointer move. */
-export function Spotlight({ children, className = "" }: { children: ReactNode; className?: string }) {
-  const ref = useRef<HTMLDivElement>(null);
-  return (
-    <div
-      ref={ref}
-      className={`pv-spotlight ${className}`}
-      onPointerMove={(e) => {
-        const el = ref.current;
-        if (!el) return;
-        const r = el.getBoundingClientRect();
-        el.style.setProperty("--mx", `${e.clientX - r.left}px`);
-        el.style.setProperty("--my", `${e.clientY - r.top}px`);
-      }}
-    >
-      {children}
-    </div>
   );
 }
