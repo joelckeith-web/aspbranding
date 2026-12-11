@@ -14,6 +14,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
   { path: "/pricing", priority: 0.9, changeFrequency: "monthly" },
   { path: "/case-studies", priority: 0.8, changeFrequency: "monthly" },
   { path: "/seo", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/jacksonville", priority: 0.8, changeFrequency: "monthly" },
   { path: "/ppc", priority: 0.9, changeFrequency: "monthly" },
   { path: "/meta-ads", priority: 0.8, changeFrequency: "monthly" },
   { path: "/custom-ai-solutions", priority: 0.8, changeFrequency: "monthly" },

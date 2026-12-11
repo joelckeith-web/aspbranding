@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { PreferredSourceLink } from "@/components/layout/PreferredSourceLink";
+import { FooterPhone } from "@/components/layout/FooterPhone";
 import { BUSINESS, FOOTER_SYSTEM, FOOTER_COMPANY, FOOTER_PRODUCTS, FOOTER_GUIDES } from "@/lib/constants";
 
 export function Footer() {
@@ -115,12 +116,7 @@ export function Footer() {
             </h3>
             <ul className="space-y-3">
               <li>
-                <a
-                  href={`tel:${BUSINESS.phoneLink}`}
-                  className="text-white/60 hover:text-asp-blue-light transition-colors duration-150 no-underline text-sm"
-                >
-                  {BUSINESS.phone}
-                </a>
+                <FooterPhone className="text-white/60 hover:text-asp-blue-light transition-colors duration-150 no-underline text-sm" />
               </li>
               <li>
                 <a
