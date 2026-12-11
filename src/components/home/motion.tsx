@@ -1,7 +1,7 @@
 "use client";
 
 /*
-  Motion primitives for the /preview/home design study.
+  Motion primitives for the homepage.
   No animation library: one passive scroll listener per scene writes CSS
   variables (--p = 0..1 progress) straight onto the element, so React never
   re-renders on scroll. All movement is transform/opacity/clip-path in CSS.

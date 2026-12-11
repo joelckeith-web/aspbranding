@@ -1,5 +1,5 @@
-/* /preview/home design study. Everything is scoped under .pv so nothing
-   leaks into the live site. Motion = transform / opacity / clip-path only. */
+/* Homepage redesign (2026-12-11). Everything is scoped under .pv so nothing
+   leaks into other pages. Motion = transform / opacity / clip-path only. */
 
 .pv {
   --ink: #05070d;
