@@ -40,10 +40,13 @@ const esc = (v: unknown) =>
 const str = (v: unknown) => (typeof v === "string" ? v : "");
 
 function fillTokens(text: string): string {
-  return fillDateJan13(text, "to be announced (we will email you the date)").replaceAll(
-    "{{ZOOM_LINK}}",
-    WEBINAR_JAN13.zoomUrl ?? "the Zoom link (it comes in a separate email before the webinar)",
-  );
+  const t = WEBINAR_JAN13.zoomUrl
+    ? text
+    : text.replace(
+        /Use this link to join\.\s*\{\{ZOOM_LINK\}\}/,
+        "I will email you the date, the time and the Zoom link as soon as they are set.",
+      );
+  return fillDateJan13(t).replaceAll("{{ZOOM_LINK}}", WEBINAR_JAN13.zoomUrl ?? "");
 }
 
 export async function POST(request: Request) {
@@ -101,8 +104,8 @@ export async function POST(request: Request) {
 
     const testLead = isTestLead(email);
 
-    // Launch gate: real sign-ups stay closed until the date and Zoom link are set.
-    if (!testLead && (!WEBINAR_JAN13.dateLabel || !WEBINAR_JAN13.zoomUrl)) {
+    // Kill switch. Sign-ups are open while the date is TBD (Joel 2026-12-11).
+    if (!testLead && !WEBINAR_JAN13.open) {
       return NextResponse.json({ error: "Sign-ups open soon. Please check back." }, { status: 503 });
     }
 

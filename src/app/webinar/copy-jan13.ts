@@ -83,7 +83,7 @@ export const WEBINAR_JAN13_COPY: WebinarJan13Copy = {
     },
     {
       "q": "How do I get the link?",
-      "a": "The Zoom link arrives in your confirmation email after you sign up."
+      "a": "The Zoom link comes by email. If you sign up before the date is set, we email it to you as soon as it is."
     },
     {
       "q": "Will there be a replay?",
@@ -97,7 +97,7 @@ export const WEBINAR_JAN13_COPY: WebinarJan13Copy = {
   },
   "form": {
     "heading": "Sign up to get the Zoom link.",
-    "subtext": "It is free, and your Zoom link arrives in the confirmation email.",
+    "subtext": "It is free, and we email you the Zoom link.",
     "submitLabel": "Send me the link"
   },
   "confirmationEmail": {

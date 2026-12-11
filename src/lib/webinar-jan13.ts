@@ -3,14 +3,18 @@
 // /api/webinar/jan-13. Kept apart from src/lib/webinar.ts (December 9) so the
 // December reminder and follow-up crons never see January registrants.
 //
-// zoomUrl null keeps real sign-ups closed (the route answers 503).
+// Date TBD (Joel 2026-12-11): sign-ups open now with dateLabel, startsAt and
+// zoomUrl null. The page says "in January (date and time to be announced)" and
+// the confirmation email promises the date, time and Zoom link by email later.
+// `open: false` closes real sign-ups (the route answers 503).
 
 export const WEBINAR_JAN13 = {
-  name: "2027 Marketing Budget (Jan 13)",
+  name: "2027 Marketing Budget (January)",
   title: "Your 2027 Marketing Budget: What to Spend and What a Customer Should Cost You",
-  dateLabel: "Wednesday, January 13 at 2:00 PM ET" as string | null,
+  dateLabel: null as string | null,
   zoomUrl: null as string | null,
-  startsAt: "2027-01-13T14:00:00-05:00" as string | null,
+  open: true,
+  startsAt: null as string | null,
   /** Tab in WEBINAR_SHEET_ID. December uses "Registrations". */
   sheetTab: "Jan 13",
   newsletterTag: "webinar-jan-13-registrant",
@@ -31,7 +35,9 @@ export const TRADES = [
   NOT_HOME_SERVICE,
 ] as const;
 
-export function fillDateJan13(text: string, fallback = "Date coming soon"): string {
+export const DATE_TBD = "in January (date and time to be announced)";
+
+export function fillDateJan13(text: string, fallback = "January, date and time to be announced"): string {
   if (WEBINAR_JAN13.dateLabel) return text.replaceAll("{{DATE}}", WEBINAR_JAN13.dateLabel);
-  return text.replaceAll(" on {{DATE}}", "").replaceAll("{{DATE}}", fallback);
+  return text.replaceAll(" on {{DATE}}", ` ${DATE_TBD}`).replaceAll("{{DATE}}", fallback);
 }
