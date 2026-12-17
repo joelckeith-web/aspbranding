@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.aspbranding.com/privacy-policy" },
 };
 
-const LAST_UPDATED = "April 24, 2026";
+const LAST_UPDATED = "December 17, 2026";
 
 export default function PrivacyPolicyPage() {
   return (
@@ -54,7 +54,7 @@ export default function PrivacyPolicyPage() {
               <strong>Technical information.</strong> IP address, browser type, device and operating system, referring URL, pages viewed, timestamps, and interaction events captured through server logs and analytics.
             </li>
             <li>
-              <strong>Cookies and similar technologies.</strong> First- and third-party cookies set by Google Analytics, Google Tag Manager, Meta (Facebook) Pixel, Crazy Egg, and reCAPTCHA Enterprise for analytics, advertising measurement, security, and user-experience research.
+              <strong>Cookies and similar technologies.</strong> First- and third-party cookies set by Google Analytics, Google Tag Manager, Meta (Facebook) Pixel and reCAPTCHA Enterprise for analytics, advertising measurement, security, and user-experience research.
             </li>
           </ul>
 
@@ -79,7 +79,6 @@ export default function PrivacyPolicyPage() {
           <ul className="list-disc pl-6 space-y-2 text-gray-600 leading-relaxed mb-6">
             <li><strong>Google</strong> (Analytics, Tag Manager, reCAPTCHA Enterprise)</li>
             <li><strong>Meta Platforms</strong> (Facebook Pixel for advertising measurement)</li>
-            <li><strong>Crazy Egg</strong> (heatmap and session replay for UX research)</li>
             <li><strong>Vercel</strong> (website hosting, edge caching)</li>
             <li><strong>Gmail / Google Workspace</strong> (email delivery for form submissions and newsletter notifications)</li>
             <li><strong>Beehiiv</strong> (newsletter subscriber management, when active)</li>

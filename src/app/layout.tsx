@@ -1,7 +1,6 @@
 import { SiteSchema } from "@/components/schema/SiteSchema";
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
@@ -100,7 +99,6 @@ export default function RootLayout({
         />
         <link rel="preconnect" href="https://www.youtube-nocookie.com" />
         <link rel="preconnect" href="https://www.google.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://script.crazyegg.com" />
       </head>
       <body className="font-sans text-black bg-white antialiased">
         <SiteSchema />
@@ -115,11 +113,6 @@ export default function RootLayout({
         <Header />
         {children}
         <Footer />
-        <Script
-          id="crazyegg"
-          src="//script.crazyegg.com/pages/scripts/0114/6671.js"
-          strategy="lazyOnload"
-        />
       </body>
     </html>
   );
