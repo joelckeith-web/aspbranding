@@ -1,0 +1,344 @@
+/* Homepage redesign (2026-12-11). Everything is scoped under .pv so nothing
+   leaks into other pages. Motion = transform / opacity / clip-path only. */
+
+.pv {
+  --ink: #05070d;
+  --ink-2: #0a0f1c;
+  --cyan: #4cc9f0;
+  --violet: #9f4cff;
+  background: var(--ink);
+  color: #fff;
+}
+
+/* Film grain: one fixed layer, no repaint on scroll. */
+.pv::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 40;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.pv h1,
+.pv h2,
+.pv h3 {
+  text-wrap: balance;
+  letter-spacing: -0.03em;
+}
+.pv p {
+  text-wrap: pretty;
+}
+
+/* Text lift: a soft shadow under all type so it sits up off the background.
+   Dark on dark sections; a faint navy shadow on the white and light-grey ones. */
+.pv :is(h1, h2, h3, h4, p, blockquote, li, figcaption, .pv-eyebrow) {
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.45), 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.pv :is(.bg-white, .bg-asp-surface-light, .pv-light) :is(h1, h2, h3, h4, p, blockquote, li, figcaption, .pv-eyebrow, span) {
+  text-shadow: 0 2px 10px rgba(0, 35, 102, 0.12), 0 1px 1px rgba(0, 35, 102, 0.08);
+}
+/* Gradient and outlined text are painted through the glyphs, so no shadow. */
+.pv :is(.pv-grad-text, .pv-outline-num, .hero-text-gradient) {
+  text-shadow: none;
+}
+
+.pv-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+.pv-eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 1px;
+  background: currentColor;
+}
+
+/* Buttons with press feedback */
+.pv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 1rem 1.75rem;
+  transition: transform 0.25s cubic-bezier(0.2, 0.8, 0.2, 1), background 0.25s, color 0.25s,
+    box-shadow 0.25s;
+  text-decoration: none;
+}
+.pv-btn:hover {
+  transform: translateY(-2px);
+}
+.pv-btn:active {
+  transform: translateY(0) scale(0.98);
+}
+.pv-btn:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+.pv-btn-primary {
+  background: #fff;
+  color: #002366;
+  box-shadow: 0 10px 40px -10px rgba(76, 201, 240, 0.55);
+}
+.pv-btn-ghost {
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+.pv-btn-ghost:hover {
+  border-color: #fff;
+  background: rgba(255, 255, 255, 0.06);
+}
+.pv-btn .pv-arrow {
+  transition: transform 0.25s;
+}
+.pv-btn:hover .pv-arrow {
+  transform: translateX(4px);
+}
+
+/* ── Reveal (one-shot, staggered with --d) ── */
+.pv-reveal {
+  opacity: 0;
+  transform: translate3d(0, 36px, 0);
+  filter: blur(6px);
+  transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0ms),
+    transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0ms),
+    filter 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) var(--d, 0ms);
+}
+.pv-reveal[data-in="true"] {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+
+/* Mask-line reveal for display type on load */
+@keyframes pv-rise {
+  from {
+    transform: translate3d(0, 110%, 0) rotate(4deg);
+  }
+  to {
+    transform: none;
+  }
+}
+.pv-line {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.06em;
+}
+.pv-line > span {
+  display: inline-block;
+  animation: pv-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: var(--d, 0ms);
+}
+
+.pv-grad-text {
+  background: linear-gradient(100deg, var(--cyan) 0%, #b98bff 45%, var(--violet) 70%, var(--cyan) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: pv-sheen 6s linear infinite;
+}
+@keyframes pv-sheen {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* Marquees */
+@keyframes pv-marq {
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+.pv-marq {
+  animation: pv-marq var(--dur, 40s) linear infinite;
+}
+.pv-fade-edges {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+}
+
+/* ── Results A: outline numbers fill on entry ── */
+.pv-outline-num {
+  color: transparent;
+  -webkit-text-stroke: 1.5px rgba(159, 76, 255, 0.9);
+  background: linear-gradient(90deg, var(--violet), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  background-size: 0% 100%;
+  background-repeat: no-repeat;
+  transition: background-size 1.4s cubic-bezier(0.16, 1, 0.3, 1) 0.3s;
+}
+.pv-reveal[data-in="true"] .pv-outline-num {
+  background-size: 100% 100%;
+}
+.pv-rule {
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.pv-reveal[data-in="true"] .pv-rule {
+  transform: scaleX(1);
+}
+
+/* ── Industries A: expanding panels ── */
+.pv-panels {
+  display: flex;
+  gap: 0.5rem;
+  height: 52vh;
+  min-height: 380px;
+}
+.pv-panel {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  transition: flex 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+  cursor: pointer;
+}
+.pv-panel:hover,
+.pv-panel:focus-within,
+.pv-panel:focus {
+  flex: 5;
+}
+/* Roofing (the first panel) starts open and closes while another panel is
+   hovered or focused, then reopens when the pointer leaves the row. */
+.pv-panels:not(:hover):not(:focus-within) .pv-panel:first-child {
+  flex: 5;
+}
+.pv-panels:not(:hover):not(:focus-within) .pv-panel:first-child img {
+  transform: scale(1.06);
+  filter: none;
+}
+.pv-panels:not(:hover):not(:focus-within) .pv-panel:first-child .pv-panel-name {
+  opacity: 0;
+}
+.pv-panels:not(:hover):not(:focus-within) .pv-panel:first-child .pv-panel-body {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.25s;
+}
+.pv-panel img {
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.7s;
+  filter: grayscale(0.7) brightness(0.6);
+}
+.pv-panel:hover img,
+.pv-panel:focus img {
+  transform: scale(1.06);
+  filter: none;
+}
+.pv-panel .pv-panel-name {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  transition: opacity 0.3s;
+}
+.pv-panel .pv-panel-body {
+  opacity: 0;
+  transform: translate3d(0, 16px, 0);
+  transition: opacity 0.4s 0s, transform 0.4s 0s;
+}
+.pv-panel:hover .pv-panel-name,
+.pv-panel:focus .pv-panel-name {
+  opacity: 0;
+}
+.pv-panel:hover .pv-panel-body,
+.pv-panel:focus .pv-panel-body {
+  opacity: 1;
+  transform: none;
+  transition-delay: 0.25s;
+}
+@media (max-width: 767px) {
+  .pv-panels {
+    flex-direction: column;
+    height: auto;
+  }
+  .pv-panel {
+    height: 180px;
+    flex: none;
+  }
+  .pv-panel img {
+    filter: brightness(0.55);
+  }
+  .pv-panel .pv-panel-name {
+    writing-mode: horizontal-tb;
+    transform: none;
+    opacity: 0;
+  }
+  .pv-panel .pv-panel-body {
+    opacity: 1;
+    transform: none;
+  }
+  .pv-panels:not(:hover):not(:focus-within) .pv-panel:first-child {
+    flex: none;
+  }
+}
+
+/* Light sections: navy text, purple accents (matches the live "Our work" strip). */
+.pv-light {
+  color: #002366;
+}
+.pv-light .pv-eyebrow {
+  color: #9f4cff;
+}
+/* Slow drift for full-bleed photos inside a ViewScene (never pinned). */
+.pv-par-media {
+  transform: translate3d(0, calc((var(--p) - 0.5) * 12%), 0) scale(1.14);
+}
+.pv-par-img {
+  transform: translate3d(0, calc((var(--p) - 0.5) * -10%), 0);
+}
+
+/* Growth System photos: lifted off the black with a deep shadow and a cool glow. */
+.pv-lift-img {
+  box-shadow: 0 40px 80px -24px rgba(0, 0, 0, 0.95), 0 0 60px -10px rgba(76, 201, 240, 0.28);
+}
+
+/* Photos wipe open on entry (left-to-right, or right-to-left with -r). */
+.pv-wipe {
+  clip-path: inset(0 100% 0 0 round 1.25rem);
+  transition: clip-path 1.3s cubic-bezier(0.77, 0, 0.18, 1) calc(var(--d, 0ms) + 150ms);
+}
+.pv-wipe-r {
+  clip-path: inset(0 0 0 100% round 1.25rem);
+}
+.pv-reveal[data-in="true"] .pv-wipe {
+  clip-path: inset(0 0 0 0 round 1.25rem);
+}
+
+/* Loops pause while hovered so a quote can be read. */
+.pv-marq:hover {
+  animation-play-state: paused;
+}
+
+/* The contact form sits on white inside the dark page: dark field text. */
+.pv-form input,
+.pv-form select,
+.pv-form textarea {
+  color: #1f2937;
+}
+
+/* Reduced motion: keep layout, drop the travel. */
+@media (prefers-reduced-motion: reduce) {
+  .pv-line > span,
+  .pv-grad-text,
+  .pv-marq {
+    animation: none;
+  }
+  .pv-par-media,
+  .pv-par-img {
+    transform: none;
+  }
+  .pv-wipe,
+  .pv-wipe-r {
+    clip-path: none;
+  }
+}

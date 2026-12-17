@@ -2,15 +2,17 @@
 // video plays for anyone with the link, and the free audit booking sits right
 // under it (7FA step 18). Follow-up emails link here as {{REPLAY_LINK}}.
 
+import { REPLAY_CHAPTERS, REPLAY_TRANSCRIPT } from "@/lib/webinar-replay-transcript";
+
 export const REPLAY = {
   /** YouTube video ID once the replay is uploaded. null = "coming soon" frame. */
-  youtubeId: null as string | null,
+  youtubeId: "rgGAbhOsaqA" as string | null,
   /** Date the replay went up (YYYY-MM-DD), for the VideoObject schema. */
-  uploadDate: null as string | null,
+  uploadDate: "2026-12-11" as string | null,
   /** Timestamps for "in case you missed this part". Empty = section hidden. */
-  chapters: [] as { time: string; seconds: number; label: string }[],
+  chapters: REPLAY_CHAPTERS,
   /** Cleaned transcript, one entry per paragraph. Empty = dropdown hidden. */
-  transcript: [] as { time?: string; speaker: string; text: string }[],
+  transcript: REPLAY_TRANSCRIPT as { time?: string; speaker: string; text: string }[],
 };
 
 /** Search engines may index the page only once the video and transcript are

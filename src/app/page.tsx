@@ -1,21 +1,23 @@
+import "@/components/home/home.css";
 import { Hero } from "@/components/sections/Hero";
 import { ClientLogos } from "@/components/sections/ClientLogos";
-import { PressStrip } from "@/components/sections/PressStrip";
-import { GrowthSystem } from "@/components/sections/GrowthSystem";
-import { Industries } from "@/components/sections/Industries";
-import { ResultsBanner } from "@/components/sections/ResultsBanner";
-import { HCPPartnership } from "@/components/sections/HCPPartnership";
-import { PricingCards } from "@/components/sections/PricingCards";
-import { WhyChoose } from "@/components/sections/WhyChoose";
-import { Testimonials } from "@/components/sections/Testimonials";
 import { PortfolioShowcase } from "@/components/sections/PortfolioShowcase";
-import { Newsletter } from "@/components/sections/Newsletter";
+import { PricingCards } from "@/components/sections/PricingCards";
 import { FAQSection } from "@/components/sections/FAQSection";
-import { ConsultationCTA } from "@/components/sections/ConsultationCTA";
+import {
+  HomeCta,
+  HomeIndustries,
+  HomeResults,
+  HomeSystem,
+  HomeVoices,
+  HomeWhy,
+} from "@/components/home/sections";
 
+// Homepage redesign (Joel, 2026-12-11): live hero and client logos, then the
+// motion sections built and approved on preview/home-motion.
 export default function HomePage() {
   return (
-    <main id="primary" className="site-main">
+    <main id="primary" className="pv site-main">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -35,7 +37,6 @@ export default function HomePage() {
           }),
         }}
       />
-      {/* 1. Hero — video bg restored */}
       <Hero
         eyebrow="AI integrators for home service businesses"
         heading='Assess. Strategize.<br><span class="hero-text-gradient">PERFORM.</span>'
@@ -49,57 +50,18 @@ export default function HomePage() {
         showTrustLogos
         size="home"
       />
-
-      {/* 2. Client logos — WHITE strip */}
       <ClientLogos />
-
-      {/* 3. Growth System — DARK navy + image */}
-      <GrowthSystem />
-
-      {/* 4a. Press + TopMarketingAgencies seal — white strip, styled like the client logos */}
-      <PressStrip />
-
-      {/* 4. Testimonials — WHITE (break between Growth System and Industries) */}
-      <Testimonials />
-
-      {/* 5-6. Industries + Results — shared gradient backdrop (black → purple mid → black) */}
-      <div className="relative bg-asp-black overflow-hidden">
-        <div
-          aria-hidden
-          className="absolute inset-0 pointer-events-none"
-          style={{
-            background:
-              "radial-gradient(ellipse 80% 40% at 50% 50%, rgba(159, 76, 255, 0.22), transparent 70%), radial-gradient(ellipse 60% 30% at 20% 45%, rgba(76, 201, 240, 0.12), transparent 70%)",
-          }}
-        />
-        <div className="relative z-10">
-          <Industries />
-          <ResultsBanner />
-        </div>
-      </div>
-
-      {/* 7. Portfolio showcase — WHITE (break) */}
+      <HomeSystem />
+      <HomeVoices />
+      <HomeIndustries />
+      <HomeResults />
       <PortfolioShowcase />
-
-      {/* 8. Pricing — BLACK gradient (moved up from HCP slot) */}
-      <div className="bg-gradient-to-b from-asp-black via-[#001233] to-asp-black">
+      <div className="bg-gradient-to-b from-[#05070d] via-[#001233] to-[#05070d]">
         <PricingCards />
       </div>
-
-      {/* 9. Why ASP — BLACK with team image */}
-      <WhyChoose />
-
-      {/* 10. Newsletter — WHITE section with dark card */}
-      <Newsletter />
-
-      {/* 11. HCP Partnership — DARK angular split (moved from top) */}
-      <HCPPartnership />
-
-      {/* 12. FAQ — LIGHT */}
+      <HomeWhy />
       <FAQSection />
-
-      {/* 14. Final CTA */}
-      <ConsultationCTA />
+      <HomeCta />
     </main>
   );
 }

@@ -15,6 +15,7 @@ export function InterviewVideo({
   name,
   caption,
   dark = false,
+  showCaption = true,
 }: {
   youtubeId: string;
   poster: string;
@@ -25,6 +26,7 @@ export function InterviewVideo({
   name: string;
   caption: string;
   dark?: boolean;
+  showCaption?: boolean;
 }) {
   const [playing, setPlaying] = useState(false);
 
@@ -58,10 +60,12 @@ export function InterviewVideo({
           </button>
         )}
       </div>
+      {showCaption && (
       <figcaption className={`mt-4 text-sm leading-relaxed ${dark ? "text-white/70" : "text-gray-600"}`}>
         <span className={`font-bold ${dark ? "text-white" : "text-asp-blue"}`}>{name}</span>
         {caption}
       </figcaption>
+      )}
     </figure>
   );
 }

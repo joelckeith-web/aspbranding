@@ -8,6 +8,8 @@ interface CTABandProps {
   buttonText?: string;
   buttonUrl?: string;
   variant?: "dark" | "primary" | "accent";
+  /** Show the main-line phone button beside the CTA. Off where the page has its own number. */
+  showPhone?: boolean;
 }
 
 export function CTABand({
@@ -16,6 +18,7 @@ export function CTABand({
   buttonText = "Schedule a Consultation",
   buttonUrl = "/contact",
   variant = "dark",
+  showPhone = true,
 }: CTABandProps) {
   const bgClass =
     variant === "primary"
@@ -41,12 +44,12 @@ export function CTABand({
             >
               {buttonText}
             </Link>
-            <a
+            {showPhone && (<a
               href={`tel:${BUSINESS.phoneLink}`}
               className="inline-block border border-white/25 text-white font-bold py-4 px-8 rounded-[var(--radius-asp-md)] hover:bg-white/5 hover:border-white/40 transition-all duration-150 no-underline text-base"
             >
               {BUSINESS.phone}
-            </a>
+            </a>)}
           </div>
         </ScrollReveal>
       </div>

@@ -2,7 +2,7 @@
 title: "Your Google Business Profile Is Now an AI Data Source"
 slug: "google-business-profile-ai-data-source"
 publishDate: "2026-11-16"
-dateModified: "2026-11-16"
+dateModified: "2026-12-15"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -26,7 +26,7 @@ schema:
     - question: "Which Business Profile fields matter most for AI answers?"
       answer: "Google has not published a ranking of fields for its AI features. The practical priorities are the fields that describe what you do, where you work and when customers can reach you: name, phone, website, categories, service area, hours, services and description. Photos and reviews round out the record, since Google's Maps grounding service queries both."
     - question: "Can Google change my Business Profile without asking me?"
-      answer: "Yes. Google says it gathers information from sources like user reports and licensed content, and it may apply some suggested user edits without prior review. For certain suggested edits you get 4 days to accept or reject the change. If you don't respond, Google may publish it automatically when other public information, such as your website, supports it."
+      answer: "Yes. Google says it gathers information from sources like user reports and licensed content, and it may apply some suggested user edits without prior review when they're needed to meet its policy guidelines. For certain suggested edits you get 4 days to accept or reject the change. If you don't respond, Google may publish it automatically when other public information, such as your website, supports it."
     - question: "Do reviews affect what AI tools say about my business?"
       answer: "Google Maps uses Gemini to write review summaries, so what customers write feeds what the summary says. You can keep new reviews coming and reply to the ones you get. Google's help page notes that replying to reviews shows customers you value their feedback."
     - question: "Will a complete Business Profile guarantee my business appears in AI answers?"
@@ -86,11 +86,11 @@ Many owners assume their profile says only what they typed into it. Google's hel
 
 Google's page on [Google updates to your Business Profile](https://support.google.com/business/answer/3480441?hl=en) explains how. Google gathers information from sources like user reports and licensed content, and those updates show on Maps, Search and other Google services. For some suggested edits, you get a notice and 4 days to accept or reject the change. If you do not respond, Google may publish the update automatically when other public information, such as your website, supports it.
 
-Google also says it may apply some suggested user edits without prior review. This is where your website becomes part of profile upkeep. If your site still lists an old phone number or a town you stopped serving, that page can become the public information that supports a wrong edit. Keeping your name, address and phone details identical everywhere is covered in our guide to [why NAP consistency makes or breaks local SEO](/blog/why-consistent-nap-info-is-crucial-for-local-seo-success).
+Google also says it may apply some suggested user edits without prior review when they're needed to meet its policy guidelines. The 4-day window is where your website becomes part of profile upkeep. If your site still lists an old phone number or a town you stopped serving, that page can become the public information that supports a wrong edit. Keeping your name, address and phone details identical everywhere is covered in our guide to [why NAP consistency makes or breaks local SEO](/blog/why-consistent-nap-info-is-crucial-for-local-seo-success).
 
-![Flow chart: Google gathers profile information, may apply some suggested edits without review, and gives owners 4 days on others before it may publish them.](/images/blog/google-business-profile-ai-data-source-google-edits.svg)
+![Flow chart: Google gathers profile information, may apply some suggested edits without review when its policy guidelines require it, and gives owners 4 days on others. With no response, it may publish those that other public information supports.](/images/blog/google-business-profile-ai-data-source-google-edits.svg)
 
-*Edits can reach Maps and Search without your review, or after 4 days with no response from you when other public info supports them.*
+*Edits can reach Maps and Search without your review when Google's policy guidelines require it, or after 4 days with no response from you when other public info supports them.*
 
 **Key Takeaway:** Google and the public help write your Business Profile, so an unchecked profile can drift away from the facts and carry that drift into AI answers.
 
