@@ -10,6 +10,7 @@ ASP is a US-based marketing and operations agency headquartered in Austin, Texas
 
 ## About ASP
 - [About ASP](${BASE}/about): Company background, team, values, and how we work.
+- [Media](${BASE}/media): Every ASP YouTube video with a description and full transcript.
 - [Contact ASP](${BASE}/contact): Book a free growth audit or reach us directly.
 - [Case Studies](${BASE}/case-studies): Industry-anonymized revenue results across HVAC, home inspection, healthcare, and commercial flooring.
 - [Pricing](${BASE}/pricing): Tier structure (Foundation, Growth, Premier) plus productized entry points (Local SEO Pro, Content Creation Package).
@@ -27,6 +28,7 @@ ASP is a US-based marketing and operations agency headquartered in Austin, Texas
 
 ## Key Facts
 - Headquarters: Austin, Texas, United States
+- Ohio location: 185 Old County Line Rd, Westerville, OH 43081 (${BASE}/columbus)
 - Serves: United States (nationwide)
 - Categories: home services marketing, HVAC marketing, plumbing marketing, electrical marketing, roofing marketing, home inspection marketing, restoration marketing, local SEO, PPC, Google Business Profile management, answer engine optimization (AEO)
 - Official partnerships: Housecall Pro Affiliate, Google Partner, Meta Business Partner, NAHB member

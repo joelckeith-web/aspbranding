@@ -3,6 +3,8 @@
 //  All data verified from aspbranding.com and constants.ts
 // ═══════════════════════════════════════════════════════════
 
+import { BUSINESS } from "@/lib/constants";
+
 export const siteConfig = {
   // ── Business Identity ──
   name: "ASP",
@@ -44,16 +46,8 @@ export const siteConfig = {
     ],
   },
 
-  // ── Social Media ──
-  // Empty until ASP-branded social handles are live. Drop in URLs as they
-  // come online; sameAs builder below automatically filters empties.
-  social: {
-    facebook: "",
-    linkedin: "",
-    instagram: "",
-  },
-
-  sameAs: ["https://www.aspbranding.com"],
+  // ── Social Media ── (one source of truth: BUSINESS.social in constants.ts)
+  sameAs: ["https://www.aspbranding.com", ...Object.values(BUSINESS.social).filter(Boolean)] as string[],
 
   // ── Author — Joel Keith (CEO) ──
   author: {

@@ -14,10 +14,14 @@ export const BUSINESS = {
   // Social URLs: leave empty strings for channels ASP hasn't opened yet.
   // Footer + schema rendering both skip empty values. Drop in the real
   // handles as they come online.
+  // Checked against the live profiles 2026-12-17. facebook.com/ASPBranding is a
+  // print shop in Pretoria, and instagram.com/aspbranding is not our account.
   social: {
-    facebook: "",
-    linkedin: "",
-    instagram: "",
+    facebook: "https://www.facebook.com/atomicsoulsproductions",
+    instagram: "https://www.instagram.com/atomicsoulsproductions/",
+    linkedin: "https://www.linkedin.com/company/atomicsoulsproductions/",
+    youtube: "https://www.youtube.com/@aspbranding",
+    tiktok: "https://www.tiktok.com/@atomicsoulsproductions",
   },
 } as const;
 
@@ -88,7 +92,14 @@ export const FOOTER_COMPANY = [
   { label: "What You Own", href: "/what-you-own" },
   { label: "Fractional C-Suite", href: "/fractional", icon: "briefcase" },
   { label: "Blog", href: "/blog" },
+  { label: "Media", href: "/media" },
   { label: "Contact", href: "/contact" },
+] as const;
+
+// City pages. Link a location here as soon as its page ships.
+export const FOOTER_LOCATIONS = [
+  { label: "Columbus & Westerville, OH", href: "/columbus" },
+  { label: "Jacksonville, FL", href: "/jacksonville" },
 ] as const;
 
 // Pillar/hub guides — the top of each blog content cluster. Append as hubs publish.

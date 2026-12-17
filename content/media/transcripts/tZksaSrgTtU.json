@@ -1,0 +1,22 @@
+[
+ {
+  "seconds": 0,
+  "text": "All right. So let's say someone's calling your plumbing company from local service ads and they have to press a key. Google's 20 second timer just reset, and if the call keeps going past 20 seconds, you're getting charged now. So here's a quick background. On local service ads, a missed call during business hours counts as a lead once the caller stays on more than 20 seconds."
+ },
+ {
+  "seconds": 19,
+  "text": "So you may not already know that part, but here's how it works with a phone menu. Google's help page says that if your menu asks a caller to press a key and they hang up without pressing anything, you're not charged, even if the menu played for more than 20 seconds. Only that first key press resets the timer."
+ },
+ {
+  "seconds": 33,
+  "text": "More key presses in a multi-level menu doesn't reset it again. And then there's the voicemail. During business hours, if a call goes to voicemail or an automated greeting, Google treats it as a connected call. If the caller stays on more than 20 seconds, once again, you're getting charged. Now, if somebody answers, you're not charged based on ring time."
+ },
+ {
+  "seconds": 52,
+  "text": "The 20 second ring rule only applies to missed calls. One takeaway from Google's Home Service Summit a couple weeks ago was to keep your menu to 15 seconds or less before it gets to a live person. And hold music that runs past 20 seconds before pickup will likely count as a missed call."
+ },
+ {
+  "seconds": 67,
+  "text": "So if you use a phone system, here's what I would do this week. Call your own number, time the menu, and time the hold. Once that first key gets pressed, the clock is running. So make sure someone picks up."
+ }
+]

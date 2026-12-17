@@ -1,0 +1,594 @@
+[
+ {
+  "seconds": 0,
+  "text": "All right, thanks David so much for jumping on with me. We're going to do a deep dive into the website that you're building currently being built in Wix for your electrical contractor company that you are building and kind of standing up in St. George, Utah. Real quick before we dive into the website itself, I'd love to kind of just have you introduce yourself, your background, and kind of what you do with all the businesses that you have, and then we'll kind of jump into the website stuff."
+ },
+ {
+  "seconds": 30,
+  "text": "Okay. Absolutely. Thanks for having me, Joel. I'm Dave Meyer. Currently based out of Denver, Colorado, but spent about half my time in St. George, Utah. Been an electrical contractor for 25 years now. Started right out of high school. And you know, it's the only career that basically I could jump into right out of high school."
+ },
+ {
+  "seconds": 52,
+  "text": "As a lot of us were were raised blue-collar family, it was go to college, get an education or join the services or go into the trades. So I I took the latter. Join the trades. Been a great career for me over the last 25 years. Worked my way up through basically every position in the company here."
+ },
+ {
+  "seconds": 74,
+  "text": "So, the current company that I'm with right now, Courtesy Electric, here in Denver here. I became partner about 10 years ago, but it it was the company that I started with in 1998. So, started off brand new, had no idea what I was getting myself into. And, you know, 26 years later, here we are."
+ },
+ {
+  "seconds": 94,
+  "text": "And, you know, current vice president. We built that company from you know around I would say $5 to $8 million in revenue to over $44 million in revenue. You know we have a objective target of of 50 million in revenue here. I fell a little bit short this year but looking at it next year."
+ },
+ {
+  "seconds": 115,
+  "text": "So in order to reach some of those higher revenue goals in the future here we're starting to look outside of just the state of Colorado here. So right now we're primarily based in Denver, Denver metro area which is which is a rather large metropolitan area. We are doing some resort work in the mountains in here as well."
+ },
+ {
+  "seconds": 136,
+  "text": "But you know we're we're reaching that cap. And not to say that we couldn't just take over everything in this town which which is what I've tried to do. But you know there's certain competition there's certain levels of where we like to remain you know profitable and and maintain proper growth. So, you know, in the theory of taking what you do and taking what you do well and multiplying that, you know, we're looking outside of Colorado right now, which kind of spun up this sister company that, you know, we're looking at launching into the Utah area to take basically service the entire Southwest."
+ },
+ {
+  "seconds": 172,
+  "text": "So, that's kind of the next jump for our plan. Yeah. Yeah. I mean, huge huge aspirations, which I absolutely love that, but I think it's really cool. I didn't I didn't know that you kind of came in entry level and worked your way all the way up to the position you're at at your company."
+ },
+ {
+  "seconds": 190,
+  "text": "Like that's incredible. Yeah, it's been it's been a a crazy whirlwind of you know hard work, emotions, learning curves, you know, 10, 15 years ago, I had no idea what you know, workers comp representation is, how to, you know, negotiate contracts and and a lot of those skills. You know, I give a lot of credit to my partner."
+ },
+ {
+  "seconds": 215,
+  "text": "He's taught me those skills over the years. You know, currently I'm doing about all the operations for our company here in Denver right now. So, you know, from still maintaining and growing our commercial and multifamily and and some of our single family, avenues, but also running the operation sides as well. So, you know, when we were kind of looking at going into a different area there, the one thing we needed was obviously some great representation online, right?"
+ },
+ {
+  "seconds": 243,
+  "text": "Yeah. I my current company, we we had a website that was built and we spent an exorbitant amount of money and it was probably about 15 years ago, maybe 12 years ago, we revamped our website completely. And it's terrible quite frankly. We probably I don't even want to tell you how much money we spent on it."
+ },
+ {
+  "seconds": 265,
+  "text": "Because it's quite embarrassing. So me being the guy that goes in and just tries to figure out everything by myself, I said, \"Well, it's a website. I can build that.\" you know, how hard could it be? I did learn it is extremely difficult. Not only just, you know, there's lots of tools that are out there that help you and templates that help you, but just the time that's dedicated to this."
+ },
+ {
+  "seconds": 287,
+  "text": "So, this is kind of a pet project of mine. You know, I spent a lot of evenings working on this late nights and, you know, I I got about I would say about 40 hours into this website right now, which is a substantial amount of time for sure. Yeah. Yeah. Especially at at your level in the business too, which I'm sure you're working already long days or, you know, weekends, late nights sometimes, but then trying to throw a website design on top of that."
+ },
+ {
+  "seconds": 314,
+  "text": "When it's not your primary skill set, as well, that's a lot of time and effort. It does. And there's been a lot of rework and and you know, I I do something and I say, \"Well, shoot, I don't like that.\" It's hard to get to the final product. I'm pretty close to what I like, but you know, more so I'm my visionary takes over, right?"
+ },
+ {
+  "seconds": 335,
+  "text": "So, if I were to contract with someone to build something, it's in my head, and I'm the type of guy that likes to just get my hands dirty and start building and see where it goes, right? So, I think that was been huge. You know, Wix was great. I I messed around with the other websites."
+ },
+ {
+  "seconds": 349,
+  "text": "Wix seemed like it was a little more user friendly. It spoke to me a little easier, I could say. Just knowing the pro, you know, the programs that I've learned in my career, this seemed to be the one that that really stuck with me and, you know, kind of made sense to me."
+ },
+ {
+  "seconds": 364,
+  "text": "So, kind of stuck it out. This has been, you know, an ongoing process here. It it's probably 80% of what conceptually I feel like it should be. Although it seems like website trends change every quarter. So, you know, this was done about six months ago. I feel like it's already outdated to that point, but also, you know, with my website that someone else built here, I don't have the tools that were available that I could update and make those changes on the fly like I really wanted to, you know, so I wanted to kind of have full control."
+ },
+ {
+  "seconds": 399,
+  "text": "And that probably goes back to my control issues, you could say. You know, I like to be in control. I like to, you know, be able to do everything myself and not have to rely, you know, somebody that'll get to it when they get to it. Yeah. Yeah, that makes sense. Yeah. Even, you know, not having an internal marketing team or an internal designer that you can be like, \"Hey, this is like your project."
+ },
+ {
+  "seconds": 421,
+  "text": "This is your goal and you're going to kind of execute. I'm going to give you the sandbox for you to play in.\" You know, working with outside agencies or freelancers, especially working with freelancers. They can do a ton of work, you know, within the first week and then you don't hear from them for a month and then it's like, \"What the hell is happening?"
+ },
+ {
+  "seconds": 435,
+  "text": "Are you working on stuff? Can you please respond to my emails?\" even as an agency owner, we've used freelancers for website developers in the past. And it's extremely stressful because then your clients talking to you and then I'm trying to find out what the hell's happening with the freelancer. So, it's definitely not ideal."
+ },
+ {
+  "seconds": 452,
+  "text": "But sometimes you you know, you got to do what you got to do. But, yeah, let's dive into the website here. And we'll take a look kind of the the goal of today. Now, and this let's this website isn't live currently, correct? It is not live. No, this is all soft launch stuff."
+ },
+ {
+  "seconds": 467,
+  "text": "This is all just information. So, yeah. So we're we're in a a preview mode of the Wix editor for, you know, if there's anyone watching that's not familiar with Wix. So this is a preview mode of the Wix editor. So, we'll be able to see and interact on the website just like it would be if it was live."
+ },
+ {
+  "seconds": 483,
+  "text": "But obviously it's not currently live now. And then kind of the overall thought process here is we're going to go through your pillar pages and take a look at kind of what you built and then we'll go through some best practices based on home service and home professional service-based businesses and what what works right now what's good for search engine optimization, what's good from like a UX and UI, so your user interface and user experience perspective."
+ },
+ {
+  "seconds": 509,
+  "text": "And then see kind of how the website stacks up in its current form and then maybe what are some things that we can change to kind of help optimize this a little bit. Does that work for you? No, absolutely. Joel, I just want to reiterate that, you know, we primarily my my main concentration in Denver is B2B business and marketing."
+ },
+ {
+  "seconds": 525,
+  "text": "So, you know, we really haven't taken advantage of home service sector, which we are looking to do. So, when I built this, I just kind of did what I knew. So it's not necessarily built around home service which is something that I need to implement. So this conversation will be insanely informative for me as well."
+ },
+ {
+  "seconds": 545,
+  "text": "Yeah. Yeah. So this is going to be both B2B and B2C. Is that right? Correct. Okay. So and honestly I think from I mean this is more maybe a more of a design opinion but and I'm not I I would say I'm not the professional web developer on our team. But I do understand kind of the strategy and the foundation elements from search engine optimization, from the user interface and user experience and what works and what doesn't."
+ },
+ {
+  "seconds": 571,
+  "text": "So I am not the one that personally in our agency that goes through and builds the sites. We have people, we have a team of people that do that. But we'll be able to walk through kind of the theory and structure today. But from a B2B to B2C, you know, especially in like a trades, you know, like where you're at right now in your industry, a lot of it is more along the marketing element of it and including some additional pieces and in your content versus actual like design changes and elements."
+ },
+ {
+  "seconds": 600,
+  "text": "So for a lot of the, you know, HVAC companies we work with where they do both residential and commercial, it's more of, okay, we're adding additional service pages that are specific to commercial language. And what business owners are going to need to see. They're going to want to see probably case studies as well where like, hey, this was a new install or this is a replacement of like the units on on top of the the building, things like that."
+ },
+ {
+  "seconds": 624,
+  "text": "So they can say like, hey, is my project going to fit inside of your capabilities as a business? And so that's kind of the the the element from the commercial side that we'll just want to incorporate in a lot of the content that we're building. And I'll show you how to do that."
+ },
+ {
+  "seconds": 639,
+  "text": "Fantastic. But, right here on the homepage, we dive right in. I think that, overall you have a nice hero element. It's, obviously residential home. So like for me immediately going into this like I'm thinking okay electrical contractors for residential. So if we do residential and commercial we want to try to find some some elements that we can add into this hero section which is like this what we see here."
+ },
+ {
+  "seconds": 669,
+  "text": "This also like the above the fold section. We want to add in some elements that allude to the fact that you guys also do commercial. Okay. One of the biggest things I would say right off the bat with the hero section is I the I I like the logo. You have the logo here as well."
+ },
+ {
+  "seconds": 686,
+  "text": "So, I you probably don't need it in both places. You could probably just keep the logo in the top left and get rid of this one here. And then what I would do is I would add actual headline text. So, there's going to be some like big bold statement that you make. And it's usually something along the lines of the problem that your company solves or maybe like when you solve that problem for the customer, how do they feel, things like that."
+ },
+ {
+  "seconds": 713,
+  "text": "Or maybe it's kind of like a a motto or a catchphrase that your business has that is stand out and like showcases the uniqueness of your business. Okay. And then underneath that, we're going to have like a subtext. So this is where you kind of expand on that statement and then you're saying kind of what it is that your company does."
+ },
+ {
+  "seconds": 732,
+  "text": "So that way as soon as someone logs in or logs onto your site and they see this whole this hero section, they know exactly what your brand is, what you do, and then after that you're going to showcase how you do it. So both of those from a search engine optimization is going to be key."
+ },
+ {
+  "seconds": 751,
+  "text": "So like for instance, you might have hero text that's like residential and commercial electrical contractors in St. George, Utah, or maybe it's I'm not sure where St. George is, whether it's Northeast, Southwest, but it could be like Southwest Utah or Northwest Utah or whatever that that region is and that service area is."
+ },
+ {
+  "seconds": 771,
+  "text": "And what that's going to do is that's the search engine optimization element comes in and you're telling Google, hey, this is primary text on my website. This is what our business does and this is who we are. Here is the terms that we want to show up for when people search for this."
+ },
+ {
+  "seconds": 788,
+  "text": "So, for instance, if where is St. George in Utah? Southwest. Yep. Okay. So, if someone types in electrical contractors in southwest Utah, like that's kind of that signal Google is like, hey, that's a phrase I would like our business to show up for. That because that's our ideal customer, people that are searching that term."
+ },
+ {
+  "seconds": 810,
+  "text": "And so you put it in the primary text. So we can use different tools like details here, which is a a plugin. Details it's probably not going to show up on the screen here for you, but essentially what the details plugin does is it kind of analyzes the text and stuff that's on the website."
+ },
+ {
+  "seconds": 829,
+  "text": "And that it's going to let me actually pull it up. We'll do this real quick. I can switch presentation mode here so that way you see my whole whole window and that'll actually make sense. All right. So, we'll use this details plugin. And is this still not showing up for you? I see it."
+ },
+ {
+  "seconds": 864,
+  "text": "Oh, you see it? Okay. Yeah. So, we'll use this we'll use this details plugin. And what it does is allows me to analyze kind of like what the title is, what the meta description is for the page. Obviously the URL, whether it's, you know, indexable or not, which is telling Google like, hey, where how do we categorize this?"
+ },
+ {
+  "seconds": 880,
+  "text": "Where do we put it? And then some of the other elements like the header tags. So these header tags are kind of like a a hierarchy of what information on the page is important. So for instance, in this hero section, you're going to have like your title, which is that big catchphrase I talked about."
+ },
+ {
+  "seconds": 897,
+  "text": "So we'll want to have something like electrical contractors in Southwest Utah. That's your big title tag. That's like, hey, above anything else, this is the most important information about this entire website. And then you're going to have like your subtext which you can add, you know, some extra color around what that actually means and what your business does."
+ },
+ {
+  "seconds": 916,
+  "text": "And then you're going to you're going to want call to action buttons right below that. So, immediately you're going to be like, \"Call now for a free quote or free quote or maybe it's, you know, you might have a section to where the call to action buttons are like residential and commercial and that's going to take them to those pages that are relevant to that individual user on your website.\" so there's a lot of testing to go around in that in itself."
+ },
+ {
+  "seconds": 943,
+  "text": "So, there's going to be times like you're probably going to run this website for a few months. You might want to change, you know, one or two little elements and then look at your conversion rates again and see, are my conversion rates going up? Are they going down based on the changes? If they stay the same, then that's not really something that's impacting whether or not someone is contacting you when they land on your website."
+ },
+ {
+  "seconds": 962,
+  "text": "Okay? But you can take a look at things like when you connect like Google Analytics and stuff like that, you can look at like page bounce rates. So you can see if someone landed on your page and then just immediately left and they didn't actually take any action on your page, then you know that, hey, maybe the information that I'm giving them after they clicked on my link, maybe there's some disconnect there and I need to adjust the content that's on my page."
+ },
+ {
+  "seconds": 984,
+  "text": "Okay. No. Awesome. So, as we move down from the hero section, so we're going below the fold or below the hero section. You have services listed out, which I think is great. What I would probably do here first is actually like we talked about in the hero, we're like, \"Hey, this is the the problem that we solve now like walk through like what that actual journey looks like."
+ },
+ {
+  "seconds": 1007,
+  "text": "How do we solve it? How like when I take my action, what what can I expect? What are the expectations? How does your business work for what you do?\" then I would probably say after we walk through one or two subsections of that, then you can go into the different services like you have here, which I think the way that you laid them out is pretty solid."
+ },
+ {
+  "seconds": 1028,
+  "text": "You have a good title text listed here or I I should say a header text listed here. So these would probably be H3. So like you have electrical services would be like an H2 and then like your actual services would be an H3 tag. And then underneath obviously you have all of the text that is adding some additional context to it which is good."
+ },
+ {
+  "seconds": 1054,
+  "text": "So definitely would want to make sure that the text you're adding to support these these H3 tags your service headlines here that they are optimized for search engines and what people are searching for. You want to balance it to where you're not just like stuffing in a bunch of keywords. You you want it to actually be valuable to the person reading it."
+ },
+ {
+  "seconds": 1074,
+  "text": "But something to keep in mind too is that when people come to a website, they typically don't read websites. They skim websites. So those big header tags that we're talking about, those have to be, you know, catchy and convincing enough to make people want to take the action on that tag. Absolutely. And before we kind of go too far down, B while we're still on the electrical services section, I do like how you broke these out into their own pages, which is great."
+ },
+ {
+  "seconds": 1106,
+  "text": "Because every single service page is going to need its own dedicated page that you can add this additional text to, you can add some more color to, and that's going to help with your search engine optimization. So, as people are searching specifically for electrical repair services, you know, in Southwest Utah, you want to make sure that those phrases are in there so that you pop up during a search results."
+ },
+ {
+  "seconds": 1129,
+  "text": "Absolutely. And that's probably why this page in particularly doesn't have a lot of color, doesn't have a lot of pictures. I in my brief SEO search on, you know, and education on YouTube, you know, just trying to get those keywords in there. So, so definitely not sexy, just informational at that point. I I think this is probably one of the last pages that I kind of struggled with."
+ },
+ {
+  "seconds": 1151,
+  "text": "Some of the other ones was a little easier. This one was definitely a struggle for sure. Yeah. Yeah. And we'll we'll dive into the individual service pages here in a little bit and talk about kind of structure and the information you want to have in them. But I think again you're on the right track of like each individual service page being listed out because you're going to want that page to rank on its own."
+ },
+ {
+  "seconds": 1172,
+  "text": "Okay, fantastic. All right, so let's go back. Oh, your homepage doesn't work here. Yeah, this is one bug I have with this with Wix. And I actually haven't been able to solve this in editor. Home does or let's see here. The tabs work a little differently and they list it out here. They're like blacked out."
+ },
+ {
+  "seconds": 1197,
+  "text": "The text is blacked out and I cannot figure out and I'm sure it's just a simple detail that I cannot figure out. Although that's weird, too, because before home was taking me to the top of that service page, but then I clicked it again and then it brought me back to the homepage."
+ },
+ {
+  "seconds": 1211,
+  "text": "Yeah. So, it might be something with just the the preview mode kind of being funky. So okay. So we have our our six electrical service like these are these are your pillar services. Are there are there any more additional electrical services that you guys offer? You know as of right now this is the core this is what we're really going to go on other than you know the home repair services probably needs to be emphasized and blown up more for for you know that home service type offering."
+ },
+ {
+  "seconds": 1244,
+  "text": "Okay. Yeah. I would definitely say like especially like you know backup power like generators, whole home generators like the Generac systems and things like that. You know your landscape and interior lighting. I feel like a lot of these you could have so I would even almost recommend you do separate service pages. Okay."
+ },
+ {
+  "seconds": 1267,
+  "text": "So each one of these pillars, one for residential, one for commercial. Okay. That way you can add even more contact context and copywriting around that specific service inside of commercial and inside of residential instead of just including residential and commercial together in one page. You can do that. However, when you segment it out, you're able to help your your potential client a little bit easier not have to sift through all the residential if they're looking for commercial information."
+ },
+ {
+  "seconds": 1298,
+  "text": "Definitely. And again, it's adding pages, it's adding content, it's adding keywords, it's adding locations and service combinations. It's only going to benefit you. Okay. No, fantastic. The reason a lot of people, I feel like, don't do that, they're like, \"Oh, I can just include it on one page. I don't need to build two pages because two pages is always more expensive."
+ },
+ {
+  "seconds": 1319,
+  "text": "It's either more expensive financially or time-wise.\" But if you build them out separately, there's a substantial difference that you can get from them for your return on investment. So I would definitely recommend separating them. Okay. And then we have it looks like so do you do you do solar panels and stuff like that too?"
+ },
+ {
+  "seconds": 1341,
+  "text": "Kind of. So we do the hookup for solar companies and that's kind of what I wanted to preface. A lot of the solar companies out there look for electrical contractors to do the the the final hookup. But I did want to just bring that in and quite frankly that was just to get more content into this website to tell you the truth and to kind of look at that."
+ },
+ {
+  "seconds": 1361,
+  "text": "We do pair with some solar subcontractors. So it is an offering that we do have. When I built this it was just one of the big kind of pushes in the economy that I saw, okay, well maybe this will be huge. It's kind of fallen out a little bit here lately. So, you know, I may need to redesign what actually takes place on the front page here."
+ },
+ {
+  "seconds": 1382,
+  "text": "But but that was kind of my thought process at that point. So, your service offering is more so like so maybe the roofing contractor or a GC hires a roofer to come and install the panels on the roof, but then your company comes and actually does the final electrical hookups for all of it."
+ },
+ {
+  "seconds": 1396,
+  "text": "Correct. Absolutely. And keeping in mind, this was more B2B style stuff. And with it being more B2C, I could see even just looking at it right now in kind of a third-party look that, you know, that could probably give the wrong impression. Probably is taking up real estate that doesn't necessarily need to take place right here on the front page."
+ },
+ {
+  "seconds": 1419,
+  "text": "Yeah. So, maybe not on the homepage. It might be something that you maybe something to list in services with kind of ultimately like what the final like design and strategy comes down to. But it definitely could be something that's just listed inside of commercial services as its own page but not necessarily in the residential side if you're not doing like the actual install of the panels for direct consumer."
+ },
+ {
+  "seconds": 1443,
+  "text": "Correct. Okay, perfect. Yeah. And then we move right down here finally into, you know, your contact form and in your footer. Which I think having a contact form down here is great. I see you got the map. It doesn't look like Do you guys have a Google My Business set up for this yet?"
+ },
+ {
+  "seconds": 1460,
+  "text": "We don't yet. Once again, it's all kind of pre-launch stuff. So, I just grabbed a a placeholder for right now. Yeah. Yes. I mean, best practice for that is there's, there's a ton of plugins that you can use for Wix, there's also one that I believe that's native to Wix where all you have to do is use the, share URL from the Google My Business and you can drop that right in and it adds this embed into it."
+ },
+ {
+  "seconds": 1484,
+  "text": "There's also API integrations that you can use on the back end with Google Maps. If you have, you know, a fancy web developer who can implement that for you. But if yeah, there's a single location, you know, this is, hey, this is my only location for this business. It's in this area. Drop that in the footer and that's going to be great."
+ },
+ {
+  "seconds": 1502,
+  "text": "And what that is actually going to do for you is it's going to send an additional signal back to Google that your business profile is attached to a website. It's got it's got it's a backlink, but it's a it's a no follow link. So, it's more so of just telling Google, hey, there's a website that has this on there."
+ },
+ {
+  "seconds": 1518,
+  "text": "It's not super important, but it's better than nothing. And that's going to help with your local search engine optimization. So, finding people that are around your business and then how you rank within, you know, roughly a 10 to 15 mile radius. Okay, fantastic. Yeah, you got some contact information down here. You got socials down here."
+ },
+ {
+  "seconds": 1538,
+  "text": "I click through the socials and these are still like tied to Wix, but I mean having the social like links down here ready to go when you guys have those I think is a great option. And then I would say down here what you're going to need to make sure you have is a privacy policy as well."
+ },
+ {
+  "seconds": 1556,
+  "text": "You're going to need that down there. It's just a link to and it's just its own page with you know a bunch of privacy policy text. You have an additional contact button as down here. I don't necessarily think that that's necessary because you have your entire form here, right? And then I would make this telephone number clickable."
+ },
+ {
+  "seconds": 1573,
+  "text": "Okay. So, as and we'll we'll talk about mobile design here in a minute. I feel like for for the commercial side, the desktop is going to be most important. For your residential side, mobile's going to be most important, but obviously you want the entire site to be mobile friendly and optimized. But with that inside the mobile one, a note, you're going to want to make sure all telephone numbers are clickable and it's an easy click to call."
+ },
+ {
+  "seconds": 1597,
+  "text": "That way there's no friction from the customer. Fantastic. But other than that, that's the basic rundown of the homepage. I'd say overall we would need to increase the amount of copy on the page. We want to kind of add a lot more context again to that customer journey. How is it work working with you as a commercial side for the residential side?"
+ },
+ {
+  "seconds": 1620,
+  "text": "You know, again, you have your services, which is great. We'd probably just want to find additional things that maybe we can do kind of an about the company or about you as the owner or, you know, kind of additional information. We want to get your word count up. But we wanted to increase with content that's actually valuable."
+ },
+ {
+  "seconds": 1639,
+  "text": "I think the latest statistics out there was somewhere between like 2500 and 3,000 words on the homepage is what is kind of the the best baseline for word count on the homepage for SEO. 3,000 words is a lot. So, I try to stick closer to like 2,000 to 2500 on the low side."
+ },
+ {
+  "seconds": 1664,
+  "text": "Again, people aren't reading websites. They're skimming it. So, as long as as long as like your first couple sections are really really dialed in, you can add some more content at the bottom to just increase the word count, increase your keyword count, which would be great, but I realistically you're not going to have a ton of people that are making it all the way to the bottom."
+ },
+ {
+  "seconds": 1685,
+  "text": "Okay? Is you're going to want more call to action buttons throughout the entire page. You're going to want to have a section that's brand credibility and trust. So, Google reviews, badges, certifications, companies you've worked with, all of those things in its own section to kind of help with the the trust verification for those potential clients coming in."
+ },
+ {
+  "seconds": 1709,
+  "text": "Okay. Great. So, if we if we were to kind of reformat the structure of the homepage, like I said, we talked about the hero, then I would go into probably some trust verification right off the bat there. So like certifications, badges, you know, well-known companies maybe in the area that you've done business with."
+ },
+ {
+  "seconds": 1730,
+  "text": "And then going into the, you know, how to work with us, what's that process look like and what's that journey look like for you? In between each one of these sections, I would have some sort of call to action. So whether it's book a call now, get a free estimate, you know, whatever that call to action is that we would decide through your your language and strategy, I would have those as very prominent things."
+ },
+ {
+  "seconds": 1756,
+  "text": "We want to have the the call to action button be some sort of call to action color. So something that's a lot of contrast between the website. So right here you have black, white, and red as kind of like your color scheme. I would say in a world design, black and white aren't real colors."
+ },
+ {
+  "seconds": 1775,
+  "text": "They are kind of included in absolutely everything because they match everything. So really your color palette is red. Yeah. And maybe like a shade or two of gray, which again aren't aren't really real colors. So I would say you probably want to have something besides the red that is a complimentary color that you can use as your action color."
+ },
+ {
+  "seconds": 1795,
+  "text": "And that's what I would use for the the call to action buttons. Perfect. Okay. Small tips here too with the call to action buttons. If you have some sort of like animation that happens with it. So if you hover over it and it, you know, more prominent color or it kind of like expands and contracts when you go on and off of it, something like that to kind of draw more attention to that."
+ },
+ {
+  "seconds": 1816,
+  "text": "If someone's kind of mindlessly scrolling through your website and then they run over that call to action and there's an animation, it draws their attention to it. And so hopefully that's kind of like a psychological thing to be like, \"Hey, look here. Do this. Take this action. Talk to me. I'm going to make you a customer.\" Any questions on kind of that homepage overview?"
+ },
+ {
+  "seconds": 1840,
+  "text": "No, it's it's all great advice, Joel. Awesome. So, there there's a couple like small design elements that we could go over with kind of the header here. I'd probably take this number and move it up to the the top right. And I'd probably shift this this design to the left a little bit."
+ },
+ {
+  "seconds": 1867,
+  "text": "As you kind of expand and contract into to different, you know, sizes here, right? So, let me go down to what's called break points. Inside of Wix. U so essentially your screen size, you're going to want to optimize for that. Depending on which Wix platform you're using, whether you're using Wix editor versus just the Wix builder, the Wix builder does a usually a pretty good job of just like here's the template we're going to it's going to adjust for all breakpoints."
+ },
+ {
+  "seconds": 1896,
+  "text": "You're going to be fine. You don't really get to touch those those elements. But if you use the editor, you have all of the backend coding. You can do all the different breakpoints and everything. But as we move into more of like a tablet design, you're going to want to make sure that all this information, you know, is getting crunched down into, you know, a spot that looks clean."
+ },
+ {
+  "seconds": 1915,
+  "text": "So, this looks just like your homepage did with the expanded desktop version. And then as you break it down further and we kind of, this one doesn't go into doesn't look like it's going into the mobile design. We can actually let's switch to mobile here so we can see this element. So, we've got the hamburger menu here, which is great."
+ },
+ {
+  "seconds": 1934,
+  "text": "I probably wouldn't keep this image sticky. Okay. Because when you scroll down now, you lose the contrast in the wording here. Yeah. And it's difficult to read. But all your services, animations, and everything are are building just fine. All the text is laid out just fine all the way down except into this last section."
+ },
+ {
+  "seconds": 1956,
+  "text": "So, your contact form is kind of taking over this section here. So, it's probably just something with kind of your spacing in between those two elements. And and to tell you the truth, I swear I've fixed this stuff, boy, 12 different times. And I go back into preview and it's like kind of back to where it was before."
+ },
+ {
+  "seconds": 1974,
+  "text": "So, once again, maybe the glitch, some of them I'm not saving correctly, but totally get what you're saying there. Yeah. And again, some of this may be the preview. So, kind of take it with a grain of salt as we go through it. Absolutely. Now asking about those grid lines. When I'm an editor on that in the mobile view, they did give those grid lines to kind of it probably optimize the view for a variety of different screens."
+ },
+ {
+  "seconds": 1999,
+  "text": "Right. Right. So I did try to build within that which then I'm with you there on a larger screen does keep that text kind of compact which doesn't have the best look in your mind. Yeah. Yeah. So again, I'll I'll do my best here with kind of explaining this. I I built a handful of Wix sites."
+ },
+ {
+  "seconds": 2020,
+  "text": "But this is not not my primary thing. So and I we usually use editor. So I'm not entirely familiar with neither with all of these. So usually yeah, it's usually the size like your your width and height of the actual element here. Okay. Is usually the issue. So if we go back down, so we have this section, like your contact section."
+ },
+ {
+  "seconds": 2051,
+  "text": "I'm not going to save any of this just in case I screw it up. But yeah, you're going to probably just want to drag it down a little bit and creating that space here. Yeah. And that should update it. And then what I would probably do is take this Google map section and I would actually bring it underneath your contact form."
+ },
+ {
+  "seconds": 2069,
+  "text": "Okay. Because you would go into contact and like, okay, I'm ready to contact. You don't want them to hit another element that has nothing to do with the actual contact form. Sure. You want them going right into putting their information in. Okay. Yeah. Fantastic. All right. So, let's go back into desktop mode here."
+ },
+ {
+  "seconds": 2094,
+  "text": "Any other questions about the homepage before we move into services? No, I I think those are all valid valid concerns for sure. Okay, cool. So, in services, I mean, we talked about it already. All the text is kind of blacked out here. So, obviously, they don't, you know, can't see where we're kind of clicking on and what pages we're clicking on here."
+ },
+ {
+  "seconds": 2109,
+  "text": "I mean, I can see based on the mouse that there is clickable text in here, right? So this is probably under services is probably an opportunity where you can break it down into residential and commercial. So you can have either in the header you can put residential and commercial and then those drop downs have their own pages."
+ },
+ {
+  "seconds": 2131,
+  "text": "Or you can have it to where inside of services you have, you know, residential, you know, and then your service title and then commercial and then your service title. I like the separation. Keeps it way cleaner. Keeps it way way more simplified. It's kind of my opinion. I've seen it done both ways."
+ },
+ {
+  "seconds": 2149,
+  "text": "It works well both ways, but that's what I would do. Your your your header pages here are what's going to be what's called your pillar pages. So, these are going to be the primary staple pages of your websites. Each one is probably going to have a slightly different design or maybe a drastically different design between them."
+ },
+ {
+  "seconds": 2170,
+  "text": "And then those are going to be the the pillar or primary pages. And then your other pages that get lumped underneath them are your supporting pages. So, kind of think of like a rocket with its boosters. So, your your the your primary pages are the rocket itself. Your supporting pages are the boosters."
+ },
+ {
+  "seconds": 2191,
+  "text": "And that's what kind of helps propel all of that content up. And then that breaks down to even further into like your blog content and things like that that are all supporting those pillar pages. So, typically you have all right, here is a handful of keywords I want to go after. I'm going to build pillar pages that support the this keyword list and then I'm going to build a bunch of subpage content that supports all of that information underneath."
+ },
+ {
+  "seconds": 2217,
+  "text": "And that's going to be the overall concept of your SEO strategy, right? From there it gets you get super in the weeds with SEO and we won't go over all of that today, but I want to at least set up that kind of picture so you understand pillar pages in the header and then supporting pages underneath it."
+ },
+ {
+  "seconds": 2234,
+  "text": "So, would you Joel, really quick, would you suggest somebody that that comes to you with a website that they've, you know, they want created, right? Is something like this beneficial if someone gets it 50% or 60% or 90% say, \"Hey, look, here's where I'm at. This is what I like, you know, take my vision and and fix it."
+ },
+ {
+  "seconds": 2256,
+  "text": "Is that a a better step for you or is it easier for you to start from scratch and just, you know, get the information from the client and put it, you know, into the computer yourself, design it, get the approval, go from there. Yeah, I would say for us on kind of our approach, it's either or."
+ },
+ {
+  "seconds": 2274,
+  "text": "It's this. It's just the level of like how detailed you want me to play in the sandbox. Like how small of a sandbox you want to give me. So for like this, you're like, \"Hey, I love this design. I just don't know what I'm doing with the overall structure and SEO.\" Be like, \"Great."
+ },
+ {
+  "seconds": 2289,
+  "text": "I can take this design. We'll make some kind of modern updates to it. We'll restructure the pages a little bit. We'll build out content to support what the overall marketing goal is for the website. And then deliver that.\" There's also clients that come to me and say, \"I have I have a website already."
+ },
+ {
+  "seconds": 2304,
+  "text": "I don't like our website at all. I don't know what to do. I just know I don't like it. Like, okay, well, what websites do you like? Send me three, five competitors that you love their websites for that are in your industry. I I can't tell you how many times I'll have clients or potential clients send me websites that have nothing to do with their industry and be like, \"Okay, you're talking about an alcoholic beverage and you guys sell playgrounds.\" Like, that's not it's not going to correlate the same, right?"
+ },
+ {
+  "seconds": 2331,
+  "text": "So find someone in the industry or at least industry adjacent that you like the structure and website from. That gives us a lot more clarity on like what your style is. And then we'll kind of take in, hey, what what's your what's your brand look like? How do you say things? You know, what colors do you use?"
+ },
+ {
+  "seconds": 2349,
+  "text": "What fonts do you use? And a lot of the times we work with smaller businesses, they don't have like a designated brand kit. So then it's like, all right, we need to develop this first. Figure out how you say things, what this what this brand looks like for you, and then we can put that into a website."
+ },
+ {
+  "seconds": 2365,
+  "text": "But long answer, short, it's kind of one of the either one is is fine with us. Gotcha. Okay. So let's go into service pages. I'm going to click random spot in this black box. And all right, we got EV charging. So, I think overall, I mean the the element of the EV actually charging, it's a a good image to have."
+ },
+ {
+  "seconds": 2390,
+  "text": "I'd probably pick a different image. Probably something that looked more realistic. So maybe there's actually a car in a garage hooked up to an EV unit. The psychology plays into it a lot where it's like as me, as someone who's on your website, can I envision that being my car in my garage?"
+ },
+ {
+  "seconds": 2409,
+  "text": "And the more that you give them to make it easier for them to envision that, the more likely they are going to be to convert. So this is kind of where we start stepping into CRO, which is conversion rate optimization. What elements, what text are we changing out on the site? How are we restructuring or layering things to help make it easier for that user to take that action step that we want them to take, whether it's a phone call, form submission, or whatever."
+ },
+ {
+  "seconds": 2440,
+  "text": "So I would say right here we'd probably want to update this tag this this header text to something like residential EV charging in southwest Utah or if there's you know in St. George, Utah. And then having this supporting text kind of like what we did in the hero in the homepage where we're kind of amplifying that header text y and saying like, hey, here's a little bit of expansion of what we're talking about."
+ },
+ {
+  "seconds": 2468,
+  "text": "Then as we move down, we'll want to go into why is this why is this important for the person that landed on this page? So, if I have an EV and I'm looking to get a unit installed, you know, level two or the Tesla Supercharger, whatever. I don't know anything about EVs, so I'm not going to pretend like I do, but I want to get this unit installed in my garage."
+ },
+ {
+  "seconds": 2493,
+  "text": "What's the primary information I'm going to need? So, this is where like from a copywriting and SEO perspective, we're going to do a deep dive into what are people searching? So like keyword, search volumes, and then also what are what kind of questions people are asking. So frequently asked questions about this particular topic."
+ },
+ {
+  "seconds": 2511,
+  "text": "And then we're going to build copywriting around all of that information. And probably include five to 10 FAQs at the bottom of this that address those directly while using your business service title and location in the responses to everything. So now we're taking all that information, we're combining that together in a very pointed direction for the search engine optimization."
+ },
+ {
+  "seconds": 2534,
+  "text": "Let me ask you another quick question, Joel. And I understand the the search engine optimization, you know, based off local areas there. Say you're in two different areas. Mhm. Would you suggest having two different websites, one for say two different states in fact, one for this state, one for this state to be able to take care of that local search, you know, engine."
+ },
+ {
+  "seconds": 2560,
+  "text": "Yeah, that's a great question. I it yes and no. Could be both. It really depends on kind of the overall marketing strategy and goal that you have in place. So this is why it's important to have like a well-established overall marketing strategy for the business and not just like, hey, I have an SEO plan."
+ },
+ {
+  "seconds": 2581,
+  "text": "Oh, we also kind of like do ads sometimes over on the side. All of this needs to have a cohesive strategy that works together. There's a couple different approaches. So, if you look at like franchise locations, let's take, you know, a Neighborly brand, right? And you've got your Mr. Rooter, you've got your Window Genie, all these guys, they have one corporate head website and then they have locations pages for every one of their franchises."
+ },
+ {
+  "seconds": 2603,
+  "text": "Gotcha. From an global SEO perspective. So for like their main corporate website, this is brilliant. It it handles all of the local elements. But it makes it extremely difficult for their actual franchise owners to rank locally for SEO on their own because they don't have the control of their own website in that location to add additional content."
+ },
+ {
+  "seconds": 2629,
+  "text": "So that's where it's kind of a trade-off. I would say if you're running like you we're talking Neighborly, so they have hundreds and hundreds of locations across the country, that system probably makes the most sense instead of handling hundreds and hundreds of websites. For this when you guys are talking about, you know, you have two locations essentially in two different states, I would probably say you could merge them both together."
+ },
+ {
+  "seconds": 2650,
+  "text": "So that way you have a a a global presence for like your corporate website, but then you can have it broken down into multiple locations and services and everything. So, okay, if this is going to be the exact same brand and design of your other one, I would say you probably just want to capitalize on the the history and longevity that your website already has with Google instead of spinning up a new one and build on that foundation and just expand it versus if this is a completely different brand, you know, you guys are operating under a different LLC or DBA or what or S corp or whatever, I would keep it separate and then have this its own thing and it would have its own SEO strategy that you're building up."
+ },
+ {
+  "seconds": 2694,
+  "text": "And then if in the future you guys are like, \"Hey, we're going to do Northwest Utah as well.\" Great. Build additional pages underneath this for that new region. You won't need a new website after that. Okay, fantastic. It's good information. Yeah. And so, and we'll talk about local SEO in just a second with locations pages, but, when we move into locations pages, we'll kind of talk through how like how you can make it beneficial for each location, on the website and off the website."
+ },
+ {
+  "seconds": 2724,
+  "text": "Okay. So with the service pages here, I'd probably restructure it a little bit. Again, I would I would give it more of maybe a a landing page feel for your service pages. So especially if you look at like big-name, you know, HVAC, plumbers, you know, and other people in the other trades, other electricians and stuff, what they'll have is, you know, so this hero section will have, you know, a nice big image."
+ },
+ {
+  "seconds": 2748,
+  "text": "We'll have our header text or title text or whatever for that page. And then off to the right, we're going to have a contact form in that hero. It's the first thing that people see is going to be this contact form, and that's the action you want them to take. Whether that's call this number or submit this form, that's right there."
+ },
+ {
+  "seconds": 2764,
+  "text": "They don't have to do any other scrolling. So if they say, \"Oh, they do EV charging. Okay, great. Now I want to get more information.\" I don't have time to sit here and read this. I just want the information to get on with my day. No, absolutely. Yep. Nope. For sure. And then underneath that, underneath the fold, I would start adding in additional context kind of like what you have here."
+ },
+ {
+  "seconds": 2786,
+  "text": "All these different, you know, charging. So, you have multi-unit and residential you could probably put together and then like what we talked about earlier is separating residential commercial. I wouldn't I wouldn't list commercial in this at all. I would let this strictly be residential EV charging and then build a commercial page that's identical but it's all commercial content."
+ },
+ {
+  "seconds": 2808,
+  "text": "Okay. So, the page structure, everything, you can literally go into Wix, right click and duplicate the page, and then just everywhere where it says residential, swap it for commercial, and that'll get you a majority of the way there. Now, there are adding more pages, essentially just stacking pages. Exactly. You're adding word counts, you're adding supporting pages to your pillar pages, and you're adding in the additional keywords, locations, service pages together."
+ },
+ {
+  "seconds": 2834,
+  "text": "Yep. Okay, perfect. Now there is definitely a strategy. Wix has a CMS, a content management system where you could do something like this. WordPress you can build a CMS a little bit more robust. But there are tons of companies out there who have high-level SEO plans where every single service for residential for a specific city in their service area they have a page for."
+ },
+ {
+  "seconds": 2859,
+  "text": "Okay. And they go and they do that for every single service, every single residential, commercial and every single city in their service area and they do all the combinations that. So you could have a hundred different pages that are just those different combinations and that's going to help you with like a really robust SEO strategy."
+ },
+ {
+  "seconds": 2882,
+  "text": "Yeah, you're paying a developer, you're probably going to spend anywhere from 750 to 1,500 bucks a page. When you build a CMS, it's a lot cheaper. You probably get it down for like two to three hundred bucks a page, but that stuff still adds up. You're talking about 100 pages, you're talking about thousands of dollars just in that SEO strategy."
+ },
+ {
+  "seconds": 2899,
+  "text": "So, absolutely something to consider. There's a huge benefit to it, especially if you have multiple Google business pages. You can have your so like your city service page and all the different services you offer in that. You would have that specific Google business listing for that city in the footer of that page."
+ },
+ {
+  "seconds": 2920,
+  "text": "Okay? You know, so you guys have one location, your St. George location that's in your homepage, that's really all you need. But if you were to go out and put up five different GMBs in different cities in your service area, each specific GMB for that city, I would have on that city service page in the footer."
+ },
+ {
+  "seconds": 2938,
+  "text": "Okay? And again, that's just an additional signal from the website telling Google, \"This link is somewhere on another website that has domain authority, this is something that we need to consider when we're ranking and where to put them on a search results page.\" Yep. Okay. For the most part, all your services are going to be kind of the same, structured, the same way."
+ },
+ {
+  "seconds": 2959,
+  "text": "Again, just split them residential, commercial. So your clean energy tab is just an anchor here, which is fine. When you build this out and you have your own kind of like clean energy page for the commercial side, you can use that that pillar if you'd like to go to that page if that's something that you really want to push for."
+ },
+ {
+  "seconds": 2980,
+  "text": "Again, that's going to come down to your overall marketing strategy, whether or not you're pushing for that service. If this is kind of just like a, hey, this is good to have, good to inform contractors. We're not really like promoting this service as like a big part of our service offering, I wouldn't list it in the header."
+ },
+ {
+  "seconds": 2994,
+  "text": "Keep the header as clean and minimal as you can for the respective visitor. Absolutely. Contact in the top is great. About at the top is great. If you swap out clean energy, I would add like some something along the lines of like latest news or blog or something like that in case people want additional resources."
+ },
+ {
+  "seconds": 3013,
+  "text": "You can it could say resource tab and then you could have a drop down even to be like blogs, how-to videos, DIY videos, whatever it is that you create for the business. You can have that listed there and those can be their own pages. Now, would you put that on the would you anchor that on the homepage because that's something I just kind of recently learned about and how blogging, how videos, how all this other content kind of plays into all the different search engines as well."
+ },
+ {
+  "seconds": 3039,
+  "text": "So, is that something you would highlight where this gets swapped out for, you know, a blog and/or like you say instructional videos, troubleshooting videos, whatever it may be? Yeah. So the videos themselves I probably wouldn't have listed. You might be able to have like a resource section in your homepage that links out."
+ },
+ {
+  "seconds": 3060,
+  "text": "So this is where we get into what's called inter interlinking on the website. So this is part of an SEO strategy of how your page links to one another. And there's a strategy behind that. Your blogs do the same thing interlinking like when you talk about in your blog like hey if we're talking about clean energy we want to link that clean energy text over to the clean energy page and that is a part of the SEO strategy as well and then you could probably have like blog or resource section down in the footer typically in the footer you would have additional links that maybe are not in your nav menu at the top so it's careers about us obviously you have all of your pages listed you can have locations down there."
+ },
+ {
+  "seconds": 3102,
+  "text": "Because locations aren't necessarily like super important in the nav menu, but you want to be have it somewhere to where people can get to those location pages. So footer is a great spot for that. Blog resources, how-to videos, all that stuff can be listed in the footer. Okay, fantastic. For the most part, I mean, what you have built out, that's kind of my the feedback that I would give on this."
+ },
+ {
+  "seconds": 3127,
+  "text": "A couple elements of what you can expand on. You know, where to add additional copy, kind of how to redesign this a little bit. And again, hopefully will help kind of not only boost the the user experience and the user interface of someone on your website by giving them clear direction on where they need to go to get the information they need or they're wanting."
+ },
+ {
+  "seconds": 3146,
+  "text": "But also how it can be optimized so that way you guys are showing up organically in search a little bit easier. Absolutely, man. No, it's all great advice, Joel. I really appreciate your time, dude. Yeah, absolutely. Is there any other questions you have on website design or anything like that? No, I have I have two pages of stuff to implement here."
+ },
+ {
+  "seconds": 3167,
+  "text": "Awesome. But all valuable information obviously figuring out marketing strategies first and foremost and what actually makes sense especially going from B2B to B to C is a huge jump and you know we've traditionally never really ever marketed. It's all been relationship driven or or open bid system, right? So, so marketing is such a new strategy for us to look at and implement."
+ },
+ {
+  "seconds": 3192,
+  "text": "But quite frankly, this all makes so much sense, you know, thinking about those Mr. Rooter websites. You know, they have contact probably 14 times throughout the page, right? Super important to do that. And make it well defined. You know, when I was trying to, you know, build this out and look at it, you know, I'm thinking, well, what visually looks pleasing to me, right?"
+ },
+ {
+  "seconds": 3212,
+  "text": "And that's kind of where it led from. But this is all great information. Yeah, I mean there's definitely the the 201 class after this where we go into local search engine optimization, go into landing pages, if you're running paid ads, kind of where do you send them? Do you send them to your website or do you send them to a completely separate page that's not on your website that's optimized for ads and conversions?"
+ },
+ {
+  "seconds": 3237,
+  "text": "So we can always kind of go over that stuff at a later date if you guys are running paid ads. Happy to walk you through kind of best practices for those as well. But again, like you said, lots of notes, lots of things that you can update for now that will help optimize this site, get it launched, and you guys can start to take a look at how to optimize it for that conversion rate over the next, you know, six to eight months."
+ },
+ {
+  "seconds": 3260,
+  "text": "Absolutely. No, all fantastic, man. I appreciate, dude. I really appreciate your time. Yeah, absolutely. Well, thanks, man. We'll talk soon. All right. Appreciate it. Yeah."
+ }
+]

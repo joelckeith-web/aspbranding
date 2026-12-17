@@ -1,6 +1,7 @@
 // Transcript of the Dec 9 workshop replay (YouTube rgGAbhOsaqA). Generated from the
 // captions in Ryan's Descript edit, one entry per speaker turn (long turns split at
 // about 50 seconds). One mis-hearing at 54:03 corrected against the audio.
+// Two prices the captions misheard ($12.50, $38.50) corrected 2026-12-17 to the published $1,250 and $3,850.
 
 export const REPLAY_TRANSCRIPT: { time: string; speaker: string; text: string }[] = [
  {
@@ -726,7 +727,7 @@ export const REPLAY_TRANSCRIPT: { time: string; speaker: string; text: string }[
  {
   "time": "54:17",
   "speaker": "Joel Keith",
-  "text": "Yeah, so, we have kind of two different divisions, depending on what you need for your business. Inspection companies are usually, owner-operated. So there's inspection companies that we have that work with, Home Inspector SEO, which is a division of ASP. You can go to HomeInspectorseo.com. And see our pricing listed there. Most of it is somewhere between $500 to $1,000 a month, for services. At, our main agency, ASPbranding.com. This is more for people that are doing between 1 and 3 million a year. They have larger ad spend budget, they need kind of this, like, fractional CMO that helps them, like, with budgeting, with strategy, market strategy, you know, competitor analysis, things. A lot more in-depth in building the systems in your business versus just basic advertising. Prices, you know, we have… website and AEO prices as little as $12.50 a month, and then we have, you know, our growth package, which is $38.50 a month."
+  "text": "Yeah, so, we have kind of two different divisions, depending on what you need for your business. Inspection companies are usually, owner-operated. So there's inspection companies that we have that work with, Home Inspector SEO, which is a division of ASP. You can go to HomeInspectorseo.com. And see our pricing listed there. Most of it is somewhere between $500 to $1,000 a month, for services. At, our main agency, ASPbranding.com. This is more for people that are doing between 1 and 3 million a year. They have larger ad spend budget, they need kind of this, like, fractional CMO that helps them, like, with budgeting, with strategy, market strategy, you know, competitor analysis, things. A lot more in-depth in building the systems in your business versus just basic advertising. Prices, you know, we have… website and AEO prices as little as $1,250 a month, and then we have, you know, our growth package, which is $3,850 a month."
  },
  {
   "time": "55:16",

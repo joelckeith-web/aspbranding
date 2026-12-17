@@ -1,0 +1,18 @@
+[
+ {
+  "seconds": 0,
+  "text": "Most call tracking setups we audit are actually lying to the owner. Here's how to tell. And here's how to tell if yours is. So first, on the website, we use a dynamic number insertion. Every visitor gets their own number from the pool. But the pool has to be big enough for your traffic."
+ },
+ {
+  "seconds": 14,
+  "text": "If it's too small, two visitors share the same number, and the call gets credited to the wrong source, which is one we see a lot. Second, your Google Business Profile that gets its own tracking number as the primary, your main number as the additional, and a UTM on the website Otherwise, all your map pack traffic shows up as organic or direct, and you can't tell what the profile's worth."
+ },
+ {
+  "seconds": 34,
+  "text": "Third, cleaning the data. You got spam calls, existing customers calling about a bill, same person calling three times. If all of that counts as a lead, your cost per lead looks great, but it means nothing. So you filter spam, flag repeat callers, separate new from existing customers. And then fourth, every call needs an outcome, booked, not booked, and the value that either comes back from the CRM or gets scored on the call."
+ },
+ {
+  "seconds": 59,
+  "text": "Without that, you're tracking calls, not money. So here's the test. Pick any job where you're booked last week and ask where it came from. If you can't trace it back to a source and a dollar amount, the call tracking isn't broken. It was never set up correctly in the first place."
+ }
+]

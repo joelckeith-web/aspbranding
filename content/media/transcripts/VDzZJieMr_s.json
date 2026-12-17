@@ -1,0 +1,22 @@
+[
+ {
+  "seconds": 0,
+  "text": "Google's sending your home service company fewer calls. Don't blame the big core update yet. Two other changes in Google's local results show up in calls, and here's how to tell them apart. So here's some quick background. Google confirmed a core update on November 10th. That one is real and it's supposed to be significant."
+ },
+ {
+  "seconds": 17,
+  "text": "But its effects show up in organic clicks inside the Search Console. Now here's the first thing to check. On November 10th, a local search researcher documented a test on mobile. It's a local pack inside AI overviews, and it strips out the call button, the directions, and the website button. Another industry tracker replicated it and said it can't be good for clicks, calls, and direction requests to business."
+ },
+ {
+  "seconds": 40,
+  "text": "As of November 12th, Google hadn't commented on anything, and that test is separate from the core update. Second thing is ads. A local SEO firm that tracks Google's local results looked at ads in the local three pack. In early 2025, they showed up in about 1% of mobile reports. By December of 2025, it was about 22% and LSAs went from 11 to 31% for tracked inquiries."
+ },
+ {
+  "seconds": 64,
+  "text": "So here's how I would sort it out. Pull up the Search Console and look at organic clicks. Then pull up your business profile insights and your call tracking. Look at calls and directions. If organic is holding steady and your profile calls are falling, that's a layout problem on Google's results page. It's not the core update."
+ },
+ {
+  "seconds": 81,
+  "text": "It's kind of like, hey, our calls are down, let's rewrite the website. But if the call button's gone from the results, rewriting the website may not be the fix. From an operator standpoint, these are different fixes. So figure out which one moved. Google core updates may get the big headlines, but your call numbers may be affected by something else, and they may be telling you a different story."
+ }
+]

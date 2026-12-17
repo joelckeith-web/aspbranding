@@ -14,6 +14,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
   { path: "/pricing", priority: 0.9, changeFrequency: "monthly" },
   { path: "/case-studies", priority: 0.8, changeFrequency: "monthly" },
   { path: "/seo", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/columbus", priority: 0.8, changeFrequency: "monthly" },
   { path: "/jacksonville", priority: 0.8, changeFrequency: "monthly" },
   { path: "/ppc", priority: 0.9, changeFrequency: "monthly" },
   { path: "/meta-ads", priority: 0.8, changeFrequency: "monthly" },
@@ -32,6 +33,7 @@ const STATIC_ROUTES: { path: string; priority: number; changeFrequency: Metadata
   { path: "/press", priority: 0.5, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly" },
   { path: "/blog", priority: 0.7, changeFrequency: "weekly" },
+  { path: "/media", priority: 0.7, changeFrequency: "weekly" },
   { path: "/privacy-policy", priority: 0.3, changeFrequency: "yearly" },
   { path: "/terms", priority: 0.3, changeFrequency: "yearly" },
 ];

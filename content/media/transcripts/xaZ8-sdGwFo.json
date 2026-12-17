@@ -1,0 +1,22 @@
+[
+ {
+  "seconds": 0,
+  "text": "If you're running a Google marketing campaign, you're probably familiar with the term called cost per conversion. A conversion is probably something you deemed important to your business, like a phone call or getting a message lead. It is not a click on your ads specifically. So, that number is basically your cost per lead."
+ },
+ {
+  "seconds": 16,
+  "text": "The mistake is judging the whole program on that. A lead is somebody who reached out, and then a job is someone who booked and said yes. Say you see a low cost per lead, and it's like, \"Hey, this is our cheapest channel. Let's double the spend there.\" But nobody's checked what those leads booked."
+ },
+ {
+  "seconds": 29,
+  "text": "And then they can go the other way, too. A source with pricier leads might get cut, but it could be the one booking more jobs. Here's how you should handle it. First, tracking. Put call tracking on your website, so each visitor gets their own number tied to how they found you. Then you have Google Tag Manager and Analytics to set up the real actions, not just visits."
+ },
+ {
+  "seconds": 49,
+  "text": "Your business profile link on Google should also get tagged, and if it isn't, those visits could land in your reports as just direct. Then you have the CRM. Whether it's Jobber or HubSpot, you should wire your leads into it with the source attached. That way you can see what source booked, and not just what it cost."
+ },
+ {
+  "seconds": 65,
+  "text": "From an owner's standpoint, the number you want is cost per booked job. What you spent on a source and divide it by how many jobs it booked. Now, the cost per lead still matters. It's not just the finish line. Google gets paid by the lead. You get paid by the job. So, if your numbers are stopping at the lead, you're keeping Google's score and not your own."
+ }
+]

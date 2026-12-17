@@ -2,6 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { JAX } from "@/lib/jacksonville";
+import { BUSINESS } from "@/lib/constants";
 
 // Site-wide Organization/WebSite JSON-LD (moved from layout.tsx). On /jacksonville
 // the company telephone is left out so that page carries only its 904 line
@@ -46,11 +47,7 @@ export function SiteSchema() {
                       { "@type": "Offer", name: "Podcast Studio", priceCurrency: "USD", price: "497" },
                     ],
                   },
-                  sameAs: [
-                    "https://www.facebook.com/ASPBranding/",
-                    "https://www.instagram.com/aspbranding",
-                    "https://www.linkedin.com/company/atomicsoulsproductions/",
-                  ],
+                  sameAs: Object.values(BUSINESS.social).filter(Boolean),
                 },
                 {
                   "@type": "WebSite",

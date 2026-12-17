@@ -57,7 +57,7 @@ const FAQS = [
   {
     question: "Do you have an office in Jacksonville?",
     answer:
-      "ASP's office is in Austin, Texas. We serve home service businesses in Jacksonville and across Northeast Florida, from Orange Park and Ponte Vedra Beach to St. Augustine and Fernandina Beach, by phone and video call. The work happens inside your own accounts: ad platforms, Business Profile, website and CRM. ASP is also a member of the Northeast Florida Builders Association.",
+      "ASP's headquarters is in Austin, Texas. We serve home service businesses in Jacksonville and across Northeast Florida, from Orange Park and Ponte Vedra Beach to St. Augustine and Fernandina Beach, by phone and video call. The work happens inside your own accounts: ad platforms, Business Profile, website and CRM. ASP is also a member of the Northeast Florida Builders Association.",
   },
   {
     question: "What kinds of home service businesses do you work with?",
