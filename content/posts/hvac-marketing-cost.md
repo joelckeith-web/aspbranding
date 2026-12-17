@@ -2,7 +2,7 @@
 title: "How Much Does HVAC Marketing Cost?"
 slug: "hvac-marketing-cost"
 publishDate: "2026-11-02"
-dateModified: "2026-11-02"
+dateModified: "2026-12-17"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -26,11 +26,9 @@ schema:
     - question: "How much does an HVAC website cost?"
       answer: "WebFX's HVAC pricing page (undated; checked October 28, 2026) says web design pricing ranges from $1,000 to $100,000 per website. At ASP, a custom website is an add-on to the Foundation package, with a one-time setup fee at signup and then included monthly. Growth includes a custom website build, and Premier includes a custom website rebuilt annually. Your domain, hosting, source code and design files are registered to you."
     - question: "How much does HVAC SEO cost?"
-      answer: "Published ranges differ. Watson & Co. Marketing's April 2026 guide lists SEO at $800 to $2,500 per month. WebFX (undated; checked October 28, 2026) puts the average for small to midsized HVAC companies at $1,500 to $5,000 per month. At ASP, organic SEO is included in Foundation at $2,500 / month, along with Local SEO Pro and the Content Creation Package. Local SEO Pro is also available on its own at $1,200 / month."
+      answer: "HVAC SEO costs about $800 to $5,000 a month across two published guides. Watson & Co. Marketing's April 2026 guide lists SEO at $800 to $2,500 per month. WebFX (undated; checked October 28, 2026) puts the average for small to midsized HVAC companies at $1,500 to $5,000 per month. At ASP, organic SEO is included in Foundation at $2,500 / month, along with Local SEO Pro and the Content Creation Package. Local SEO Pro is also available on its own at $1,200 / month."
     - question: "Should I judge HVAC marketing by cost per lead?"
       answer: "Cost per lead is a starting point, but cost per booked job tells you more. A tune-up call and a full system replacement can come from the same campaign and be worth very different amounts. Tag every call and form with its source, and follow it to the booked job in your CRM where your CRM supports attribution. Then compare channels on what each booked job cost."
-    - question: "How much should I budget for HVAC marketing in total?"
-      answer: "That depends on your revenue, margins and growth goal, which is a separate question from what each piece costs. Our article on soft HVAC demand and your marketing budget walks through ASP's planning framework for setting spend as a percentage of revenue. The ASP Marketing Budget Calculator gives you a starting budget range from your revenue, industry and market."
 status: "published"
 contentPillar: "business-growth-strategy"
 readingTime: "9 min read"
@@ -42,7 +40,11 @@ Ad spend is paid to Google and Meta, and Local Services Ads charge by the lead. 
 
 This article separates the four costs and shows the ranges three agency guides publish for each channel. It also lists what ASP's packages include, at the prices on our [pricing page](/pricing). ASP is a growth-systems marketing agency for home service operators and a Housecall Pro Affiliate.
 
-This page covers what each part costs. Deciding how much to spend in total is a separate question. Our article on [how much an HVAC company should spend on marketing](/blog/hvac-demand-marketing-budget-2026) walks through it. Our [complete guide to HVAC marketing strategies](/blog/hvac-marketing-strategies) covers which channels to run and when.
+This page covers how much to spend in total and what each part costs. If work has slowed down, our article on [soft HVAC demand and your marketing budget](/blog/hvac-demand-marketing-budget-2026) helps you choose a percentage. Our [complete guide to HVAC marketing strategies](/blog/hvac-marketing-strategies) covers which channels to run and when.
+
+## How Much Should an HVAC Company Spend on Marketing?
+
+An HVAC company should plan to spend about 5 to 15 percent of gross revenue on marketing, depending on its growth goal. ASP's planning framework breaks that down to 5 to 7 percent to maintain your position, 8 to 10 percent for healthy growth and 11 to 15 percent to take market share. The [ASP Marketing Budget Calculator](/marketing-budget-calculator) turns your revenue, industry and market into a starting budget range.
 
 ## The Four Costs Behind HVAC Marketing
 
@@ -92,7 +94,7 @@ Two HVAC companies can ask for the same services and get very different quotes. 
 
 **Competition.** In Local Services Ads, the bids of similar local businesses set what a lead is worth. Alpyne Strategy also notes that some competitive markets may require significantly more investment to generate a useful volume of leads.
 
-**Your service mix.** Repair, replacement and maintenance searches come from different buyers. A tune-up call and a full system replacement can be worth very different amounts to your business. A shop chasing more replacements is buying a different kind of lead than one filling its schedule with service calls. The right budget starts from what a booked job is worth to you.
+**Your service mix.** Repair, replacement and maintenance searches come from different buyers. A tune-up call and a full system replacement can be worth very different amounts to your business. A company chasing more replacements is buying a different kind of lead than one filling its schedule with service calls. The right budget starts from what a booked job is worth to you.
 
 **The season.** HVAC call volume rises and falls with the heating and cooling seasons. Ad spend should move with it instead of running flat all year. During heat waves and cold snaps, emergency repair terms and Local Services Ads take the bigger share of the budget. Between the peaks, tune-up campaigns line up with the [ENERGY STAR maintenance checklist](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist).
 
@@ -148,6 +150,10 @@ If you'd rather start with one piece, ASP also runs two standalone services. Eac
 
 If you want ASP to run your Google Ads and Local Services Ads, paid media management is included from Growth up. Operators doing $3M or more a year, most often $5M and up, who want senior-level marketing leadership can ask about [Fractional C-Suite](/fractional). It covers budget ownership, financial planning and channel-level P&L.
 
+## How Much Do HVAC Leads Cost?
+
+HVAC leads from Local Services Ads cost $25 to $55 each, depending on the market, according to Watson & Co. Marketing's April 2026 guide. One ASP client, a $3M-plus Arizona HVAC company, paid $29.27 per lead from Local Services Ads, which is one company's result and not a promise for another market. Google Search Ads charge by the click instead, so what you pay per lead there depends on how many of those clicks turn into calls or forms.
+
 ## Should You Judge HVAC Marketing by Cost per Lead?
 
 Cost per lead is easy to measure, but it doesn't tell you whether the lead turned into work. A tune-up call and a full system replacement can come from the same campaign and be worth very different amounts. Alpyne Strategy's guide makes a related point. It calls cost per acquired customer a useful starting point for judging what you spend.
@@ -166,4 +172,4 @@ ASP doesn't guarantee rankings, lead volumes or revenue. You see the numbers beh
 
 When you line up quotes, put each one into the same four lines. Those are the agency fee, ad spend, Local Services Ads leads and the website. Check whether ad spend is paid to the platforms from your own accounts or folded into the agency's bill. Ask how each channel will be measured against booked jobs.
 
-Use the published ranges above as a check, not as a price for your area. To work out your total, read our article on [setting your HVAC marketing budget](/blog/hvac-demand-marketing-budget-2026). The [ASP Marketing Budget Calculator](/marketing-budget-calculator) gives you a starting budget range from your revenue, industry and market. If you want a second look at your current setup, [book a call with ASP](/contact).
+Use the published ranges above as a check, not as a price for your area. To work out your total, start with the percentage ranges near the top of this page. The [ASP Marketing Budget Calculator](/marketing-budget-calculator) gives you a starting budget range from your revenue, industry and market. If you want a second look at your current setup, [book a call with ASP](/contact).

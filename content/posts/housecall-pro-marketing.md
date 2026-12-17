@@ -105,7 +105,7 @@ Repeat customers need their own rule. The first job is credited to the channel t
 
 ## CSR AI, Follow-Up and the Setup Order
 
-HCP's CSR AI uses your account's services, hours and availability to book jobs, and it logs call summaries and booking details to your call log and calendar. At ASP we configure the voice, the script, the escalation rules and the booking calendar so it sounds like your business. The escalation rules decide which calls go to your team. Fast replies matter on every channel, and our [speed to lead guide](/blog/speed-to-lead-home-service-businesses) explains why the first response matters.
+HCP's CSR AI uses your account's services, hours and availability to book jobs, and it logs call summaries and booking details to your call log and calendar. At ASP we configure the voice, the script, the escalation rules and the booking calendar so it sounds like your business. The escalation rules decide which calls go to your team. We recommend using it only off hours, after close and on weekends, when there's no office staff. Fast replies matter on every channel, and our [speed to lead guide](/blog/speed-to-lead-home-service-businesses) explains why the first response matters.
 
 Follow-up is where HCP's job data pays off. We map quote-to-close sequences, maintenance reminders and win-back campaigns to your sales process and build them on HCP's job events, so each message fires from real activity. We set these tools up one at a time and confirm each one works before moving to the next. If you already use HCP, we start by auditing the configuration and fixing what is misaligned. Our [AI integration](/ai-integration) page covers the full setup.
 

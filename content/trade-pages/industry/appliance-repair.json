@@ -49,7 +49,7 @@
       },
       {
         "title": "Missed-call coverage",
-        "body": "On Housecall Pro, ASP can set up CSR AI to pick up missed calls and book appointments.",
+        "body": "On Housecall Pro, ASP can set up CSR AI to answer calls and book appointments after close and on weekends, when there's no office staff.",
         "href": "/ai-integration"
       },
       {

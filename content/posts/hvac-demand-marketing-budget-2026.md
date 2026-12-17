@@ -17,8 +17,8 @@ featuredImage: "/images/industries/hvac-viking.jpg"
 schema:
   type: "Article"
   faqItems:
-    - question: "How much should an HVAC company spend on marketing?"
-      answer: "ASP's planning framework uses a percentage of gross revenue: roughly 5 to 7 percent to maintain your position, 8 to 10 percent for healthy growth, and 11 to 15 percent when you're aggressively going after market share. Newer businesses and those in competitive metros sit at the higher end; established operators with strong repeat business can hold the lower end. In a soft-demand year, leaning toward the higher end can help you take share while competitors pull back. The right number depends on your revenue, margins, and goals — run yours through a calculator rather than guessing."
+    - question: "How much should an HVAC company spend on marketing in a slow year?"
+      answer: "In a slow year, lean toward the higher end of your range, because it can help you take share while competitors pull back. ASP's planning framework runs from about 5 to 7 percent of gross revenue to maintain your position up to 11 to 15 percent to go after market share. The right number depends on your revenue, margins and goals, so run yours through a calculator rather than guessing."
     - question: "Should I cut marketing when business is slow?"
       answer: "Usually no. A slowdown is often the moment to hold or increase it. When demand softens, the total pool of jobs shrinks, so every job becomes a share battle between you and competitors. The operators who cut marketing disappear from search exactly when buyers are comparing options, and they hand that visibility to the businesses still showing up. Cutting marketing in a downturn protects this month's cash flow at the cost of next quarter's pipeline."
     - question: "What marketing works best for HVAC in a down market?"
@@ -69,15 +69,15 @@ That's why we built a tool to help with the math. The [ASP Marketing Budget Calc
 
 **Key Takeaway:** ASP's planning framework budgets 5–7% of gross revenue to maintain, 8–10% for healthy growth, and 11–15% to aggressively take share. Adjust for your margins and market — and run your real number rather than guessing.
 
-## Why the right percentage depends on your shop
+## Why the right percentage depends on your company
 
-The tiers give you a starting range. Where your shop lands inside them depends on what a booked job is worth to you, how well known you already are in your market and how much work comes back to you without new marketing. The examples below are illustrative, not client results.
+The tiers give you a starting range. Where your company lands inside them depends on what a booked job is worth to you, how well known you already are in your market and how much work comes back to you without new marketing. The examples below are illustrative, not client results.
 
-**A shop opening a new service area.** An operator adding a town where few people know its name has few reviews, repeat customers or referrals there to lean on. That points toward the higher end of the framework, at least until the new area starts producing its own repeat work.
+**A company opening a new service area.** An operator adding a town where few people know its name has few reviews, repeat customers or referrals there to lean on. That points toward the higher end of the framework, at least until the new area starts producing its own repeat work.
 
-**An established shop with steady repeat work.** A company that has served the same area for years and gets a large share of its jobs from repeat and referral customers can often hold the lower end. Its marketing is defending a position more than building one.
+**An established company with steady repeat work.** A company that has served the same area for years and gets a large share of its jobs from repeat and referral customers can often hold the lower end. Its marketing is defending a position more than building one.
 
-**Replacement-heavy versus service-heavy.** Two shops with the same revenue can still need different budgets. A shop that wants more system replacements depends more on winning new customers than on repeat work, which points toward the higher end of the framework. A shop built mostly on service calls and maintenance customers leans more on repeat work from its existing list, which can let it hold a lower percentage. In both cases, the right budget starts from what a booked job is worth to you.
+**Replacement-heavy versus service-heavy.** Two companies with the same revenue can still need different budgets. A company that wants more system replacements depends more on winning new customers than on repeat work, which points toward the higher end of the framework. A company built mostly on service calls and maintenance customers leans more on repeat work from its existing list, which can let it hold a lower percentage. In both cases, the right budget starts from what a booked job is worth to you.
 
 To see what each piece of that budget costs, from agency fees to Local Services Ads leads, read [how much HVAC marketing costs](/blog/hvac-marketing-cost).
 

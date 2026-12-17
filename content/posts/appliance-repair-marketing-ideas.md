@@ -2,7 +2,7 @@
 title: "Appliance Repair Marketing Ideas That Turn Calls Into Booked Repairs"
 slug: "appliance-repair-marketing-ideas"
 publishDate: "2026-10-16"
-dateModified: "2026-10-16"
+dateModified: "2026-12-17"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -56,13 +56,13 @@ Local Services Ads are Google ads that charge by the lead instead of by the clic
 
 Google screens every business before its ads run. You need a public, verified Google Business Profile, and Google's [screening and verification requirements](https://support.google.com/localservices/answer/12174778?hl=en) say the process takes 3–4 weeks on average after you submit your documents. Plan for that wait before you count on these leads. The verification badge on these ads is now called Google Verified.
 
-Where your ad shows depends on more than the bid. Google's [page on Local Services Ads rankings](https://support.google.com/localservices/answer/7527305?hl=en) says profile quality is a factor. It lists your rating, number of reviews, average response time, use of high-quality images and the verification checks you have completed. The same page notes that missed calls may hurt your responsiveness. For a small shop, that makes answering the phone part of the marketing, not only part of customer service.
+Where your ad shows depends on more than the bid. Google's [page on Local Services Ads rankings](https://support.google.com/localservices/answer/7527305?hl=en) says profile quality is a factor. It lists your rating, number of reviews, average response time, use of high-quality images and the verification checks you have completed. The same page notes that missed calls may hurt your responsiveness. For a small company, that makes answering the phone part of the marketing, not only part of customer service.
 
 **Key Takeaway:** Local Services Ads charge by the lead. They rank partly on your bid and partly on reviews, response time and photos, so your profile and your phone both affect what the budget buys.
 
 ## Google Business Profile and Reviews
 
-Your Google Business Profile is the listing that shows on Google Maps and in local results. Local Services Ads also require a verified one. An appliance repair shop that works in customers' homes is a service-area business in Google's terms. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) say a service-area business should have one profile for its central office with a designated service area. They also say it can't list a "virtual" office unless that office is staffed during business hours.
+Your Google Business Profile is the listing that shows on Google Maps and in local results. Local Services Ads also require a verified one. An appliance repair company that works in customers' homes is a service-area business in Google's terms. Google's [Business Profile guidelines](https://support.google.com/business/answer/3038177?hl=en) say a service-area business should have one profile for its central office with a designated service area. They also say it can't list a "virtual" office unless that office is staffed during business hours.
 
 Keep the profile current with the services you offer, the areas you serve, photos of your own techs and vans, regular posts and replies to reviews. Our [local SEO guide for home service businesses](/blog/local-seo-for-home-service-businesses) covers the profile in more depth. [Local SEO Pro](/local-seo-pro) is how we manage it for clients, along with citations and a monthly ranking heatmap.
 
@@ -90,7 +90,7 @@ Local Services Ads give you a second reason to answer. Google counts average res
 
 The fix is coverage for the hours your office isn't staffed. That can be a live answering service, a team member on call, or an answering system that books directly into your CRM. Either a human or an automated setup can work, as long as every call reaches a person or ends in a booking.
 
-If you run Housecall Pro, we can set up its CSR AI to pick up missed calls and book appointments. Whatever you choose, make sure every call, answered or missed, creates a contact record, so it still gets a callback the next business day.
+If you run Housecall Pro, we can set up its CSR AI to answer calls and book appointments after close and on weekends. ASP's recommendation is to use AI answering only in those off hours, when there's no office staff, so you catch calls you would have missed. Whatever you choose, make sure every call, answered or missed, creates a contact record, so it still gets a callback the next business day.
 
 **Key Takeaway:** Answering speed affects both the job in front of you and how Google ranks your Local Services Ads, so cover the hours your office is closed.
 

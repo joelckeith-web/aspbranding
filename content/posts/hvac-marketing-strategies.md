@@ -2,7 +2,7 @@
 title: "HVAC Marketing: 9 Strategies for Heating and Cooling Companies"
 slug: "hvac-marketing-strategies"
 publishDate: "2026-10-16"
-dateModified: "2026-12-02"
+dateModified: "2026-12-17"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -44,11 +44,20 @@ The HVAC marketing strategies that work best follow the heating and cooling seas
 
 This guide walks through each piece for an established heating and cooling company that wants steadier HVAC lead generation through the year. It draws on what Google, federal agencies and ENERGY STAR have published, one dated industry cost guide, and how ASP runs [HVAC marketing](/industries/hvac) for companies whose busiest months depend on the weather.
 
+## How Do You Market Your HVAC Business?
+
+Market your HVAC business by catching urgent repair calls first, then building the channels that bring in planned work. In ASP's view, this is the order to do it in:
+
+1. Set up a complete Business Profile, a phone that gets answered, tracking on every call and a review request after every job.
+2. Add Local Services Ads and search ads split by service.
+3. Build website pages for your highest-value work, and plan seasonal content one season ahead.
+4. Add past-customer reminders and tracked offline marketing, like truck wraps, yard signs and mail.
+
 ## What Is HVAC Marketing?
 
 HVAC marketing is the work a heating and cooling company does to get found, chosen and called by homeowners who need repair, maintenance or a new system. It covers search ads, Local Services Ads, your Google Business Profile, your website, reviews, past-customer follow-up and local offline ads, all measured by the jobs they book.
 
-For an established company, that work has two sides. One side makes sure a homeowner with a broken system finds you and calls. The other keeps you in front of homeowners who already know you, so their next tune-up, repair or replacement comes back to your company. The next section explains how seasonal demand shapes the year. After that, nine numbered strategies cover both sides, followed by a budget guide and an example of how the year can be laid out.
+For an established company, that work has two sides. One side makes sure a homeowner with a broken system finds you and calls. The other keeps you in front of homeowners who already know you, so their next tune-up, repair or replacement comes back to your company. The next section explains how seasonal demand shapes the year. After that comes a quick comparison of ad options, then nine numbered strategies that cover both sides, followed by a budget guide and an example of how the year can be laid out.
 
 ## Seasonal Demand in Heating and Cooling
 
@@ -59,6 +68,17 @@ That leaves an HVAC company with two kinds of demand to plan for. The first is t
 ENERGY STAR's [maintenance checklist](https://www.energystar.gov/saveathome/heating-cooling/maintenance-checklist) tells homeowners to have the cooling system checked in the spring and the heating system in the fall. The reason it gives is that contractors get busy once summer and winter come. Those two windows are the natural home for maintenance marketing.
 
 **Key Takeaway:** Market to two kinds of demand. Urgent repair calls cluster in the peaks, while tune-ups belong in the spring and fall windows ENERGY STAR points homeowners toward.
+
+## What Is the Best Way to Advertise an HVAC Business?
+
+The best way to advertise an HVAC business depends on the job you want, but Local Services Ads are usually the first paid channel to set up if you qualify and your reviews support a strong profile. The table shows where ASP would start for each goal.
+
+| What you want | Where to advertise first | Why |
+|---|---|---|
+| Urgent repair calls | Local Services Ads, then Google Search Ads | These homeowners are searching for a company to call right away |
+| System replacements | Google Search Ads for replacement, plus Meta retargeting | Search catches people looking now, and Meta keeps your name in front of people who left your site without calling |
+| Tune-ups and repeat work | Email and direct mail to past customers | They already know your company, and spring and fall check-ups give you a reason to reach out |
+| More calls from neighborhoods you already serve | Truck wraps and yard signs with their own tracking numbers | Nearby homeowners see your name, and the tracking number shows which calls came from it |
 
 ## 1. Local Services Ads and Google Search Ads
 
@@ -166,6 +186,14 @@ Ownership belongs in the same conversation. Your ad accounts, Business Profile, 
 
 **Key Takeaway:** Judge every channel by cost per booked job, and make sure the accounts and data behind that number belong to you.
 
+## How Do HVAC Companies Get More Customers Online?
+
+HVAC companies get more customers online by showing up where homeowners look and then answering the calls that come in. That means ads for urgent searches, a Business Profile with steady reviews for the map pack, and website pages for each service you want to sell. If you're already getting visits but not calls, we'd fix the website and the phones before buying more traffic.
+
+## How Do You Get Better HVAC Customers?
+
+You get better HVAC customers by deciding which jobs are worth the most to you and pointing your ads and website pages at those jobs. Keep repair, replacement and maintenance in separate ad groups, then compare them on cost per booked job instead of the number of calls. In our view, past customers and unsold estimates deserve the same attention, because those homeowners already know your company.
+
 ## How Much to Budget for HVAC Marketing
 
 ASP's planning framework puts marketing at 5 to 7 percent of gross revenue to maintain your position, 8 to 10 percent for healthy growth and 11 to 15 percent to take market share, and our post on [soft HVAC demand and your marketing budget](/blog/hvac-demand-marketing-budget-2026) explains how to choose. ASP usually isn't a fit for a company that can't spend at least $2,000 to $3,000 a month on marketing in total, with management fees and ad spend included. With less than $1,000 a month for ad spend, paid advertising is probably not the place to start, and a website and AEO come first. Ad spend varies by market, and it is paid straight to the ad platforms from your own accounts rather than through any ASP fee. Our guide to [what HVAC marketing costs](/blog/hvac-marketing-cost) breaks down the pieces, and the [ASP Marketing Budget Calculator](/marketing-budget-calculator) turns your revenue, industry and market into a starting budget range.
@@ -187,7 +215,7 @@ The table below shows one way an HVAC company could lay out its year. It is an e
 
 ## Where to Start With HVAC Marketing
 
-Start with the pieces that catch urgent calls. Those are a complete Business Profile, a phone that gets answered, tracking on every call and a review request after every job. Next, add Local Services Ads and search ads split by service, then build pages for your highest-value work and plan seasonal content one season ahead. Past-customer reminders and tracked offline marketing can follow once those basics are running.
+Start with the first step in the ranked list at the top of this guide, and add the next one once it's running well. If you've already covered some of the steps, start with the first one you haven't finished.
 
 Here is how the first 90 days usually run when ASP takes on a new client. In the first 3 to 5 days, depending on scheduling, we connect to the platforms in the plan you signed. If you're getting a new website, its first draft is ready for review within 10 to 14 days. If you run ads, we audit them in that time, set strategy and recommend changes. By week 3, a new website and any ads are ready to launch, and Business Profile cleanup and fixes to your name, address and phone across the web finish by week 4. From day 30 to 60 we confirm tracking, optimize the ads and launch the SEO and AEO plan. From day 60 to 90 we refine the ads based on tracked leads and sources, and after day 90 the work shifts to growing SEO and AEO and running the ads more efficiently. One ASP client, a Washington HVAC company, had $84K in revenue from marketing in the first 90 days.
 

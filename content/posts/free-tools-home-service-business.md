@@ -2,7 +2,7 @@
 title: "The Free and Low-Cost Tools That Help You Run a Home Service Business"
 slug: "free-tools-home-service-business"
 publishDate: "2026-06-02"
-dateModified: "2026-12-02"
+dateModified: "2026-12-17"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -19,6 +19,10 @@ schema:
   faqItems:
     - question: "What free tools does a home service business need?"
       answer: "Three things are genuinely free and worth setting up first: a fully optimized Google Business Profile to get found, Google Gemini as a free AI assistant, and the free ASP Marketing Budget Calculator to set your spend. Add a cheap professional layer with Google Workspace (around $7 a user per month) for business email and Calendar. For the operational core — scheduling, your CRM, invoicing, and payments — we recommend running all of it on one low-cost platform, Housecall Pro, instead of stitching free apps together."
+    - question: "What apps are most useful for home service businesses?"
+      answer: "The most useful app for a home service business is the one that runs your jobs from your phone, with scheduling, customer history, invoices and payments in one place. We recommend Housecall Pro for that, and ASP is an Official Housecall Pro Affiliate Partner. After that, Google Voice gives you a separate business line, Canva handles simple graphics, and Google Gemini helps you word emails and estimates."
+    - question: "What is the best free CRM for home services?"
+      answer: "In our view, the best free CRM when you're just starting out is a simple lead list in Google Sheets. It isn't a true CRM, but one row per customer with their phone number, job, estimate and next follow-up date will cover your first few weeks. The next question covers when to move to one platform."
     - question: "Should I use a free CRM or Housecall Pro?"
       answer: "For a few weeks at the very start, a free CRM or even a spreadsheet is fine. But the moment you're booking real jobs, a standalone free CRM becomes a liability — it doesn't talk to your scheduling, your invoicing, or your payments, so you re-key the same customer into three places and lose track. Housecall Pro keeps the lead, the job, the invoice, and the payment in one system. That's why we recommend it over a free CRM that only does one piece. If you already run on Jobber, Service Fusion or HubSpot, you don't have to switch to track your marketing. ASP can build attribution from the marketing channel to the lead, the booked job and the revenue in Housecall Pro, Jobber, Service Fusion or HubSpot, as long as you hold your own active subscription."
     - question: "When should I start paying for software?"
@@ -50,9 +54,9 @@ One disclosure up front: ASP is an Official Housecall Pro Affiliate Partner. It'
 
 ## The tools, by job to be done
 
-### Getting found (free)
+### How do you get free home service leads?
 
-This is where every dollar of marketing eventually points: showing up when a homeowner searches for what you do. The good news is the most powerful tools here are free.
+You get free home service leads by showing up when a homeowner searches for what you do, and the most powerful tools for that are free. Start with your Google Business Profile, add Bing Places and Apple Business Connect, then ask for a review after every job. You pay in time instead of money, so set aside a little each week to keep your profile current.
 
 - **Google Business Profile** — the single highest-leverage free tool in home service marketing. It's your listing in the local map pack and on Google Maps, with the call and directions buttons built in. Claim it, verify your address, fill out every field, and post to it weekly. Most operators set it up once and never touch it again — that's the gap you can win in. [Google's own help documentation on Business Profile optimization](https://support.google.com/business/answer/7091) walks through it field by field, and our [local SEO playbook](/blog/local-seo-for-home-service-businesses) covers how it fits with the rest of your local presence.
 - **Bing Places** — free, and you can import your Google profile in a few clicks. Bing's search share is small, but it also feeds answers in tools your customers are starting to use, so the few minutes it takes is worth it. [Set it up at Bing Places](https://www.bingplaces.com/).
@@ -114,6 +118,10 @@ The tools only help if they're set up right. When a new client comes to ASP, the
 
 **Key Takeaway:** Free doesn't mean blind. The Marketing Budget Calculator sets the number, and Google Analytics shows what it's buying — together they keep a lean operation honest.
 
+### What software do successful home service companies use for marketing?
+
+In our view, the marketing software a home service company needs comes down to five pieces: Google Business Profile, Google Analytics, a CRM, call tracking, and a way to request reviews. The CRM can be Housecall Pro, Jobber, Service Fusion or HubSpot, and CallRail handles the call tracking. Set up the free Google tools first, then add call tracking once you're spending on marketing. What matters most is that they connect, so you can see which marketing brought in each booked job.
+
 ## Where to spend next — the paid lines that earn it
 
 Once your core is on Housecall Pro and the free tools are working, here's the order we tell operators to open the wallet, and not a step before.
@@ -130,6 +138,14 @@ Once your core is on Housecall Pro and the free tools are working, here's the or
 ### What free tools does a home service business need?
 
 Three things are genuinely free and worth setting up first: a fully optimized Google Business Profile to get found, Google Gemini as a free AI assistant, and the free ASP Marketing Budget Calculator to set your spend. Add a cheap professional layer with Google Workspace (around $7 a user per month) for business email and Calendar. For the operational core — scheduling, your CRM, invoicing, and payments — we recommend running all of it on one low-cost platform, Housecall Pro, instead of stitching free apps together.
+
+### What apps are most useful for home service businesses?
+
+The most useful app for a home service business is the one that runs your jobs from your phone, with scheduling, customer history, invoices and payments in one place. We recommend Housecall Pro for that, and ASP is an Official Housecall Pro Affiliate Partner. After that, Google Voice gives you a separate business line, Canva handles simple graphics, and Google Gemini helps you word emails and estimates.
+
+### What is the best free CRM for home services?
+
+In our view, the best free CRM when you're just starting out is a simple lead list in Google Sheets. It isn't a true CRM, but one row per customer with their phone number, job, estimate and next follow-up date will cover your first few weeks. The next question covers when to move to one platform.
 
 ### Should I use a free CRM or Housecall Pro?
 

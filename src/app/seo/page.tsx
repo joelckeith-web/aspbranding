@@ -358,7 +358,7 @@ export default function SeoPage() {
                   >
                     <path strokeLinecap="round" strokeLinejoin="round" d={ICONS[t.icon]} />
                   </svg>
-                  <span className="font-bold text-base">{t.name}</span>
+                  <span className="font-bold text-base">{LIVE_TRADES.has(t.slug) ? `${t.name} SEO` : t.name}</span>
                 </TradeGridCard>
               ))}
             </div>

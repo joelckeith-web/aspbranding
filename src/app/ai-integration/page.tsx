@@ -17,8 +17,8 @@ export const metadata: Metadata = {
 const CAPABILITIES = [
   {
     title: "CSR AI",
-    tagline: "Every call answered. 24/7.",
-    body: "HCP's customer service AI picks up missed calls, answers FAQs, books appointments, and routes the rest to your team. We configure the voice, the script, the escalation rules, and the booking calendar so it sounds like your business — not a bot.",
+    tagline: "Catch the calls you'd miss after hours.",
+    body: "HCP's customer service AI answers after close and on weekends, when there's no office staff. It answers FAQs, books appointments, and passes the rest to your team. We configure the voice, the script, the escalation rules, and the booking calendar so it sounds like your business — not a bot.",
   },
   {
     title: "Job Attribution",
