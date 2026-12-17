@@ -13,10 +13,10 @@ export const metadata: Metadata = {
 
 const config: NicheConfig = {
   copy,
-  order: ["problem","services","case","feature","steps","reviews","faq","fit"],
+  order: ["problem","services","case","feature","steps","faq","fit"],
   hero: { src: "/images/trades/flooring-1.jpg", alt: "", position: "center 70%" },
-  problemPhoto: { src: "/images/trades/flooring-cs.jpg", alt: "Worker walking across a wood plank floor beside a table saw and stacked plywood" },
-  reviewers: ["Dustin S.", "Jacob L."],
+  problemPhoto: { src: "/images/trades/flooring-cs.jpg", alt: "Worker walking across a wood plank floor beside a table saw and stacked wood panels" },
+  reviewers: [],
   caseSlug: "commercial-flooring",
 };
 
