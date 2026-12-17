@@ -1,0 +1,167 @@
+{
+  "metaTitle": "Marketing for Outdoor Living and Design-Build",
+  "metaDescription": "Spring builds get marketed in the fall. See our four-season plan for hardscape and design work, plus Austin results, and apply for a strategy call.",
+  "heroEyebrow": "Outdoor living, remodeling and design-build landscaping, $500K+",
+  "heroLead": "Too many small jobs?",
+  "heroGradient": "Get more patios and full backyard builds.",
+  "heroSub": "Homeowners think about a big backyard project long before anyone breaks ground. We help them find you, see your finished work and ask for a design consultation while they're still planning.",
+  "proof": [
+    {
+      "stat": "$310K",
+      "label": "Project estimate for a homeowner who found an Austin outdoor living company through ChatGPT and became a paying client",
+      "source": "ASP client result. An estimate, not collected revenue."
+    },
+    {
+      "stat": "Nearly doubled",
+      "label": "Revenue at an Austin outdoor living company after we rebuilt its website",
+      "source": "ASP client result"
+    },
+    {
+      "stat": "3 of 3",
+      "label": "Checks where ChatGPT named our client for hardscaping in Westlake Hills",
+      "source": "ASP checks in ChatGPT"
+    },
+    {
+      "stat": "$50K to $100K",
+      "label": "Budget a homeowner listed on a website lead that came straight from ChatGPT",
+      "source": "ASP client result. The homeowner’s stated budget, not a sold job."
+    }
+  ],
+  "problem": {
+    "eyebrow": "The spring rush",
+    "heading": "If you start selling patios in April, you're behind",
+    "paras": [
+      "A homeowner can spend months thinking about a patio, a retaining wall or a whole new yard. Spring work needs to be marketed in the fall, while those plans are still taking shape. Wait for warm weather and you may be pricing jobs your crews needed on the calendar already.",
+      "Then there's the mix of work. Weekly mowing and a full backyard build have different buyers, different budgets and different timelines. Put them in the same campaign and it's hard to see whether your money is bringing in design projects or more grass to cut."
+    ]
+  },
+  "feature": {
+    "eyebrow": "The outdoor living year",
+    "heading": "What your marketing should be doing in each season",
+    "intro": "Your build calendar and your marketing calendar don't line up. Here's how we plan around the gap.",
+    "kind": "seasons",
+    "seasons": [
+      {
+        "season": "Fall",
+        "title": "Start selling spring",
+        "body": "We put hardscape and design projects in front of homeowners who want a new yard next year. Photos from the season you just finished do much of the talking."
+      },
+      {
+        "season": "Winter",
+        "title": "Stay in front of people still deciding",
+        "body": "Big projects take time to decide. We show ads to people who already visited your site, and build out pages for patios, retaining walls and design."
+      },
+      {
+        "season": "Spring",
+        "title": "Raise the budget for the busy months",
+        "body": "Ad budget goes up as your busy months arrive. Maintenance and build work are marketed separately, so mowing calls don't eat the patio budget."
+      },
+      {
+        "season": "Summer",
+        "title": "Match ads to your crews",
+        "body": "When crews are full, we pull spending back. We also plan which jobs to photograph before and after, so you have fresh work to show in the fall."
+      }
+    ]
+  },
+  "services": {
+    "eyebrow": "The work behind the calendar",
+    "heading": "We market hardscape work separately from mowing",
+    "cards": [
+      {
+        "title": "Pages for what you build",
+        "body": "Hardscapes, patios, retaining walls and design each get a page with your own project photos. Area pages cover the neighborhoods where you'd like the next one."
+      },
+      {
+        "title": "A photo plan for your crews",
+        "body": "The old yard is gone once digging starts. We plan the before shots and the after shots ahead of time, so your best projects don't go undocumented."
+      },
+      {
+        "title": "Ads split by type of work",
+        "body": "Every service gets its own ads. Hardscape ads lead to project photos and an offer for a design consultation or estimate. Repeat mowing customers are counted separately from new ones."
+      },
+      {
+        "title": "Hiring ads with their own budget",
+        "body": "Landscaping payrolls swell in summer. When you need people to build what you've sold, recruiting runs as its own campaign and doesn't drain the money meant for homeowners."
+      }
+    ]
+  },
+  "case": {
+    "eyebrow": "From Austin, Texas",
+    "heading": "A new website, and homeowners arriving from ChatGPT",
+    "label": "An Austin outdoor living company",
+    "headline": "It nearly doubled its revenue after we rebuilt its website",
+    "challenge": "A backyard build is a large purchase with a long decision behind it. The website has to show the work and explain each service while the homeowner is still making up their mind.",
+    "whatWeDid": [
+      "Rebuilt the company's website.",
+      "Built its service pages.",
+      "Traced website leads that came straight from ChatGPT."
+    ],
+    "results": [
+      {
+        "value": "Nearly doubled",
+        "label": "Revenue after the website rebuild"
+      },
+      {
+        "value": "3 of 3 checks",
+        "label": "ChatGPT named the company for hardscaping in Westlake Hills and linked one of the service pages we built"
+      },
+      {
+        "value": "$50K to $100K",
+        "label": "Budget a homeowner listed on a website lead that came straight from ChatGPT"
+      }
+    ]
+  },
+  "steps": {
+    "heading": "How we plan your next building season",
+    "items": [
+      {
+        "title": "Send in the form",
+        "body": "Use it to apply for a strategy call. The earlier we talk, the more time there is to line up spring work."
+      },
+      {
+        "title": "Talk through your crews",
+        "body": "Tell us which projects you want more of, how many your crews can build and which parts of town are worth the drive."
+      },
+      {
+        "title": "Build the calendar",
+        "body": "If it's a good match, we lay out what to promote each season. Every month we sit down together and adjust it to the numbers."
+      }
+    ]
+  },
+  "fitYes": [
+    "You're at $500K or more a year and want a bigger share of it from build projects.",
+    "Your crews will take photos before the digging starts and after the cleanup.",
+    "You're willing to market next spring's patios while the leaves are falling."
+  ],
+  "fitNo": [
+    "Mowing routes are the only part of the company you want to grow.",
+    "You plan to stop marketing every winter and start again in spring.",
+    "You'd rather use stock photos than show yards you've built."
+  ],
+  "faqs": [
+    {
+      "q": "When should we start advertising spring patio projects?",
+      "a": "In the fall. Large outdoor projects take a long time to decide on, so homeowners need to see your work well before they want a crew in the yard."
+    },
+    {
+      "q": "We still do lawn maintenance. Do we have to drop it?",
+      "a": "No. We market it separately from hardscape and design. A customer who keeps you mowing every week is counted as a customer you kept, so your new project numbers stay honest."
+    },
+    {
+      "q": "What happens to our ads when the crews are booked solid?",
+      "a": "We pull back the spending until you have room. If the trouble is too few hands, we can run a recruiting campaign with its own budget."
+    },
+    {
+      "q": "Can you keep us out of areas that are too far to drive?",
+      "a": "We can tighten the ad targeting to the places your crews want to work, and write area pages for those same neighborhoods. An occasional call from outside the area can still come through."
+    },
+    {
+      "q": "Do homeowners use ChatGPT to find someone to build a backyard?",
+      "a": "Some do. One found an Austin outdoor living company that way and became a paying client with a $310K project estimate. Nobody can promise ChatGPT will name you, but clear service pages give it something to read."
+    }
+  ],
+  "closing": {
+    "heading": "Next spring's backyards are being planned early",
+    "body": "Tell us what you want your crews to be building next season. Apply for a strategy call and we'll talk about how to get those projects in front of you."
+  }
+}
