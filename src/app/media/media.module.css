@@ -1,4 +1,4 @@
-/* Short shared classes: the page repeats each card about 170 times, so utility
+/* Short shared classes: the page repeats each card about 166 times, so utility
    strings per element would add over a megabyte of markup. */
 .card { display: flex; min-width: 0; flex-direction: column; scroll-margin-top: 7rem; }
 .frame { position: relative; width: 100%; overflow: hidden; aspect-ratio: 16 / 9; border-radius: var(--radius-asp-lg); background: var(--color-asp-black); }
