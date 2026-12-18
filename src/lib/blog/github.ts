@@ -21,6 +21,9 @@ export const PUBLISH_QUEUE: string[] = [
   "how-to-rank-in-ai-search",
   "google-business-profile-ai-data-source",
   "llms-txt-for-local-business",
+  // Approved by Joel 2026-12-18 with the two long YouTube videos; each goes live on its publishDate.
+  "why-is-my-business-not-showing-up-on-google",
+  "how-to-follow-up-on-an-estimate",
 ];
 
 // ═══════════════════════════════════════════════════════════
