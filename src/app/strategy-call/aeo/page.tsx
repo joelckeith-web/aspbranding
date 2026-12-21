@@ -86,7 +86,7 @@ const AEO_COPY: StrategyCallCopy = {
     heading: "A brand-new website, built for you.",
     paras: [
       "Your website is part of this program. We design and build a brand-new site for your business, optimized for answer engine optimization, so Google's AI can read it and quote it.",
-      "Ten pages at launch and two new posts every month. You own the website and everything we build.",
+      "75+ pages at launch and two new posts every month. You own the website and everything we build.",
     ],
     image: {
       src: "/images/portfolio/titan-mockup.png",
@@ -114,7 +114,7 @@ const AEO_COPY: StrategyCallCopy = {
   faqs: [
     {
       q: "What do I get every month?",
-      a: "A brand-new custom website, 10 pages at launch, built so Google's AI can read it and quote it. Two new blog posts a month, each answering a question your customers ask. Automation that sends every website lead straight into your job software. Rankings tracked monthly in Google's AI Overviews and AI Mode, and a monthly performance report. You own the website and everything ASP builds.",
+      a: "A brand-new custom website, 75+ pages at launch, built so Google's AI can read it and quote it. Two new blog posts a month, each answering a question your customers ask. Automation that sends every website lead straight into your job software. Rankings tracked monthly in Google's AI Overviews and AI Mode, and a monthly performance report. You own the website and everything ASP builds.",
     },
     {
       q: "Has this worked for anyone?",

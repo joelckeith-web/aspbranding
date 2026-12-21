@@ -17,16 +17,24 @@ const DEFAULT_FAQS: FAQItem[] = [
     a: "Three things. First, you own every asset we build — website, data, content, automations — no handover fees. Second, we're a Housecall Pro Affiliate and we integrate the HCP AI stack, not just run ads on top of it. Third, every system we ship has been tested on our own book of business or our existing clients before it touches yours.",
   },
   {
-    q: "How quickly will I see results?",
-    a: "Local SEO and GBP work typically shows movement in 60–90 days. Paid media produces leads in week one. Operational and attribution systems (CSR AI, follow-up automation) show efficiency gains within the first quarter. We report monthly so you see the trajectory, not just the finish line.",
+    q: "How much does ASP cost?",
+    a: "AEO + Website is $1,250 a month and includes a new custom website with 75+ pages at launch. The full Growth System is $2,500 a month for Foundation and $3,850 for Growth. Premier is priced per engagement. Local SEO Pro is $1,200 a month and the Content Creation Package is $499. Ad spend is paid straight to the ad platforms from your own accounts. It is never part of our fee, and we never mark it up. Contracts run at least 6 months, and most clients sign for 12.",
   },
   {
-    q: "Do I have to be on Housecall Pro?",
-    a: "No — but it helps. We're HCP-native and most of our deepest integrations run there. If you're already on HCP, we plug right in. If you're considering switching or setting up for the first time, we'll walk you through it and, where you qualify, help you secure partner discounts on new HCP accounts. If you're on a different CRM, we still run the Growth System — we just adapt the attribution and automation layer to your stack.",
+    q: "If I leave ASP, do I keep my website and ad accounts?",
+    a: "Yes. Your domain, website code, ad accounts and CRM data are set up in your name from day one, and you stay the primary owner of your Google Business Profile. The handover starts the day you give your 30-day notice. You have everything by the date your contract ends. There are no handover or exit fees.",
+  },
+  {
+    q: "How quickly will I see results?",
+    a: "It depends on your ad budget, industry, competition and service area. Typically, with AEO, you start seeing better results and page movement within 90 days. Ad campaigns take about 90 days to optimize, but you could see leads in as little as two weeks. SEO usually takes six to eight months before you see significant strides.",
+  },
+  {
+    q: "Do I have to be on Housecall Pro or Jobber?",
+    a: "No, but it helps. We're an Official Housecall Pro Affiliate Partner. If you're setting up Housecall Pro for the first time, we can help you get partner discounts on a new account. We also build custom Jobber integrations. For an outdoor living company, every website form creates the client in Jobber, or matches the existing one by email, and creates a request assigned to the right person by service type. If you're on Service Fusion or HubSpot, we can still tie leads to booked jobs. On anything else, we adapt the tracking to what you run.",
   },
   {
     q: "Can I start smaller than Foundation?",
-    a: "Yes. Local SEO Pro ($1,200/mo) and the Content Creation Package ($499/mo) are standalone, fully managed offers. Every one includes a quarterly review where we show you what stepping up to Foundation unlocks — but there's zero pressure to upgrade before you're ready.",
+    a: "Yes. You can start with AEO + Website at $1,250 a month: a new custom website with 75+ pages at launch, two blog posts a month and AEO tracked in Google's AI Overviews and AI Mode. Local SEO Pro ($1,200/mo) and the Content Creation Package ($499/mo) are also standalone, fully managed offers. Every one includes a quarterly review where we show you what stepping up to Foundation adds, with no pressure to upgrade before you're ready.",
   },
   {
     q: "What does Premier actually include?",
@@ -106,11 +114,12 @@ export function FAQSection({
                       />
                     </svg>
                   </button>
-                  {isOpen && (
-                    <div className={`${compact ? "px-4 md:px-6 pb-4" : "px-5 md:px-6 pb-5 md:pb-6"} -mt-1`}>
-                      <p className="text-asp-blue/75 leading-relaxed">{item.a}</p>
-                    </div>
-                  )}
+                  {/* Every answer is in the server HTML; closed ones are hidden with CSS. */}
+                  <div
+                    className={`${compact ? "px-4 md:px-6 pb-4" : "px-5 md:px-6 pb-5 md:pb-6"} -mt-1 ${isOpen ? "" : "hidden"}`}
+                  >
+                    <p className="text-asp-blue/75 leading-relaxed">{item.a}</p>
+                  </div>
                 </div>
               );
             })}

@@ -7,8 +7,8 @@ const FEATURES = [
     body: "Every site we build starts from the structure that's been proven to convert \u2014 refined across our home service book of business.",
   },
   {
-    title: "Mobile-first, instantly.",
-    body: "70%+ of home service searches happen on mobile. We build mobile-first so the phone experience isn't an afterthought.",
+    title: "Built so AI answers can quote it.",
+    body: "Fast on a phone, clean code, and pages that answer the questions your customers ask. Every site we build ships an llms.txt file. With AEO + Website, we track which questions you show up for in Google's AI Overviews and AI Mode.",
   },
   {
     title: "You own the code and the domain.",
@@ -16,7 +16,7 @@ const FEATURES = [
   },
   {
     title: "Integrated with the Growth System.",
-    body: "Attribution, forms, tracking, and CRM hooks wired in from day one. The website is part of the growth system, not a standalone.",
+    body: "Attribution, forms, tracking, and CRM hooks wired in from day one. We've built website forms that create a request in Jobber, assigned to the right person, and create or match the client.",
   },
 ];
 
@@ -27,10 +27,10 @@ export function PortfolioShowcase() {
         <ScrollReveal>
           <div className="text-center mb-8 2xl:mb-10 max-w-3xl mx-auto">
             <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-purple mb-4">
-              Our work
+              AEO + Website
             </span>
             <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl text-asp-blue mb-4 leading-tight">
-              Websites built to perform.
+              AI-ready websites, with AEO run every month.
             </h2>
             <p className="text-asp-blue/70 text-lg">
               Featured: Titan Inspection Services &mdash; built on our highest-converting home inspection structure, wired into Housecall Pro attribution, and delivering a 4&ndash;5&times; ROAS in paid media.
@@ -71,10 +71,10 @@ export function PortfolioShowcase() {
 
               <div className="pt-2">
                 <Link
-                  href="/case-studies"
+                  href="/website-design"
                   className="inline-flex items-center gap-2 font-bold text-asp-blue hover:text-asp-purple transition-colors"
                 >
-                  See more work
+                  See AI websites + AEO
                   <span aria-hidden>&rarr;</span>
                 </Link>
               </div>

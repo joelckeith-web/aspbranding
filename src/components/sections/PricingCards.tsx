@@ -13,7 +13,7 @@ const TIERS = [
       "Organic SEO (service pages, content, technical fixes)",
       "Local SEO Pro (GBP, citations, heatmap, rankings)",
       "Content Creation Package (social + GBP content)",
-      "Housecall Pro attribution setup",
+      "CRM attribution setup",
     ],
     footnote:
       "Website add-on: Custom build on our highest-converting structure, one-time setup fee at signup then included monthly. WordPress refresh pricing quoted separately.",
@@ -30,7 +30,7 @@ const TIERS = [
       "Custom website build (included)",
       "Paid media management (Google Ads, Meta, LSA)",
       "Full social + GBP posting management",
-      "HCP AI onboarding (CSR AI, dispatch, reporting)",
+      "HCP AI onboarding (CSR AI, reporting)",
       "Monthly strategy review",
       "Fractional CMO-level marketing direction",
     ],
@@ -235,10 +235,10 @@ export function PricingCards({
           <ScrollReveal>
             <div className="text-center mb-10 max-w-3xl mx-auto">
               <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-blue-light mb-4">
-                Start with one system
+                Start with one package
               </span>
               <h3 className="font-black text-2xl md:text-3xl 2xl:text-4xl text-white mb-4">
-                Not ready for the full Growth System yet?
+                Start with an AI-ready website, or one focused lever.
               </h3>
               <p className="text-white/70">
                 Standalone, fully managed, run by the same team — just focused on a single lever. Every one includes a quarterly review to map the growth path when you&apos;re ready to layer on more.

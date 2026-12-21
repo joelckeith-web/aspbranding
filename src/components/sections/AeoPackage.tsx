@@ -11,7 +11,7 @@ export const AEO_PACKAGE = {
   body: "Answer engine optimization run for you every month. A brand-new website comes with it, because an answer engine can only quote a site it can read.",
   features: [
     "AEO rankings tracked every month in Google's AI Overviews and AI Mode: which customer questions you appear in, and how often",
-    "A brand-new custom website, 10 pages at launch, built so answer engines can read it and quote it. Included.",
+    "A brand-new custom website, 75+ pages at launch, built so answer engines can read it and quote it. Included.",
     "Two new blog posts a month, each one answering a question your customers ask",
     "Monthly performance report on what changed and what it moved",
     "You own the website and every asset we build",
@@ -30,7 +30,7 @@ const FOUNDATION = {
     "Organic SEO (service pages, content, technical fixes)",
     "Local SEO Pro (GBP, citations, heatmap, rankings)",
     "Content Creation Package (social + GBP content)",
-    "Housecall Pro attribution setup",
+    "CRM attribution setup",
   ],
   ctaLabel: "Start with Foundation",
   href: "/contact?topic=foundation",

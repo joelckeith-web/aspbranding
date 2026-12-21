@@ -26,7 +26,7 @@ const OUTCOMES = [
   {
     label: "Better Operations",
     headline: "AI that works the job, not the dashboard.",
-    body: "We're a Housecall Pro Affiliate. We set up the HCP AI tools — CSR AI, dispatch, attribution, reporting — so every lead is answered, tracked, and attributed to the channel that delivered it.",
+    body: "We're an Official Housecall Pro Affiliate Partner, and we build custom Jobber integrations. We set up Housecall Pro's AI tools, starting with CSR AI, or wire your website into Jobber, so every website lead is tracked and attributed to the channel that delivered it.",
     img: "/images/backgrounds/viking-attic-tech.jpg",
   },
   {
@@ -37,14 +37,14 @@ const OUTCOMES = [
   },
 ];
 const TILES = [
-  { stat: "4–5×", unit: "ROAS", label: "Average return on ad spend for home inspection clients on the Growth System." },
-  { stat: "+25%", unit: "Attributed Revenue", label: "Average yearly attributed revenue increase across home inspection clients." },
+  { stat: "4–5×", unit: "ROAS", label: "Average return on ad spend across clients on the Growth System." },
+  { stat: "+25%", unit: "Attributed Revenue", label: "Average yearly attributed revenue increase across clients." },
   { stat: "3×", unit: "Lead Volume", label: "Average increase in qualified inbound leads within the first 6 months on the Growth System." },
   { stat: "100%", unit: "Yours", label: "You own the data. You own the assets. Every time." },
 ];
 const RESULTS_HEAD = "What the Growth System delivers for our clients.";
 const RESULTS_SUB =
-  "Industry-level averages pulled from our active book of business. Anonymized by client, reported by trade.";
+  "Averages across our clients.";
 const INDUSTRIES_SUB =
   "We build growth systems for home service businesses — the trades that keep neighborhoods running. Whether you're in a category below or something adjacent, if you rely on local leads to grow, we've probably worked with a business like yours.";
 const WHY_HEAD = "Premium work, without the traps most agencies set.";
@@ -52,7 +52,7 @@ const WHY_BODY =
   "Most home service marketing agencies rent you traffic, rent you tools, and either keep your data when you leave — or charge you a steep fee to hand it over. We work the other way around. You own your website, your ad accounts, your CRM data, your content, your automations. Everything we build goes in your name from day one, at no exit cost.";
 const PROOFS = [
   { title: "You own everything.", body: "Domain, hosting, content, data, creative assets, automations. Signed over at onboarding. In writing. No handover fees, ever." },
-  { title: "Housecall Pro native.", body: "Housecall Pro Affiliate. We know the HCP AI stack cold and we train your team on it." },
+  { title: "Housecall Pro and Jobber.", body: "Official Housecall Pro Affiliate Partner. We know the HCP AI stack cold and we train your team on it. We also build custom Jobber integrations that send each website lead to the right person." },
   { title: "Real AI, not AI slop.", body: "We're not shipping half-baked AI experiments. Every integration we build is a proven system that's increased revenue and internal efficiency for real home service operators. If it doesn't move a number, we don't ship it." },
   { title: "Operator-led.", body: "Led by a marketing operator who has spent years inside home service companies. Our leadership team owns a home service business, so every play we run is one we've run on our own P&L first." },
 ];

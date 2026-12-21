@@ -5,12 +5,12 @@ const TILES = [
   {
     stat: "4\u20135\u00D7",
     unit: "ROAS",
-    label: "Average return on ad spend for home inspection clients on the Growth System.",
+    label: "Average return on ad spend across clients on the Growth System.",
   },
   {
     stat: "+25%",
     unit: "Attributed Revenue",
-    label: "Average yearly attributed revenue increase across home inspection clients.",
+    label: "Average yearly attributed revenue increase across clients.",
   },
   {
     stat: "3\u00D7",
@@ -37,7 +37,7 @@ export function ResultsBanner() {
               What the Growth System delivers for our clients.
             </h2>
             <p className="text-white/70 text-lg">
-              Industry-level averages pulled from our active book of business. Anonymized by client, reported by trade.
+              Averages across our clients.
             </p>
           </div>
         </ScrollReveal>
