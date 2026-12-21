@@ -45,7 +45,16 @@ export function Analytics() {
             {`window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', '${gaId}', { send_page_view: true });`}
+            // QA/test visits (utm_source claude_qa, claude-test, claude-qa,
+            // conversion-test, pixelcheck) are tagged traffic_type=internal for the
+            // whole tab session, so GA4's Internal Traffic data filter drops them.
+            var cfg = { send_page_view: true };
+            try {
+              var src = new URLSearchParams(location.search).get('utm_source');
+              if (src && /^(claude[_-]qa|claude-test|conversion-test|pixelcheck)$/i.test(src)) sessionStorage.setItem('asp_qa', '1');
+              if (sessionStorage.getItem('asp_qa') === '1') cfg.traffic_type = 'internal';
+            } catch (e) {}
+            gtag('config', '${gaId}', cfg);`}
           </Script>
         </>
       )}
