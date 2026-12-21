@@ -1,0 +1,183 @@
+{
+  "kind": "partner",
+  "slug": "jobber",
+  "trade": "Jobber",
+  "status": "published",
+  "metaTitle": "Jobber Integration and Marketing Agency",
+  "metaDescription": "ASP builds custom Jobber integrations that turn website leads into assigned requests labeled by service type, then runs the ads and SEO behind them.",
+  "dateModified": "2026-12-21",
+  "hero": {
+    "eyebrow": "Jobber integration",
+    "h1": "Jobber Integration and Marketing for Home Service Businesses",
+    "subhead": "ASP runs the ads and SEO that bring new customers in, and builds your website form to send each lead straight into Jobber as a request."
+  },
+  "why": {
+    "heading": "What Jobber covers and where ASP starts",
+    "intro": "Jobber runs the work once a lead is in it: the request, the schedule and the client record. Getting new homeowners to find you, and proving which channel sent them, is the work ASP adds.",
+    "cards": [
+      {
+        "title": "Jobber's built-in AI",
+        "body": "Jobber's AI tools include AI Receptionist, Rewrite, Automations and a Custom Report Builder. AI Receptionist answers calls and texts and creates a work request for you to review."
+      },
+      {
+        "title": "Marketing Suite is an add-on",
+        "body": "Jobber's Marketing Suite is a paid add-on for email campaigns, social and Google posting, referrals and reviews. Running ads and SEO to reach homeowners who have never heard of you is a separate job."
+      },
+      {
+        "title": "Embedded forms can lose tracking",
+        "body": "Jobber's own help center says Google Analytics 4 tracking may not work reliably on an embedded Jobber form. ASP builds your website's own form to create the request in Jobber. When the form creates a new client, the marketing source is saved on that client record."
+      }
+    ]
+  },
+  "services": {
+    "heading": "What ASP sets up around Jobber",
+    "intro": "The website form ties each lead back to Jobber, with the request on the client record.",
+    "cards": [
+      {
+        "title": "Website form to Jobber request",
+        "body": "Each website lead becomes a Jobber client, matched by email when they are already in Jobber. The form also creates a request titled by service type and assigned to the person who handles that work.",
+        "href": "/ai-integration"
+      },
+      {
+        "title": "Lead source on the client record",
+        "body": "The marketing source from the form is saved to fields on that record when the form creates a new client, so you can see which channel first brought that client in.",
+        "href": "/growth-system"
+      },
+      {
+        "title": "Google and Meta ads",
+        "body": "Google Ads and Meta campaigns bring in new homeowners. We measure them against the requests and booked jobs they produce, not raw clicks.",
+        "href": "/ppc"
+      },
+      {
+        "title": "Local Services Ads management",
+        "body": "Jobber can take Local Services Ads bookings as requests through a request form, but it does not fill in the lead source on its own. ASP manages the LSA account itself.",
+        "href": "/ppc"
+      },
+      {
+        "title": "SEO and Business Profile",
+        "body": "Service pages, content and technical fixes, plus Business Profile management, so homeowners find you before they ever fill out a form.",
+        "href": "/seo"
+      },
+      {
+        "title": "AEO + Website",
+        "body": "Our flagship package: a new custom site with 75+ pages at launch, two blog posts a month and AEO tracking in Google's AI Overviews and AI Mode, for $1,250 a month.",
+        "href": "/website-design"
+      }
+    ]
+  },
+  "proof": {
+    "heading": "What a Jobber build looks like",
+    "items": [
+      "An outdoor living company: every website form creates a Jobber client, matched by email when the client already exists. New clients get the marketing source saved to the record. The form also creates a request titled by service type (Design, Install or Landscape Management) and assigns it to the person who handles that work. Jobber can color the schedule by a keyword in the item title. With those color rules set, once a lead is scheduled, it shows in its service type's color.",
+      "A kitchen and bath design studio: every inquiry creates or matches the client, adds the property when an address is given, and creates a Consultation request assigned to the owner. The full inquiry is pinned as notes on the request and on the client record. Nobody has to dig through an inbox before the first call."
+    ]
+  },
+  "process": {
+    "heading": "How a Jobber setup runs",
+    "steps": [
+      {
+        "title": "Growth Audit",
+        "body": "We map your Jobber setup, ad accounts, website forms, follow-up and reporting to find where leads are getting lost."
+      },
+      {
+        "title": "Request and schedule review",
+        "body": "We look at how requests reach Jobber today, who they get assigned to and how your schedule is colored. Then we set the form fields and service types to match."
+      },
+      {
+        "title": "The website connection",
+        "body": "Your site's form starts creating clients and requests in Jobber, labeled and assigned by service type. We confirm it works before any ads run."
+      },
+      {
+        "title": "Monthly review",
+        "body": "We meet monthly to go over the numbers and next steps: which channels sent requests, and which of those became booked jobs."
+      }
+    ]
+  },
+  "pricing": {
+    "heading": "Where Jobber work fits in the packages",
+    "subhead": "Jobber integrations are custom-quoted based on what you need."
+  },
+  "faqs": [
+    {
+      "question": "Does Jobber do marketing for you?",
+      "answer": "Part of it. Jobber's Marketing Suite is a paid add-on that covers email campaigns, social and Google posting, referrals and reviews. Every Jobber plan also includes a Jobber website and Google Business Profile optimization. Running Google Ads, Meta ads and SEO to reach new homeowners is the work an agency adds."
+    },
+    {
+      "question": "Can my website form create a request in Jobber automatically?",
+      "answer": "Yes. Jobber has its own request form you can embed, but Jobber notes that Google Analytics 4 tracking may not work reliably on an embedded form. ASP builds your website's own form so each submission creates the request and creates or matches the client. New clients get the marketing source saved on their record."
+    },
+    {
+      "question": "Can new leads show up color-coded on the Jobber schedule?",
+      "answer": "Yes. Jobber lets you color the schedule by team member or by a keyword in the item title. Our integration titles each request by service type. The colors you set in Jobber pick it up, so once a request is scheduled, it shows in its service type's color, which tells your team who handles it."
+    },
+    {
+      "question": "Should Jobber's AI Receptionist answer my calls?",
+      "answer": "After hours, yes. Jobber says AI Receptionist answers calls and texts around the clock and creates a work request for you to review. Our recommendation is to use AI answering only outside business hours, on nights and weekends when nobody is in the office. That way you catch the calls you would have missed."
+    },
+    {
+      "question": "Can Jobber tell me which ad produced a request?",
+      "answer": "Not automatically for Local Services Ads bookings. Jobber says it does not fill in the lead source for those and suggests adding a \"How did you hear about us?\" question. When your website form creates a new client, ASP saves the source on that client record, so it carries the channel that first sent them."
+    },
+    {
+      "question": "Do I have to switch to Housecall Pro to work with ASP?",
+      "answer": "No. We build to the tools you already use. ASP is an Official Housecall Pro Affiliate Partner, and the partner discount applies only to new Housecall Pro accounts. Staying on Jobber is a fine answer."
+    },
+    {
+      "question": "Is ASP part of Jobber?",
+      "answer": "No. ASP is a separate marketing agency. Jobber makes the software, and the setup and marketing work on this page is ASP's, not Jobber's."
+    },
+    {
+      "question": "How much does the Jobber integration cost?",
+      "answer": "Jobber integrations are custom-quoted based on what you need. Plans and prices are on our [pricing page](/pricing)."
+    }
+  ],
+  "cta": {
+    "heading": "Get more out of Jobber",
+    "body": "Talk to us about your Jobber setup. We'll map how leads reach you today, show where they're getting lost, and set the order for fixing it."
+  },
+  "related": [
+    {
+      "label": "Integration",
+      "href": "/ai-integration",
+      "title": "AI Integration",
+      "body": "Housecall Pro's AI tools and our Jobber builds, side by side."
+    },
+    {
+      "label": "Custom builds",
+      "href": "/custom-ai-solutions",
+      "title": "Custom AI Solutions",
+      "body": "When the connection you need is something no tool sells."
+    },
+    {
+      "label": "Platform",
+      "href": "/housecall-pro",
+      "title": "Housecall Pro",
+      "body": "On Housecall Pro instead? What we add to HCP."
+    },
+    {
+      "label": "Guide",
+      "href": "/blog/speed-to-lead-home-service-businesses",
+      "title": "Speed to Lead",
+      "body": "What it costs when a new lead waits for an answer."
+    }
+  ],
+  "media": {
+    "hero": {
+      "src": "/images/trades/landscaping-1.jpg",
+      "position": "center 40%"
+    },
+    "why": {
+      "src": "/images/trades/housecall-pro-2.jpg",
+      "alt": "Service pro with a tablet at the back of a work van"
+    },
+    "services": {
+      "src": "/images/proof/dashboard-overview.jpg",
+      "alt": "ASP marketing overview dashboard showing ad spend, conversions and website sessions",
+      "chips": [
+        "Jobber",
+        "Google Ads",
+        "SEO"
+      ]
+    }
+  }
+}

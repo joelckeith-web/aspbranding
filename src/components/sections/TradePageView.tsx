@@ -298,6 +298,26 @@ export function TradePageView({ page }: { page: TradePage }) {
         </section>
       )}
 
+      {/* Proof block: what a build looks like for real clients (optional `proof` field) */}
+      {page.proof && (
+        <section className="py-14 md:py-16 bg-asp-black text-white">
+          <div className="mx-auto max-w-6xl px-6 lg:px-8">
+            <ScrollReveal>
+              <h2 className="font-black text-3xl md:text-4xl leading-tight">{page.proof.heading}</h2>
+              <div className={`mt-8 grid gap-6 ${page.proof.items.length > 1 ? "md:grid-cols-2" : ""}`}>
+                {page.proof.items.map((item, i) => (
+                  <div key={i} className="rounded-[var(--radius-asp-xl)] bg-white/5 p-6">
+                    <p className="text-base leading-relaxed text-white/80">
+                      <InlineLinks text={item} />
+                    </p>
+                  </div>
+                ))}
+              </div>
+            </ScrollReveal>
+          </div>
+        </section>
+      )}
+
       {/* Case study: results first, then the client interview (Joel, 2026-10-28) */}
       {proof && (
         <section className="py-14 md:py-16 bg-asp-black text-white">

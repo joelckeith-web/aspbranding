@@ -37,6 +37,7 @@ export const NAV_LINKS: readonly NavItem[] = [
   {
     label: "Services",
     children: [
+      { label: "AI-Ready Websites", href: "/website-design", icon: "monitor" },
       { label: "Search Engine Optimization (SEO)", href: "/seo", icon: "search" },
       { label: "Pay Per Click (PPC)", href: "/ppc", icon: "cursor" },
       { label: "Meta Ads Management", href: "/meta-ads", icon: "megaphone" },

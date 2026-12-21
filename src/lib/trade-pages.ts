@@ -32,6 +32,8 @@ export interface TradePage {
   services: { heading: string; intro?: string; cards: TradeCard[] };
   process: { heading: string; steps: TradeCard[] };
   caseStudySlug?: string;
+  /** Optional proof block: what we built for clients, one paragraph per item (Wave 1, /jobber). */
+  proof?: { heading: string; items: string[] };
   pricing: { heading: string; subhead: string };
   faqs: { question: string; answer: string }[];
   cta: { heading: string; body: string };

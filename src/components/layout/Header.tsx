@@ -8,6 +8,7 @@ import { NAV_LINKS, type NavItem, type NavGroup } from "@/lib/constants";
 /** Line icons for the dropdown tiles. Stroke-only, inherit currentColor. */
 const NAV_ICONS: Record<string, string> = {
   search: "M11 4a7 7 0 100 14 7 7 0 000-14zM20 20l-4-4",
+  monitor: "M3 4h18v12H3V4zM8 20h8M12 16v4",
   cursor: "M5 3l6 16 2.2-6.8L20 10 5 3z",
   megaphone: "M3 10v4h3l7 4V6l-7 4H3zM17 9a4 4 0 010 6",
   chat: "M4 5h16v10H9l-5 4V5zM8 9h8M8 12h5",
