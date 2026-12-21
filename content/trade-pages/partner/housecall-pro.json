@@ -25,7 +25,7 @@
       },
       {
         "title": "No Google Ads integration listed",
-        "body": "As of December 2026, HCP's integrations page lists no native Google Ads or Google Analytics integration. So we build that connection for you."
+        "body": "As of December 2026, HCP's integrations page lists no native Google Ads or Google Analytics integration. ASP sends booked revenue back to Google Ads as offline conversions."
       }
     ]
   },
@@ -35,12 +35,12 @@
     "cards": [
       {
         "title": "Job attribution",
-        "body": "We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue.",
+        "body": "Click IDs captured on forms and tracked calls are stored on the HCP customer record, then returned to Google with the revenue after the job closes.",
         "href": "/ai-integration"
       },
       {
         "title": "Google and Meta ads",
-        "body": "Google Ads and Meta campaigns bring in new homeowners. Google Ads bidding learns from the qualified calls we send back.",
+        "body": "Google Ads and Meta campaigns bring in new homeowners, with bidding that follows booked jobs instead of raw leads.",
         "href": "/ppc"
       },
       {
@@ -97,7 +97,7 @@
     },
     {
       "question": "Can Housecall Pro track which ad produced a job?",
-      "answer": "HCP's Lead Source field records where a customer found you, and its reports filter by lead source. Filling that field automatically takes call tracking and form tracking. We set up both, so each lead's source is filled in."
+      "answer": "HCP's Lead Source field records where a customer found you, and its reports filter by lead source. Filling that field automatically and sending booked revenue back to Google Ads takes call tracking, form tracking and offline conversion setup. We set up all three."
     },
     {
       "question": "Does Housecall Pro work with Local Services Ads?",
@@ -117,7 +117,7 @@
     },
     {
       "question": "Does Housecall Pro connect to Google Ads?",
-      "answer": "Not through a listed integration. As of December 2026, HCP's integrations page showed no native Google Ads or Google Analytics integration. We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue."
+      "answer": "Not through a listed integration. As of December 2026, HCP's integrations page showed no native Google Ads or Google Analytics integration. ASP fills that gap by sending booked revenue from HCP back to Google Ads as offline conversions."
     },
     {
       "question": "What call tracking works with Housecall Pro?",
@@ -133,7 +133,7 @@
       "label": "Integration",
       "href": "/ai-integration",
       "title": "AI Integration",
-      "body": "CSR AI, job attribution, follow-up automation, and qualified calls sent back to Google Ads as offline conversions."
+      "body": "CSR AI, job attribution, follow-up automation and offline conversion import for booked revenue."
     },
     {
       "label": "Guide",

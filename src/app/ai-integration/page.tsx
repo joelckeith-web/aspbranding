@@ -32,9 +32,9 @@ const CAPABILITIES = [
     body: "Quote-to-close sequences, maintenance reminders, win-back, review requests. Built on the HCP event model so every trigger fires from real business activity, not a spreadsheet.",
   },
   {
-    title: "Attribution into Google Ads",
-    tagline: "Send qualified calls back to Google Ads.",
-    body: "We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue.",
+    title: "Attribution into Ad Platforms",
+    tagline: "Feed closed revenue back to Google and Meta.",
+    body: "Offline conversion import. The ad platforms learn which clicks turned into booked jobs, which turned into real revenue, and start bidding against revenue, not leads.",
   },
 ];
 
@@ -52,7 +52,7 @@ const PROCESS = [
   {
     step: "03",
     title: "AI Deployment",
-    body: "CSR AI set up, qualified calls sent back to Google Ads, and follow-up automation built for how you sell.",
+    body: "CSR AI set up, attribution wired into your ad platforms, and follow-up automation built for how you sell.",
   },
   {
     step: "04",
@@ -66,6 +66,7 @@ const AI_VS_SLOP = [
     title: "Real AI",
     bullets: [
       "Built into the field software you already run, Housecall Pro or Jobber.",
+      "Every automation is tied to a measurable outcome: booked jobs, attributed revenue and faster response times.",
       "Configured by people who understand home service operations, not just tech demos.",
     ],
     positive: true,
@@ -317,7 +318,7 @@ export default function AIIntegrationPage() {
                 Four steps. Proven, then next.
               </h2>
               <p className="text-gray-600 text-lg">
-                We don&apos;t switch everything on at once. Each piece gets set up and checked before we move to the next.
+                We don&apos;t switch everything on at once. Each piece gets set up, checked and tied to a revenue outcome before we move to the next.
               </p>
             </div>
           </ScrollReveal>
