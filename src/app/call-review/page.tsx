@@ -15,7 +15,7 @@ import { Hero } from "@/components/sections/Hero";
 export const metadata: Metadata = {
   title: "What Customers Say When They Call — A Year of Recorded Calls",
   description:
-    "Twelve months of recorded inbound calls at one home inspection company: missed calls, why people call, what they ask, what holds them back and how sales calls end.",
+    "Twelve months of recorded inbound calls at multiple home inspection companies: missed calls, why people call, what they ask, what holds them back and how sales calls end.",
   robots: { index: false, follow: false },
 };
 
@@ -290,7 +290,7 @@ export default function CallReviewPage() {
         eyebrow="Customer call review"
         heading="<span class='whitespace-nowrap'>What customers say</span><br><span class='hero-text-gradient whitespace-nowrap'>when they call.</span>"
         headingClassName="font-black text-[1.75rem] sm:text-5xl lg:text-6xl 2xl:text-[4.25rem] leading-none mb-6"
-        subheading="Twelve months of recorded inbound calls at one home inspection company: when calls get missed, why people call, what they ask and what stops them booking. The company and every caller's details are left out, and totals are rounded."
+        subheading="Twelve months of recorded inbound calls at multiple home inspection companies: when calls get missed, why people call, what they ask and what stops them booking. The companies and every caller's details are left out, and totals are rounded."
         ctaText="Download the PDF"
         ctaUrl={PDF}
         cta2Text="Talk to ASP about your calls"
@@ -307,7 +307,7 @@ export default function CallReviewPage() {
           <SectionHead
             eyebrow="Missed calls"
             title="More than one call in four went unanswered."
-            sub="Inbound calls to the company's main office and paid ad lines over twelve months."
+            sub="Inbound calls to the companies' main office and paid ad lines over twelve months."
           />
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
             <Stat value="19,400" label="Inbound calls in twelve months" />
@@ -486,7 +486,7 @@ export default function CallReviewPage() {
           <div className="mt-10 rounded-[var(--radius-asp-2xl)] bg-asp-surface-light border border-asp-blue/10 border-l-4 border-l-asp-purple p-6 lg:p-8">
             <CardLabel>Card numbers in call records</CardLabel>
             <p className="text-asp-blue/80 leading-relaxed">
-              Some customers read their payment card number out loud on recorded calls. A pattern check found a card-length number next to words like &ldquo;card&rdquo;, &ldquo;expiration&rdquo; or &ldquo;security code&rdquo; in a couple of hundred call transcripts across the company&apos;s call history, and the count rose every year. Those records sit in the phone system, where anyone with access to call history can read them. If you take payments by phone on a recorded line, check your own recordings.
+              Some customers read their payment card number out loud on recorded calls. A pattern check found a card-length number next to words like &ldquo;card&rdquo;, &ldquo;expiration&rdquo; or &ldquo;security code&rdquo; in a couple of hundred call transcripts across the companies&apos; call histories, and the count rose every year. Those records sit in the phone system, where anyone with access to call history can read them. If you take payments by phone on a recorded line, check your own recordings.
             </p>
           </div>
         </div>
@@ -527,7 +527,7 @@ export default function CallReviewPage() {
             </div>
           </article>
           <p className="mt-8 text-xs text-asp-blue/50 leading-relaxed max-w-4xl">
-            <strong>How this was put together.</strong> Call records come from the company&apos;s cloud phone system for its main office and paid ad lines. Volume and missed-call figures count every inbound call. Reasons, services, questions and outcomes come from the phone system&apos;s written summary of each answered call over twelve months, read and sorted into the groups shown. &ldquo;Booked&rdquo; means the summary shows an appointment was set on that call; it has not been matched to the booking software. Calls to individual staff lines are not included. The company is not named, no caller names or numbers appear, and totals are rounded.
+            <strong>How this was put together.</strong> Call records come from the cloud phone systems of multiple home inspection companies, covering their main office and paid ad lines. Volume and missed-call figures count every inbound call. Reasons, services, questions and outcomes come from the phone system&apos;s written summary of each answered call over twelve months, read and sorted into the groups shown. &ldquo;Booked&rdquo; means the summary shows an appointment was set on that call; it has not been matched to the booking software. Calls to individual staff lines are not included. The company is not named, no caller names or numbers appear, and totals are rounded.
           </p>
         </div>
       </section>
