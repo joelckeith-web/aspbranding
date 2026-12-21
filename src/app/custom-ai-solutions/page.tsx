@@ -9,7 +9,6 @@ import { ExpandableDetails } from "@/components/sections/ExpandableDetails";
 import { SectionBreak } from "@/components/sections/SectionBreak";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredData";
-import { AeoPackageSection } from "@/components/sections/AeoPackage";
 
 const PAGE_TITLE = "Custom AI Solutions for Home Service Businesses";
 const PAGE_DESCRIPTION =
@@ -157,12 +156,16 @@ const STEPS = [
 
 const PROOF = [
   {
-    industry: "Data moving between four platforms",
-    body: "Lead source carried through to booked job across Housecall Pro, Jobber, HubSpot and GoHighLevel, so nobody retypes a record. It is the same pattern under every integration we build: a trigger, a handoff, and a number you can check afterwards.",
+    industry: "Data moving between the platforms you run",
+    body: "Lead source carried through to booked job across Housecall Pro, Jobber and HubSpot, so nobody retypes a record. It is the same pattern under every integration we build: a trigger, a handoff, and a number you can check afterwards.",
   },
   {
     industry: "A monthly numbers letter, assembled by AI and read by an owner",
     body: "A system of AI agents that checks the books, benchmarks margins, forecasts cash flow and tests pricing, then turns the result into one short letter a trades owner can act on. A person reviews every line before it goes anywhere.",
+  },
+  {
+    industry: "Website leads that land in Jobber already assigned",
+    body: "For an outdoor living company, every website form creates or matches the client in Jobber. It also creates a request titled by service type. That request goes to whoever handles that work. New clients get the marketing source saved on their record. For a kitchen and bath design studio, every inquiry creates or matches a client. It also creates a Consultation request for the owner. If the homeowner gives an address, the property is added too. The full inquiry is pinned as notes.",
   },
 ];
 
@@ -198,9 +201,9 @@ const FAQS = [
       "You do, from day one. The accounts, the workflows, the documentation and the build itself are in your name. There is no exit fee and nothing to migrate. If you take it in-house or move to another firm, it goes with you, documented well enough for somebody else to maintain it.",
   },
   {
-    question: "Do we have to be on Housecall Pro?",
+    question: "Do we have to be on Housecall Pro or Jobber?",
     answer:
-      "No. Housecall Pro is where we go deepest, and if you are on it, our AI Integration page covers its built-in AI stack. Custom builds are separate from that and run on whatever you use for scheduling, invoicing and customer records. We build to the tools you have rather than asking you to change them first.",
+      "No. Housecall Pro and Jobber are where we go deepest. On Housecall Pro, our AI Integration page covers its built-in AI tools. On Jobber, our Jobber page covers the website-to-request connection we build. Custom builds run on whatever you use for scheduling, invoicing and customer records. We build to the tools you have rather than asking you to change them first.",
   },
   {
     question: "How is this different from hiring a developer?",
@@ -210,7 +213,7 @@ const FAQS = [
   {
     question: "How long does a custom build take?",
     answer:
-      "There is no honest fixed answer, and a firm quoting you one before seeing your systems is quoting a sales number. It depends on how much of your process is written down, how clean the data is, and how many systems have to be involved. Scope comes out of the systems review, and you see it before anything starts.",
+      "It depends on how much of your process is written down, how clean the data is, and how many systems have to be involved. Scope comes out of the systems review, and you see it before anything starts.",
   },
   {
     question: "What happens when it breaks, or when our SOPs change?",
@@ -230,13 +233,25 @@ const RELATED = [
     label: "Platform",
     href: "/ai-integration",
     title: "AI Integration",
-    body: "On Housecall Pro? Its built-in AI stack, configured by a Housecall Pro Affiliate.",
+    body: "On Housecall Pro or Jobber? HCP's built-in AI set up by an Official Housecall Pro Affiliate Partner, plus our Jobber builds.",
   },
   {
     label: "Pillar",
     href: "/growth-system",
     title: "The Growth System",
     body: "Marketing, operations, and follow-up on one stack, against one revenue number.",
+  },
+  {
+    label: "Platform",
+    href: "/housecall-pro",
+    title: "Housecall Pro Marketing",
+    body: "What we add on top of Housecall Pro.",
+  },
+  {
+    label: "Platform",
+    href: "/jobber",
+    title: "Jobber Integration",
+    body: "Website leads sent into Jobber as assigned requests.",
   },
 ];
 
@@ -260,7 +275,7 @@ export default function CustomAiSolutionsPage() {
 
       <Hero
         eyebrow="Services"
-        heading="Custom AI Solutions"
+        heading="Custom AI Solutions for Home Service Businesses"
         subheading="Applications and internal systems built around your own SOPs and your own data — the work no off-the-shelf tool does the way you run it. You own everything we build."
         ctaText="Book a call"
         ctaUrl="/contact"
@@ -472,7 +487,7 @@ export default function CustomAiSolutionsPage() {
         </div>
       </ExpandableDetails>
 
-      {/* Proof — systems ASP has genuinely built and runs */}
+      {/* Proof — systems ASP has built and runs */}
       <section className="py-16 md:py-20 bg-asp-surface-light">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <ScrollReveal>
@@ -482,7 +497,7 @@ export default function CustomAiSolutionsPage() {
           </ScrollReveal>
 
           <ScrollReveal animation="stagger">
-            <div className="mt-8 grid gap-6 lg:grid-cols-2">
+            <div className="mt-8 grid gap-6 lg:grid-cols-3">
               {PROOF.map((p) => (
                 <div
                   key={p.industry}
@@ -493,18 +508,6 @@ export default function CustomAiSolutionsPage() {
                 </div>
               ))}
             </div>
-          </ScrollReveal>
-
-          <ScrollReveal>
-            <p className="mt-8 max-w-6xl text-base text-black/55 leading-relaxed">
-              The results published on our{" "}
-              <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
-                case studies page
-              </Link>{" "}
-              are marketing and paid media outcomes — we do not present them as custom-build results,
-              because they are not. What a build gets measured against is narrower and more useful:
-              hours back, records that stop being retyped, and jobs that stop falling through a gap.
-            </p>
           </ScrollReveal>
         </div>
       </section>
@@ -517,10 +520,16 @@ export default function CustomAiSolutionsPage() {
         widthClassName="max-w-6xl"
       />
 
-      <AeoPackageSection
-        heading="Want AI search handled first?"
-        subheading="AEO + Website is the monthly package for showing up in AI answers: the AEO work, the tracking, and the website it runs on."
-      />
+      <section className="py-10 bg-white">
+        <div className="mx-auto max-w-6xl px-6 lg:px-8 text-center">
+          <p className="text-lg text-black/70">
+            Want the website and AEO first?{" "}
+            <Link href="/website-design" className="font-bold text-asp-blue underline underline-offset-4">
+              See AI-ready websites
+            </Link>
+          </p>
+        </div>
+      </section>
 
       {/* How to start */}
       <section className="py-14 md:py-16 bg-white">

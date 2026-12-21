@@ -10,16 +10,16 @@ import teamData from "@/data/team.json";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About ASP — Who We Are & How We Work",
+  title: "About ASP, a Home Service Marketing Agency",
   description:
-    "Learn about ASP — a full-service digital marketing agency helping home service professionals and law firms break through revenue barriers with proven growth systems.",
+    "ASP is a home service marketing agency in Austin, Texas. We build AI-ready websites and run AEO, SEO and ads for home service businesses across the US.",
 };
 
 const CORE_VALUES = [
   {
     title: "Integrity & Full Ownership",
     description:
-      "You own everything — every ad account, every campaign, every piece of data. Period. We don't hold your digital assets hostage like other agencies. When you work with ASP, what we build is 100% yours. That's what makes us fundamentally different.",
+      "You own every asset we build and all your data: your domain, website, ad accounts, Business Profile and customer records. Some agencies hold those hostage. We don't, and there's no exit fee.",
     icon: (
       <svg className="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
@@ -49,10 +49,10 @@ const CORE_VALUES = [
 ];
 
 const WHY_CHOOSE = [
-  { title: "Full-Service Agency", description: "We handle everything from digital marketing to branding, design, and business coaching — all under one roof.", icon: "building" },
+  { title: "Built for home service", description: "Websites, AEO, SEO, local SEO, paid ads and AI integrations for home service businesses, run by one team.", icon: "building" },
   { title: "Data-Driven Strategies", description: "Every decision is backed by real-time data and analytics, ensuring maximum performance from every campaign.", icon: "chart" },
   { title: "National Reach, Personal Touch", description: "We serve clients nationwide while delivering the personalized attention of a boutique agency.", icon: "globe" },
-  { title: "Experienced Team", description: "Senior strategists with extensive experience growing businesses across home services, legal, and professional industries.", icon: "users" },
+  { title: "Owner-side experience", description: "Our leadership team owns a home service business.", icon: "users" },
 ];
 
 export default function AboutPage() {
@@ -62,8 +62,8 @@ export default function AboutPage() {
       {/* Hero */}
       <Hero
         eyebrow="About Us"
-        heading="About ASP"
-        subheading="We help local service businesses and professional firms break through revenue barriers with strategic digital marketing systems that deliver measurable growth."
+        heading="About ASP, a home service marketing agency"
+        subheading="We market home service businesses across the US, and you own every asset we build."
         ctaText="Get Your Free Strategy Session"
         ctaUrl="/contact"
         bgType="image"
@@ -81,16 +81,16 @@ export default function AboutPage() {
                 Who We Are
               </span>
               <h2 className="font-black text-3xl md:text-4xl text-asp-blue mb-6">
-                Our Mission &amp; Vision
+                Who ASP is
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                At ASP, we believe in providing solutions, not just services. Our mission is to help businesses across the country reach their full potential through data-driven digital marketing strategies, impactful business coaching, and exceptional design.
+                ASP is a home service marketing agency. We build AI-ready websites. We run answer engine optimization (AEO), SEO, local SEO and paid ads. We also build custom AI integrations for Housecall Pro and Jobber. We work with HVAC, roofing, plumbing, remodeling and other home service businesses.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Whether you&apos;re a small startup or a growing enterprise, we tailor our approach to meet your unique needs and drive measurable results. We don&apos;t believe in one-size-fits-all — every strategy we build is custom-designed for your revenue stage, industry, and growth goals.
+                The name stands for Assess. Strategize. Perform. That is the order we work in: we set up tracking first, run the marketing, and meet with you every month to go over the numbers.
               </p>
               <p className="text-gray-600 leading-relaxed mt-6">
-                ASP is based in Austin, Texas, and aspbranding.com is our only website.
+                Our office is at 4109 Todd Lane in Austin, Texas, with satellite offices in Jacksonville and Columbus. We work with clients across the US. Our website is aspbranding.com.
               </p>
             </ScrollReveal>
             <ScrollReveal animation="slide-right">
@@ -158,8 +158,8 @@ export default function AboutPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" d="M3.75 21h16.5M4.5 3h15M5.25 3v18m13.5-18v18M9 6.75h1.5m-1.5 3h1.5m-1.5 3h1.5m3-6H15m-1.5 3H15m-1.5 3H15M9 21v-3.375c0-.621.504-1.125 1.125-1.125h3.75c.621 0 1.125.504 1.125 1.125V21" />
                   </svg>
                 </div>
-                <h3 className="font-black text-lg text-asp-blue mb-2">Full-Service Agency</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">We handle everything from digital marketing to branding, design, and business coaching — all under one roof.</p>
+                <h3 className="font-black text-lg text-asp-blue mb-2">Built for home service</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">Websites, AEO, SEO, local SEO, paid ads and AI integrations for home service businesses, run by one team.</p>
               </div>
 
               {/* Data-Driven Strategies */}
@@ -191,8 +191,8 @@ export default function AboutPage() {
                     <path strokeLinecap="round" strokeLinejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
                   </svg>
                 </div>
-                <h3 className="font-black text-lg text-asp-blue mb-2">Experienced Team</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">Senior strategists with extensive experience growing businesses across home services, legal, and professional industries.</p>
+                <h3 className="font-black text-lg text-asp-blue mb-2">Owner-side experience</h3>
+                <p className="text-gray-500 text-sm leading-relaxed">Our leadership team owns a home service business.</p>
               </div>
             </div>
           </ScrollReveal>
@@ -213,16 +213,16 @@ export default function AboutPage() {
             </ScrollReveal>
             <ScrollReveal>
               <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-blue-light mb-4">
-                Our Story
+                Our Process
               </span>
               <h2 className="font-black text-3xl md:text-4xl text-asp-blue mb-6">
-                How We Got Started
+                How we work
               </h2>
               <p className="text-gray-600 leading-relaxed mb-6">
-                Founded on the belief that every business deserves a clear path to growth, ASP began with a small team of marketing experts and has grown into a full-service agency serving clients nationwide.
+                Every new client starts with a discovery call to make sure we&apos;re a fit, then an onboarding call. In the first 30 days, we connect to your platforms, audit what&apos;s there and set up tracking. That shows you where your digital leads come from.
               </p>
               <p className="text-gray-600 leading-relaxed">
-                Over the years, we&apos;ve helped countless businesses increase their online visibility, optimize conversions, and scale sustainably. Our focus is always on building long-term partnerships and delivering results that matter.
+                We use AI for back-office work like data pulls, research prep and reconciliation. That frees our people for strategy and for the monthly meeting where we go over your numbers. Contracts have a 6-month minimum, and most clients sign for 12.
               </p>
             </ScrollReveal>
           </div>
@@ -240,6 +240,9 @@ export default function AboutPage() {
               <h2 className="font-black text-3xl md:text-4xl text-asp-blue">
                 Meet the People Behind the Strategy
               </h2>
+              <p className="mt-5 max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed">
+                Joel Keith, Partner and CEO, runs operations, SEO and AEO. Adam Kendrick, CFO, leads all paid media. Behind them are a Meta Ads lead, a paid ads specialist and a market analysis specialist. The team also covers SEO and AEO search strategy, copy and creative, and business intelligence. An executive assistant handles social media and content, and independent quality review checks the work.
+              </p>
             </div>
           </ScrollReveal>
           <ScrollReveal animation="stagger">
@@ -267,7 +270,7 @@ export default function AboutPage() {
               Let&apos;s Build Your Success Together
             </h2>
             <p className="text-white/80 leading-relaxed mb-6 lg:mb-8 2xl:mb-10 max-w-2xl mx-auto">
-              Interested in working with a team that&apos;s dedicated to your growth? Whether you need a complete digital marketing overhaul, business coaching, or design solutions, ASP is here to help. Reach out today to see how we can drive success for your business.
+              Want to see what this looks like for your business? Start with a free strategy session. We&apos;ll look at your website, your ads and your Business Profile, then tell you what we&apos;d change first.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4">
               <Link href="/contact" className="inline-block bg-white text-asp-blue font-bold py-4 px-8 rounded-[var(--radius-asp-md)] hover:bg-white/90 transition-all duration-150 no-underline text-base">

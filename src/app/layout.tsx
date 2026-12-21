@@ -15,11 +15,11 @@ const poppins = Poppins({
 
 export const metadata: Metadata = {
   title: {
-    default: "ASP — Home Service Marketing Agency | Assess. Strategize. Perform.",
+    default: "Home Service Marketing Agency: AI Websites + AEO | ASP",
     template: "%s | ASP",
   },
   description:
-    "AI integrators for home service businesses. Marketing, operations, and follow-up integrated into one growth system.",
+    "ASP is a home service marketing agency. We build AI-ready websites with AEO built in, run your marketing every month, and everything we build is yours.",
   metadataBase: new URL("https://www.aspbranding.com"),
   keywords: [
     "home service marketing agency",

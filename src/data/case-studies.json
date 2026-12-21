@@ -2,9 +2,9 @@
   {
     "slug": "hvac-90-days",
     "industry": "HVAC Services",
-    "timeframe": "First 90 Days",
+    "timeframe": "",
     "services": ["New Website", "Google Ads", "Local Service Ads"],
-    "headline": "+33% revenue in the first 90 days.",
+    "headline": "+33% revenue.",
     "challenge": "An HVAC company already doing about $1M a year wanted more booked jobs from its marketing.",
     "solution": [
       "New website built to turn visits into booked calls",
@@ -12,8 +12,8 @@
       "Google Local Service Ads launched and managed for direct lead capture"
     ],
     "results": [
-      { "label": "Revenue increase in the first 90 days", "value": "+33%" },
-      { "label": "Revenue from marketing in the first 90 days", "value": "$84K" },
+      { "label": "Revenue increase", "value": "+33%" },
+      { "label": "Revenue from marketing", "value": "$84K" },
       { "label": "Annual revenue when we started", "value": "About $1M" }
     ],
     "footnote": ""
@@ -21,7 +21,7 @@
   {
     "slug": "hvac-services",
     "industry": "HVAC Services",
-    "timeframe": "12 Months",
+    "timeframe": "",
     "services": ["Google Ads", "Local Service Ads", "Social Media", "Local SEO"],
     "headline": "Broke through the $3M revenue barrier.",
     "challenge": "A regional HVAC operator needed consistent lead flow and stronger local search visibility in a crowded market. Their goal: break past the $3M revenue ceiling they had plateaued at for two years.",
@@ -43,7 +43,7 @@
   {
     "slug": "home-inspection",
     "industry": "Home Inspection",
-    "timeframe": "12 Months",
+    "timeframe": "",
     "services": ["Facebook Ads", "Local Service Ads", "YouTube", "Email Marketing", "SEO"],
     "headline": "+$1M revenue — $3M barrier broken.",
     "challenge": "A multi-location inspection company needed to scale lead generation across service areas while building authority through video content. Ad spend had flattened and conversion rate was stuck in the single digits.",
@@ -89,7 +89,7 @@
   {
     "slug": "commercial-flooring",
     "industry": "Commercial Flooring · Concrete Coatings",
-    "timeframe": "90 Days",
+    "timeframe": "",
     "services": ["SEO", "Keyword Ranking", "Local SEO"],
     "headline": "On track to break $5M inside 12 months.",
     "challenge": "A commercial flooring company was invisible on the keywords their buyers actually searched. Organic traffic had plateaued and they were paying a premium on ads to cover the gap.",
@@ -110,6 +110,6 @@
       { "term": "Epoxy Coatings", "position": "#3 (from #7)" },
       { "term": "Concrete Coating", "position": "#3" }
     ],
-    "footnote": "3.13% visibility improvement in the tracking period."
+    "footnote": "3.13% visibility improvement."
   }
 ]

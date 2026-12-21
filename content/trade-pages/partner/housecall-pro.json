@@ -4,8 +4,8 @@
   "trade": "Housecall Pro",
   "status": "published",
   "metaTitle": "Housecall Pro Marketing Agency: What We Add to HCP",
-  "metaDescription": "What a Housecall Pro marketing agency adds on top of HCP: attribution to booked jobs, Google and Meta ads, SEO, and follow-up built around your HCP data.",
-  "dateModified": "2026-10-15",
+  "metaDescription": "What a Housecall Pro marketing agency adds on top of HCP: attribution to booked jobs, Google and Meta ads, and SEO.",
+  "dateModified": "2026-12-21",
   "hero": {
     "eyebrow": "Housecall Pro Affiliate",
     "h1": "Housecall Pro Marketing Agency",
@@ -25,7 +25,7 @@
       },
       {
         "title": "No Google Ads integration listed",
-        "body": "As of October 2026, HCP's integrations page lists no native Google Ads or Google Analytics integration. ASP sends booked revenue back to Google Ads as offline conversions."
+        "body": "As of December 2026, HCP's integrations page lists no native Google Ads or Google Analytics integration. So we build that connection for you."
       }
     ]
   },
@@ -35,12 +35,12 @@
     "cards": [
       {
         "title": "Job attribution",
-        "body": "Click IDs captured on forms and tracked calls are stored on the HCP customer record, then returned to Google with the revenue after the job closes.",
+        "body": "We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue.",
         "href": "/ai-integration"
       },
       {
         "title": "Google and Meta ads",
-        "body": "Google Ads and Meta campaigns bring in new homeowners, with bidding that follows booked jobs instead of raw leads.",
+        "body": "Google Ads and Meta campaigns bring in new homeowners. Google Ads bidding learns from the qualified calls we send back.",
         "href": "/ppc"
       },
       {
@@ -55,7 +55,7 @@
       },
       {
         "title": "CSR AI setup",
-        "body": "We configure the voice, script, escalation rules and booking calendar for HCP's CSR AI so it sounds like your business.",
+        "body": "We set up CSR AI for your business. We recommend running it after hours, when nobody is in the office.",
         "href": "/ai-integration"
       },
       {
@@ -88,7 +88,7 @@
   },
   "pricing": {
     "heading": "Where HCP setup fits in the packages",
-    "subhead": "Housecall Pro attribution setup is included in Foundation. HCP AI onboarding, covering CSR AI, dispatch and reporting, comes with Growth along with paid media management."
+    "subhead": "CRM attribution setup is included in Foundation. HCP AI onboarding, covering CSR AI and reporting, comes with Growth along with paid media management."
   },
   "faqs": [
     {
@@ -97,15 +97,19 @@
     },
     {
       "question": "Can Housecall Pro track which ad produced a job?",
-      "answer": "HCP's Lead Source field records where a customer found you, and its reports filter by lead source. Filling that field automatically and sending booked revenue back to Google Ads takes call tracking, form tracking and offline conversion setup."
+      "answer": "HCP's Lead Source field records where a customer found you, and its reports filter by lead source. Filling that field automatically takes call tracking and form tracking. We set up both, so each lead's source is filled in."
     },
     {
       "question": "Does Housecall Pro work with Local Services Ads?",
       "answer": "Yes. HCP integrates with Google Local Services Ads and Reserve with Google, and Google bookings land in one Google channel in Job Inbox. You need your own Local Services Ads account to connect it, and ASP can manage that account."
     },
     {
+      "question": "Does Housecall Pro have AI that answers calls?",
+      "answer": "Yes. HCP's CSR AI can answer calls and book jobs using your business information, and call answering is a paid feature you turn on. We recommend using it only after hours, on nights and weekends when nobody is in the office. Our AI Integration page covers how we set it up."
+    },
+    {
       "question": "Do I get a discount on Housecall Pro through ASP?",
-      "answer": "Discounts for new HCP accounts only. Full terms are shared during your growth audit. If you already use HCP, we audit your setup and fix what's misaligned instead."
+      "answer": "Discounts for new HCP accounts only. If you already use HCP, we audit your setup and fix what's misaligned instead."
     },
     {
       "question": "Is ASP part of Housecall Pro?",
@@ -113,7 +117,7 @@
     },
     {
       "question": "Does Housecall Pro connect to Google Ads?",
-      "answer": "Not through a listed integration. As of October 2026, HCP's integrations page showed no native Google Ads or Google Analytics integration. ASP fills that gap by sending booked revenue from HCP back to Google Ads as offline conversions."
+      "answer": "Not through a listed integration. As of December 2026, HCP's integrations page showed no native Google Ads or Google Analytics integration. We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue."
     },
     {
       "question": "What call tracking works with Housecall Pro?",
@@ -129,7 +133,7 @@
       "label": "Integration",
       "href": "/ai-integration",
       "title": "AI Integration",
-      "body": "CSR AI, job attribution, follow-up automation and offline conversion import, set up in HCP."
+      "body": "CSR AI, job attribution, follow-up automation, and qualified calls sent back to Google Ads as offline conversions."
     },
     {
       "label": "Guide",
@@ -148,6 +152,12 @@
       "href": "/industries/remodeling",
       "title": "Remodeling Marketing",
       "body": "Marketing and attribution for kitchen, bath and exterior firms."
+    },
+    {
+      "label": "Platform",
+      "href": "/jobber",
+      "title": "Jobber Integration",
+      "body": "On Jobber instead? Website leads sent into Jobber as assigned requests."
     }
   ],
   "media": {

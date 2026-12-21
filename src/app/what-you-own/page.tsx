@@ -10,7 +10,7 @@ import { BrandIcon, BrandGlyph, type BrandIconName } from "@/components/ui/Brand
 
 const PAGE_TITLE = "Who Owns Your Website, Ad Accounts and Data?";
 const PAGE_DESCRIPTION =
-  "Finally, a marketing agency that doesn't hold your data hostage. We run your marketing every month, and everything we build stays yours. See what you own.";
+  "A marketing agency that doesn't hold your data hostage. We run your marketing every month, and everything we build stays yours. See what you own.";
 const PAGE_URL = "https://www.aspbranding.com/what-you-own";
 
 export const metadata: Metadata = {
@@ -128,6 +128,8 @@ const ASSETS: Asset[] = [
         produced it. For what separates a site that books jobs from one that only looks good, read{" "}
         <A href="/blog/websites-that-convert-for-home-service-businesses">our guide to websites that convert for home service businesses</A>.
         To see how the site connects to everything else we run, see <A href="/growth-system">the ASP Growth System</A>.
+        Our <A href="/website-design">AEO + Website package</A> comes with a brand-new custom website, and it goes in
+        your name like every other site we build.
       </>
     ),
     links: [
@@ -141,8 +143,7 @@ const ASSETS: Asset[] = [
     title: "Your search rankings",
     body: (
       <>
-        No one can own a spot on Google, and ASP does not guarantee rankings. What you do own is the work that earns
-        them: the service pages, the content and the technical fixes all live on your domain, so they stay with your
+        No one can own a spot on Google. What you do own is the work that earns rankings: the service pages, the content and the technical fixes all live on your domain, so they stay with your
         site. Every month we work in order. First we fix what stops Google from reading the site. Then we build and
         improve the pages that answer what your customers search, and report results against booked jobs.{" "}
         <A href="/seo">How ASP runs SEO each month</A> explains the method. For the map pack side of search, read{" "}
@@ -202,8 +203,7 @@ const ASSETS: Asset[] = [
         You cannot own what ChatGPT, Perplexity or Google&rsquo;s AI Overviews say about your company. You do own
         much of what they read: your website, your Business Profile and your reviews. They also read the listings
         that carry your name, address and phone number. Each month we keep those sources complete, current and
-        consistent, and we shape your pages to answer the questions customers ask. ASP does not promise AI
-        citations, because no one can control them.{" "}
+        consistent, and we shape your pages to answer the questions customers ask.{" "}
         <A href="/aeo">How we work toward Google&rsquo;s AI Overviews and featured snippets</A> and{" "}
         <A href="/geo">how we keep AI assistants describing you accurately</A> explain the work.
       </>
@@ -341,6 +341,11 @@ const FAQS = [
       "Yes. Under ASP's terms, deliverables created specifically for you under an active engagement are yours, including websites and design files, unless your Scope of Work states otherwise. The domain, DNS, hosting, source code and design files go in your name from day one. ASP does not charge handover or exit fees to transfer them when an engagement ends.",
   },
   {
+    question: "Who owns the website that comes with AEO + Website?",
+    answer:
+      "You do. The package includes a brand-new custom website, 75+ pages at launch. Like every site we build, its domain, DNS, hosting, source code and design files go in your name. If you leave, it goes with you, with no handover or exit fees.",
+  },
+  {
     question: "Do I own my Google Ads account?",
     answer:
       "Yes. Your Google, Meta and Local Services Ads accounts are set up in your name. You pay the ad platforms directly from your own accounts, and ad spend is not included in any ASP fee. ASP does not collect, hold, disburse or mark up your advertising spend at any time. The account and the spend stay under your control.",
@@ -349,6 +354,11 @@ const FAQS = [
     question: "Does ASP keep my data if I leave?",
     answer:
       "No. Your CRM data, customer records and the data produced on your behalf belong to you. ASP's terms list data among the deliverables clients own. ASP does not charge handover or exit fees to transfer those assets at the end of an engagement. You keep the record of every lead your marketing produced.",
+  },
+  {
+    question: "Who owns a Jobber or Housecall Pro integration ASP builds?",
+    answer:
+      "You do, and your Jobber or Housecall Pro account stays yours too. You hold the subscription and pay for it. When we build an integration into your website, like a form that creates a request in Jobber and creates or matches the client, that code is part of your website's code, which you own. Automations are on the list of things you keep.",
   },
   {
     question: "Are there exit fees?",
@@ -363,7 +373,7 @@ const FAQS = [
   {
     question: "If ASP builds it, why do I need a monthly service?",
     answer:
-      "Building it is the starting point. A website, ad account or Business Profile keeps producing only when someone runs it well. That means adjusting campaigns against booked jobs, improving pages, keeping your profile current, shipping content and changing course when Google changes. ASP does that work for you each month. ASP does not guarantee specific rankings, lead volumes or revenue, and everything the work builds stays in your name.",
+      "Building it is the starting point. A website, ad account or Business Profile keeps producing only when someone runs it well. That means adjusting campaigns against booked jobs, improving pages, keeping your profile current, shipping content and changing course when Google changes. ASP does that work for you each month. Everything the work builds stays in your name.",
   },
   {
     question: "What keeps me from taking the system and running it myself?",

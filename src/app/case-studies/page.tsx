@@ -9,22 +9,28 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema } from "@/components/schema/StructuredData";
 import caseStudies from "@/data/case-studies.json";
 
+// Text links to the trade pages under their case cards (Wave 1); HVAC's sits under its interview.
+const TRADE_LINKS: Record<string, { href: string; label: string }> = {
+  "home-inspection": { href: "/industries/home-inspection", label: "Home inspection marketing services" },
+  "commercial-flooring": { href: "/industries/flooring", label: "Flooring marketing services" },
+};
+
 export const metadata: Metadata = {
-  title: "Case Studies — Home Service Growth Results",
+  title: "Home Service Marketing Case Studies and Results",
   description:
-    "Industry-anonymized results from operators running the ASP Growth System — HVAC, home inspection, healthcare, and commercial flooring.",
+    "Home service marketing case studies from ASP: HVAC, home inspection, recovery and commercial flooring results, reported by trade.",
 };
 
 const HEADLINE_RESULTS = [
   {
     stat: "4–5×",
     unit: "ROAS",
-    label: "Average return on ad spend across home service clients on the Growth System.",
+    label: "Average return on ad spend across clients on the Growth System.",
   },
   {
     stat: "+25%",
     unit: "Attributed Revenue",
-    label: "Average yearly attributed revenue increase across home service clients.",
+    label: "Average yearly attributed revenue increase across clients.",
   },
   {
     stat: "3×",
@@ -46,8 +52,8 @@ export default function CaseStudiesPage() {
       <BreadcrumbSchema items={[{ name: "Home", url: "https://www.aspbranding.com/" }, { name: "Case Studies", url: "https://www.aspbranding.com/case-studies" }]} />
       <Hero
         eyebrow="Case Studies"
-        heading="Industry-anonymized results.<br><span class='hero-text-gradient'>Real operators. Real revenue.</span>"
-        subheading="Every case study below is pulled from our active book of business — anonymized by client, reported by trade. Numbers are verified against the platforms they came from."
+        heading="Home service marketing case studies.<br><span class='hero-text-gradient'>Real operators. Real revenue.</span>"
+        subheading="Results from our client work, reported by trade."
         ctaText="Book a growth audit"
         ctaUrl="/contact"
         cta2Text="Run the Growth Diagnostic"
@@ -114,7 +120,7 @@ export default function CaseStudiesPage() {
                 The challenge, the system, the number on the other side.
               </h2>
               <p className="text-asp-blue/70 text-lg">
-                Four industries pulled directly from our client work. Industry, timeframe, and metrics verified against source platforms.
+                Four industries pulled directly from our client work.
               </p>
             </div>
           </ScrollReveal>
@@ -128,8 +134,12 @@ export default function CaseStudiesPage() {
                     <div className="lg:col-span-2 bg-gradient-to-br from-asp-blue via-asp-blue to-asp-purple text-white p-8 lg:p-10 flex flex-col">
                       <div className="flex flex-wrap items-center gap-2 mb-5 text-xs font-bold uppercase tracking-widest text-asp-blue-light">
                         <span>{cs.industry}</span>
-                        <span className="text-white/30">·</span>
-                        <span>{cs.timeframe}</span>
+                        {cs.timeframe && (
+                          <>
+                            <span className="text-white/30">·</span>
+                            <span>{cs.timeframe}</span>
+                          </>
+                        )}
                       </div>
                       <h3 className="font-black text-2xl lg:text-3xl leading-tight mb-6">
                         {cs.headline}
@@ -230,6 +240,16 @@ export default function CaseStudiesPage() {
                     </div>
                   </div>
                 </article>
+                {TRADE_LINKS[cs.slug] && (
+                  <p className="mt-6 text-center">
+                    <Link
+                      href={TRADE_LINKS[cs.slug].href}
+                      className="font-bold text-asp-blue underline underline-offset-4 hover:text-asp-purple"
+                    >
+                      {TRADE_LINKS[cs.slug].label}
+                    </Link>
+                  </p>
+                )}
                 {cs.slug === "hvac-services" && (
                   <div className="mt-8 max-w-3xl mx-auto">
                     <VikingInterview />
@@ -348,7 +368,7 @@ export default function CaseStudiesPage() {
             label: "Pillar",
             href: "/ai-integration",
             title: "AI Integration",
-            body: "The Housecall Pro AI layer that attributes every booked job back to the marketing dollar that earned it.",
+            body: "Custom AI integrations for Housecall Pro and Jobber, plus attribution that ties leads back to the marketing that brought them in.",
           },
           {
             label: "Decision tool",

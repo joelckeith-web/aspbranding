@@ -10,7 +10,7 @@ import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredD
 
 const PAGE_TITLE = "AI Consulting & Automation for Home Service Businesses";
 const PAGE_DESCRIPTION =
-  "AI consulting for home service businesses — automate office data entry, follow-up, and ops, add SOP search and custom AI. Take a free readiness check.";
+  "AI and automation consulting for home service businesses: office data entry, follow-up and dispatch handoffs, automated in the tools you already use.";
 const PAGE_URL = "https://www.aspbranding.com/ai-consulting";
 
 export const metadata: Metadata = {
@@ -56,7 +56,7 @@ const AREAS = [
   {
     label: "SOP search & custom tools",
     headline: "Ask a question and get the answer from your own SOPs.",
-    body: "An AI search over your own SOPs, so a new hire or a tech in the field asks a question and gets your answer. Where the answer is something nobody sells, that becomes a custom build — a separate conversation, on its own page.",
+    body: "A search tool over your own SOPs, so a new hire or a tech in the field asks a question and gets your answer. Where the answer is something nobody sells, that becomes a custom build, which has its own page.",
   },
 ];
 
@@ -82,7 +82,7 @@ const METHOD = [
 const PROOF = [
   {
     title: "Data that moves itself between systems",
-    body: "Lead source to booked job, wired across four platforms — Housecall Pro, Jobber, HubSpot, GoHighLevel — so nobody retypes a record. The same pattern behind every automation we build: a trigger, a handoff, a number to check.",
+    body: "Lead source to booked job, wired across Housecall Pro, Jobber and HubSpot, so nobody retypes a record. The same pattern behind every automation we build: a trigger, a handoff, a number to check.",
   },
   {
     title: "A monthly numbers letter, built by AI, read by an owner",
@@ -142,7 +142,7 @@ const FAQS = [
   {
     question: "What's the difference between AI Integration and AI Consulting at ASP?",
     answer:
-      "AI Integration is one platform: the Housecall Pro AI stack, configured by a Housecall Pro Affiliate. AI Consulting covers the whole business — automations for data entry, follow-up, scheduling, and paperwork, custom AI tools like an SOP search, and builds that don't exist off the shelf. If you're on Housecall Pro and want its built-in AI running right, start with AI Integration. For everything else, start here.",
+      "AI Integration is about your field software: Housecall Pro's built-in AI, set up by an Official Housecall Pro Affiliate Partner, and custom Jobber integrations. AI Consulting covers the whole business: automations for data entry, follow-up, scheduling and paperwork, tools like an SOP search, and builds that don't exist off the shelf. If you're on Housecall Pro or Jobber and want that software working right, start with AI Integration. For everything else, start here.",
   },
   {
     question: "What kinds of work can you automate?",
@@ -150,14 +150,14 @@ const FAQS = [
       "Anything that runs on copy-and-paste or memory. Pulling job info from the CRM into a spreadsheet. Updating records after a job closes. Sending review requests, quote follow-ups, and invoice reminders when a client gets tagged. Scheduling confirmations and job-status texts. Reports that build themselves. If a person moves data from one screen to another by hand, that's a candidate.",
   },
   {
-    question: "What is an AI search for SOPs?",
+    question: "What is an SOP search tool?",
     answer:
       "A search over your own procedures, training docs, and process notes. A new hire or a tech in the field asks a question — how do we handle a callback, what's the checklist for this job — and gets your answer, from your documents, not a guess. It only knows what you give it, so it also shows you which SOPs are missing.",
   },
   {
-    question: "Do I have to be on Housecall Pro?",
+    question: "Do I have to be on Housecall Pro or Jobber?",
     answer:
-      "No. Housecall Pro is where we go deepest, and partner discounts apply on new accounts if you switch. Automations run on whatever you use for scheduling, invoicing, and customer records — we build to the tools you have.",
+      "No. Housecall Pro and Jobber are where we go deepest, and Housecall Pro partner discounts apply on new accounts if you switch. Automations run on whatever you use for scheduling, invoicing and customer records. We build to the tools you have.",
   },
   {
     question: "Do I need to replace my CRM to use AI automation?",
@@ -250,7 +250,7 @@ export default function AIConsultingPage() {
                 Where AI and automation fit in a home service business
               </h2>
               <p className="text-white/70 text-lg">
-                AI consulting for home service businesses means finding the manual work in your office, your follow-up, and your field operations, then building the automation to run it. Every automation is measured against booked jobs. Start with where the hours go. Most of them aren&apos;t in the field. They&apos;re in the office, in the follow-up, and in the handoffs between the two.
+                AI and automation consulting for home service businesses means finding the manual work in your office, your follow-up and your field operations, then building the automation to run it. Every automation is measured against booked jobs. Start with where the hours go. Most of them aren&apos;t in the field. They&apos;re in the office, in the follow-up, and in the handoffs between the two.
               </p>
             </div>
           </ScrollReveal>
@@ -351,9 +351,6 @@ export default function AIConsultingPage() {
               <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl mb-4">
                 AI systems ASP builds and runs today
               </h2>
-              <p className="text-white/70 text-lg">
-                We keep this section to what exists. It grows as engagements ship.
-              </p>
             </div>
           </ScrollReveal>
 
@@ -520,7 +517,7 @@ export default function AIConsultingPage() {
             label: "Platform",
             href: "/ai-integration",
             title: "AI Integration",
-            body: "Already on Housecall Pro? Its built-in AI stack — CSR AI, attribution, follow-up — configured by a Housecall Pro Affiliate.",
+            body: "On Housecall Pro or Jobber? HCP's built-in AI set up by an Official Housecall Pro Affiliate Partner, plus custom Jobber integrations.",
           },
           {
             label: "Pillar",

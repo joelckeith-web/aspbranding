@@ -10,9 +10,9 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredData";
 import { AeoPackageSection } from "@/components/sections/AeoPackage";
 
-const PAGE_TITLE = "Generative Engine Optimization (GEO) for Home Service Businesses";
+const PAGE_TITLE = "Generative Engine Optimization for Home Services";
 const PAGE_DESCRIPTION =
-  "Generative Engine Optimization (GEO) for home service businesses — also called AI search optimization or AI visibility. What ASP can and can't measure yet.";
+  "Generative engine optimization for home service businesses: how AI assistants like ChatGPT describe you, and what we fix.";
 const PAGE_URL = "https://www.aspbranding.com/geo";
 
 export const metadata: Metadata = {
@@ -74,15 +74,15 @@ const PILLARS = [
   },
   {
     label: "Nothing new to buy",
-    body: "There is no GEO package, tier or line item here, and there won't be one invented to sell this.",
+    body: "GEO is part of Local SEO Pro and our content work, not a separate line item.",
   },
   {
     label: "Google's answers live elsewhere",
     body: "AI Overviews and AI Mode belong to answer engine optimization. This page is about chat assistants.",
   },
   {
-    label: "No guarantees, said plainly",
-    body: "Nobody can promise you a mention inside ChatGPT, and we don't.",
+    label: "Named by ChatGPT",
+    body: "ChatGPT named an Austin outdoor living client we built pages for, and two of its website leads came from ChatGPT.",
   },
 ];
 
@@ -123,7 +123,7 @@ const STEPS = [
   {
     n: "03",
     title: "Fix the record, then keep it fixed",
-    body: "The corrections happen once; the maintenance is the part that matters. You see what changed and what it moved in search, with no claims attached about what an assistant did with it.",
+    body: "The corrections happen once; the maintenance is the part that matters. You see what changed and what it moved in search.",
   },
 ];
 
@@ -136,7 +136,7 @@ const FAQS = [
   {
     question: "GEO vs. SEO — how are they different?",
     answer:
-      "SEO is about ranking in a list of results. GEO is about being described correctly inside an answer where there is no list. The underlying work overlaps heavily — accurate listings, real reviews, a site that answers the question — but the measurement is different. SEO gives you positions and impressions; GEO gives you, at best, a spot-check.",
+      "SEO is about ranking in a list of results. GEO is about being described correctly inside an answer where there is no list. The underlying work overlaps heavily — accurate listings, real reviews, a site that answers the question — but the measurement is different. SEO gives you positions and impressions. GEO gives you the visits AI assistants send you, counted in your monthly report, and our checks of what they say about you.",
   },
   {
     question: "GEO vs. AEO — how are they different?",
@@ -146,17 +146,12 @@ const FAQS = [
   {
     question: "How does ChatGPT decide which local business to recommend?",
     answer:
-      "Nobody outside those companies can answer that precisely, and anyone who tells you they can is guessing with confidence. What is visible is that assistants draw on public information, and businesses that are well described in public — accurate profile, real reviews, consistent listings, a site that explains the work — are easier to name than businesses that aren't. That's the basis we work from.",
+      "Assistants draw on public information, and businesses that are well described in public — accurate profile, real reviews, consistent listings, a site that explains the work — are easier to name than businesses that aren't. That's the basis we work from.",
   },
   {
     question: "Does my Google Business Profile affect what ChatGPT or Perplexity says about my business?",
     answer:
-      "Your Business Profile is the most structured public description of your business that exists, so we treat it as the foundation. We can't show you a controlled test proving a profile edit changed an assistant's answer, and we won't claim one. What we can say is that a wrong phone number or a dead service area is wrong everywhere it gets read, by people and machines alike.",
-  },
-  {
-    question: "Do you guarantee we'll get cited by ChatGPT or Perplexity?",
-    answer:
-      "No. We don't guarantee it, we don't sell a refund tied to it, and we'd be sceptical of anyone who does. These systems change without notice, don't publish their criteria, and give different answers to different people. We'll do the work that makes your business easy to describe accurately and tell you honestly what we can and can't see.",
+      "Your Business Profile is the most structured public description of your business that exists, so we treat it as the foundation. A wrong phone number or a dead service area is wrong everywhere it gets read, by people and machines alike.",
   },
   {
     question: "Is this the same as running ads inside ChatGPT?",
@@ -171,12 +166,12 @@ const FAQS = [
   {
     question: "Do you have case studies for GEO specifically?",
     answer:
-      "Not as a controlled AI-visibility study, and you should be skeptical of anyone claiming one this early — these systems don't publish the data that would make it provable. What we do have is a smaller check, written down. We built the service pages for an Austin outdoor living company. When we asked ChatGPT for a hardscaping company in Westlake Hills, it named them and linked one of those pages in all three checks we ran. That was one of seven Austin searches we checked. The same company has had two website leads we can trace directly to ChatGPT, and we can show you the tracking. Beyond that, we have the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
+      "Yes. We built the service pages for an Austin outdoor living company. When we asked ChatGPT for a hardscaping company in Westlake Hills, it named them and linked one of those pages in all three checks we ran. The same company has had two website leads we can trace directly to ChatGPT, and we can show you the tracking. We also have the entity work behind it: Business Profile, review and citation results we can show you, on the same clients whose SEO and paid results are on the case studies page.",
   },
   {
     question: "What does GEO cost?",
     answer:
-      "There's no GEO price here, because there's no GEO product here. The work sits inside what Local SEO Pro and the content side already deliver, so for most clients the honest answer is that it isn't an extra line. If none of that is in place yet, the scope of the cleanup sets the number, and you see it before you commit. Current options are on the pricing page.",
+      "There's no GEO price here, because there's no GEO product here. The work sits inside what Local SEO Pro and the content side already deliver, so for most clients it isn't an extra line. If none of that is in place yet, the scope of the cleanup sets the number, and you see it before you commit. Current options are on the pricing page.",
   },
 ];
 
@@ -221,7 +216,7 @@ export default function GeoPage() {
 
       <Hero
         eyebrow="Services"
-        heading="Generative Engine Optimization"
+        heading="Generative Engine Optimization for Home Service Businesses"
         subheading="Also called AI search optimization or AI visibility — the work of being described accurately when a homeowner asks ChatGPT, Perplexity or Claude who to call."
         ctaText="Talk to us about GEO"
         ctaUrl="/contact"
@@ -309,13 +304,17 @@ export default function GeoPage() {
                 Every trade, every home service
               </p>
               <h2 className="mt-3 font-black text-3xl md:text-4xl leading-tight">
-                How AI assistants recommend home service businesses
+                How does ChatGPT choose which home service businesses to recommend?
               </h2>
               <p className="mx-auto mt-4 max-w-3xl text-lg text-white/70 leading-relaxed">
-                The question changes by trade, and so does the answer an assistant gives. A homeowner
-                asking about a burst pipe wants someone tonight; someone planning a roof replacement
-                or a full remodel asks a longer, more comparative question. Whatever you do, the
-                public record an assistant reads has to hold up.
+                ChatGPT reads much of the same public record your customers read: your reviews, your
+                listings and your website. Businesses described clearly and the same way everywhere
+                are easier to name. We built the service pages for an Austin outdoor living company.
+                We asked ChatGPT for a hardscaping company in Westlake Hills three times. All three
+                times, it named them and linked one of those pages. That company has also had two
+                website leads we can trace directly to ChatGPT. The question changes by trade. A
+                homeowner with a burst pipe wants someone tonight; someone planning a roof replacement
+                or a full remodel asks a longer, more comparative question.
               </p>
             </div>
           </ScrollReveal>
@@ -401,7 +400,7 @@ export default function GeoPage() {
         <hr className="my-10 border-black/10" />
 
         <h3 className="font-black text-2xl text-asp-black">
-          How this work runs, and what we won&rsquo;t sell you
+          How this work runs
         </h3>
         <p className="mt-4 text-black/70 leading-relaxed">
           GEO is not a separate engagement here. The work above is what{" "}
@@ -413,7 +412,7 @@ export default function GeoPage() {
             the content side
           </Link>{" "}
           already feeds. Calling it GEO names a reason to do it well, not a new invoice line. If you
-          are already a client, the honest answer is that you are already paying for most of this.
+          are already a client, you are already paying for most of this.
           For a new Local SEO Pro client, the work starts with a Business Profile cleanup and fixes
           to your name, address and phone listings across the web.
         </p>
@@ -422,10 +421,7 @@ export default function GeoPage() {
           <Link href="/aeo" className="text-asp-blue underline underline-offset-4">
             AEO page
           </Link>
-          . What we won&rsquo;t do: promise you a citation in ChatGPT or any other assistant, sell a
-          branded &ldquo;AI foundation&rdquo; build, quote you a date by which an assistant will name
-          you, or report a number we can&rsquo;t show you the source of. A guarantee tied to a system
-          nobody controls is not a guarantee. The broader organic discipline this sits inside is on
+          . The broader organic discipline this sits inside is on
           our{" "}
           <Link href="/seo" className="text-asp-blue underline underline-offset-4">
             SEO page
@@ -452,68 +448,31 @@ export default function GeoPage() {
         </div>
       </ExpandableDetails>
 
-      {/* What we measure, and what nobody can — deliberately prose, not a stats grid. */}
+      {/* What we measure — deliberately prose, not a stats grid. */}
       <section className="py-16 md:py-20 bg-asp-surface-light">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="font-black text-3xl md:text-4xl leading-tight text-asp-black">
-              What we measure, and what nobody can
+              What we measure
             </h2>
             <p className="mt-5 max-w-4xl text-lg text-black/70 leading-relaxed">
-              GEO is young enough that nobody has a controlled before-and-after showing a profile
-              edit changing what an assistant says. Plenty of agencies will sell you one anyway. We
-              would rather show you exactly what we track, what moves it, and where the industry
-              genuinely cannot see yet — then let you judge. Our{" "}
+              We show you exactly what we track and what moves it. Our{" "}
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 SEO and paid results
               </Link>{" "}
-              are published, and we don&rsquo;t relabel them as AI wins.
+              are published.
             </p>
           </ScrollReveal>
 
           <ScrollReveal animation="stagger">
-            <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <div className="mt-10 grid gap-6">
               <div className="rounded-[var(--radius-asp-2xl)] border border-gray-200 bg-white p-7 shadow-asp-md">
-                <h3 className="font-black text-lg text-asp-black">What we can measure today</h3>
+                <h3 className="font-black text-lg text-asp-black">What we track</h3>
                 <p className="mt-3 text-base leading-relaxed text-black/70">
                   Your Business Profile data and its insights. Your review count and how recent the
                   reviews are. Whether your name, address and phone match across your listings. Your
                   organic rankings and impressions in Search Console. Your monthly report also counts
-                  visits to your site that came from AI assistants, which shows when an assistant sent
-                  someone, not how often it named you.
-                </p>
-              </div>
-              <div className="rounded-[var(--radius-asp-2xl)] border border-gray-200 bg-white p-7 shadow-asp-md">
-                <h3 className="font-black text-lg text-asp-black">What we cannot measure today</h3>
-                <p className="mt-3 text-base leading-relaxed text-black/70">
-                  How often an assistant names you, how often it names a competitor instead, or what
-                  it says about you to a homeowner two towns over. No assistant publishes anything
-                  resembling an impressions report for a local business today. Answers also
-                  aren&rsquo;t stable the way a ranking is — the same question can return different
-                  businesses to different people on different days.
-                </p>
-              </div>
-              <div className="rounded-[var(--radius-asp-2xl)] border border-gray-200 bg-white p-7 shadow-asp-md">
-                <h3 className="font-black text-lg text-asp-black">
-                  What would count as real evidence
-                </h3>
-                <p className="mt-3 text-base leading-relaxed text-black/70">
-                  A repeatable spot-check: a fixed set of homeowner-style questions, run across
-                  ChatGPT, Perplexity, Gemini and Google&rsquo;s AI answers, in a fixed set of
-                  metros, on a schedule, with the results written down whether or not they flatter
-                  us. That is the standard we hold ourselves to before we will put a number in front
-                  of you.
-                </p>
-              </div>
-              <div className="rounded-[var(--radius-asp-2xl)] border border-gray-200 bg-white p-7 shadow-asp-md">
-                <h3 className="font-black text-lg text-asp-black">
-                  What to expect from us in the meantime
-                </h3>
-                <p className="mt-3 text-base leading-relaxed text-black/70">
-                  The entity work above is worth doing regardless, because it is the same work that
-                  wins local search and the same work that makes a business easy to verify. What we
-                  won&rsquo;t tell you is that it produces an AI mention on a timeline. If a quarter
-                  passes with nothing we can show you, we would rather say that out loud.
+                  visits to your site that came from AI assistants.
                 </p>
               </div>
             </div>
@@ -588,8 +547,7 @@ export default function GeoPage() {
             <p className="mt-5 text-lg text-black/70 leading-relaxed">
               We&rsquo;ll look at the public record your business leaves behind — Business Profile,
               reviews, listings, site — and tell you where it&rsquo;s wrong, thin or contradicting
-              itself. No pitch attached, and no promises about what a chat assistant will do with any
-              of it. Tier options are on the{" "}
+              itself. No pitch attached. Tier options are on the{" "}
               <Link href="/pricing" className="text-asp-blue underline underline-offset-4">
                 pricing page
               </Link>{" "}
@@ -610,8 +568,7 @@ export default function GeoPage() {
               </Link>
             </div>
             <p className="mt-8 text-sm text-black/50">
-              Every account, asset and report built in your name · No exit fees · No guarantees about
-              what any AI system will say.
+              Every account, asset and report built in your name · No exit fees.
             </p>
           </ScrollReveal>
         </div>

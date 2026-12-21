@@ -5,20 +5,21 @@ import { Hero } from "@/components/sections/Hero";
 import { TestimonialAnchor } from "@/components/sections/TestimonialAnchor";
 import { RelatedPages } from "@/components/sections/RelatedPages";
 import { ConsultationCTA } from "@/components/sections/ConsultationCTA";
+import { FAQAccordion } from "@/components/sections/FAQAccordion";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredData";
 
 export const metadata: Metadata = {
-  title: "AI Integration for Home Service Businesses",
+  title: "AI Integration for Housecall Pro and Jobber",
   description:
-    "Housecall Pro Affiliate. We integrate the HCP AI stack — CSR AI, dispatch, attribution, reporting — into your home service business, from day one.",
+    "Official Housecall Pro Affiliate Partner. We set up HCP's AI tools and build custom Jobber integrations for home service businesses.",
 };
 
 const CAPABILITIES = [
   {
     title: "CSR AI",
-    tagline: "Every call answered. 24/7.",
-    body: "HCP's customer service AI picks up missed calls, answers FAQs, books appointments, and routes the rest to your team. We configure the voice, the script, the escalation rules, and the booking calendar so it sounds like your business — not a bot.",
+    tagline: "Calls covered after hours.",
+    body: "HCP's CSR AI answers calls and books jobs using your business information and customer data. We recommend running it after hours and on weekends, when nobody is in the office. We set up CSR AI for your business.",
   },
   {
     title: "Job Attribution",
@@ -31,9 +32,9 @@ const CAPABILITIES = [
     body: "Quote-to-close sequences, maintenance reminders, win-back, review requests. Built on the HCP event model so every trigger fires from real business activity, not a spreadsheet.",
   },
   {
-    title: "Attribution into Ad Platforms",
-    tagline: "Feed closed revenue back to Google and Meta.",
-    body: "Offline conversion import. The ad platforms learn which clicks turned into booked jobs, which turned into real revenue — and start bidding against revenue, not leads.",
+    title: "Attribution into Google Ads",
+    tagline: "Send qualified calls back to Google Ads.",
+    body: "We send qualified calls from your ads back to Google Ads as offline conversions, and tie HCP leads to booked jobs and revenue.",
   },
 ];
 
@@ -41,17 +42,17 @@ const PROCESS = [
   {
     step: "01",
     title: "Growth Audit",
-    body: "We map your current stack — CRM, ad accounts, attribution, follow-up, reporting — and find where revenue is leaking. Usually it&apos;s in three specific places.",
+    body: "We map your current stack: CRM, ad accounts, attribution, follow-up and reporting. Then we find where revenue is leaking. Usually it's one of three things: no tracking, ads that aren't talking to Google Ads correctly, or outdated ads that cost too much.",
   },
   {
     step: "02",
-    title: "HCP Configuration",
-    body: "If you&apos;re new to HCP, we set you up under the Housecall Pro affiliate program (where new-account discounts apply). If you&apos;re already on HCP, we audit the config and fix what&apos;s misaligned.",
+    title: "Housecall Pro or Jobber setup",
+    body: "If you're new to HCP, we set you up under the Housecall Pro affiliate program, where new-account discounts apply. If you're already on HCP or Jobber, we audit the setup and fix what's misaligned.",
   },
   {
     step: "03",
     title: "AI Deployment",
-    body: "CSR AI voice trained, attribution stack wired into your ad platforms, follow-up sequences mapped to your sales motion. One at a time — proven, then next.",
+    body: "CSR AI set up, qualified calls sent back to Google Ads, and follow-up automation built for how you sell.",
   },
   {
     step: "04",
@@ -64,9 +65,7 @@ const AI_VS_SLOP = [
   {
     title: "Real AI",
     bullets: [
-      "Integrated with a real production CRM (HCP) used by thousands of home service operators daily.",
-      "A proven, tested model — deployed and refined across active client books of business.",
-      "Every automation is tied to a measurable outcome (booked job, attributed revenue, reduced response time).",
+      "Built into the field software you already run, Housecall Pro or Jobber.",
       "Configured by people who understand home service operations, not just tech demos.",
     ],
     positive: true,
@@ -83,20 +82,69 @@ const AI_VS_SLOP = [
   },
 ];
 
+const JOBBER_BUILDS = [
+  {
+    title: "An outdoor living company",
+    body: "Every website form creates a Jobber client, matched by email when the client already exists. New clients get the marketing source saved to the record. The form also creates a request titled by service type (Design, Install or Landscape Management) and assigns it to whoever handles that work. Jobber can color the schedule by a keyword in the title. With those color rules set, each lead shows in its service type's color once it's scheduled.",
+  },
+  {
+    title: "A kitchen and bath design studio",
+    body: "Every inquiry creates or matches the client, adds the property when an address is given, and creates a Consultation request assigned to the owner. The full inquiry is pinned as notes on the request and the client record. The first call starts with everything the homeowner already said.",
+  },
+];
+
+const FAQS = [
+  {
+    question: "What AI comes built into Housecall Pro?",
+    answer:
+      "Housecall Pro calls it the AI Team: Marketing AI, CSR AI, Analyst AI, Coach AI and Help AI. Every HCP plan includes the AI Team. CSR AI's call answering is a paid add-on you switch on. It can answer calls and book jobs using your business information.",
+  },
+  {
+    question: "Should AI answer my calls around the clock?",
+    answer:
+      "No. Our recommendation is to use AI answering only outside business hours: nights, weekends and holidays, when nobody is in the office. During the day, your team answers. The AI catches the calls you would have missed.",
+  },
+  {
+    question: "Is Housecall Pro's CSR AI better than a standalone AI answering service?",
+    answer:
+      "If you're on Housecall Pro, start with CSR AI. It works from your HCP business information and customer data, so the call and the job end up in the same record. A standalone answering tool can work. But unless it's connected to your CRM, somebody ends up retyping every booking.",
+  },
+  {
+    question: "Do you work with Jobber?",
+    answer:
+      "Yes. We build custom integrations that send each website lead into Jobber as a request, on a new client or the matching existing one. Each request is assigned to the right person and labeled by service type. Our Jobber page covers how it works.",
+  },
+  {
+    question: "Do I get a discount on Housecall Pro through ASP?",
+    answer:
+      "On new HCP accounts only. If you already use HCP, we audit your setup and fix what's misaligned instead.",
+  },
+  {
+    question: "Is ASP part of Housecall Pro or Jobber?",
+    answer:
+      "No. ASP is a separate marketing agency. We're an Official Housecall Pro Affiliate Partner, and we build Jobber integrations for clients who already run Jobber. The software belongs to Housecall Pro and Jobber. The setup work on this page is ASP's.",
+  },
+  {
+    question: "What does AI integration cost?",
+    answer:
+      "HCP AI onboarding comes with the Growth plan. Jobber integrations are custom-quoted based on what you need. Prices for each plan are on our pricing page.",
+  },
+];
+
 export default function AIIntegrationPage() {
   return (
     <main id="primary" className="site-main">
       <BreadcrumbSchema items={[{ name: "Home", url: "https://www.aspbranding.com/" }, { name: "AI Integration", url: "https://www.aspbranding.com/ai-integration" }]} />
       <ServiceSchema
         name="AI Integration for Home Service Businesses"
-        description="Housecall Pro Affiliate. We integrate the HCP AI stack — CSR AI, dispatch, attribution, reporting — into your home service business."
+        description="Official Housecall Pro Affiliate Partner. We set up HCP's AI tools and build custom Jobber integrations for home service businesses."
         url="https://www.aspbranding.com/ai-integration"
         serviceType="AI Integration Services"
       />
       <Hero
-        eyebrow="AI + Housecall Pro"
-        heading="AI that works the job.<br><span class='hero-text-gradient'>Not the dashboard.</span>"
-        subheading="We're a Housecall Pro Affiliate. We onboard, configure, and integrate the HCP AI stack — CSR AI, attribution, dispatch, reporting — so it runs in your business from day one."
+        eyebrow="AI + Housecall Pro + Jobber"
+        heading="Housecall Pro and Jobber AI Integrations<br><span class='hero-text-gradient'>for Home Service Businesses</span>"
+        subheading="As an Official Housecall Pro Affiliate Partner, we set up HCP's AI tools. On Jobber, we build custom integrations that put every website lead in the right hands."
         ctaText="Book a growth audit"
         ctaUrl="/contact?topic=hcp"
         cta2Text="Run the Growth Diagnostic"
@@ -133,10 +181,10 @@ export default function AIIntegrationPage() {
                   Housecall Pro Affiliate
                 </span>
                 <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl mb-4 leading-tight">
-                  Your bridge between the trades and the AI that runs them.
+                  What Housecall Pro&apos;s AI Team does, and where ASP starts
                 </h2>
                 <p className="text-white/75 text-base lg:text-lg leading-relaxed mb-4">
-                  Housecall Pro is the CRM of record for a huge share of the home service industry — and it&apos;s the platform where the AI features home service operators actually need are shipping fastest. Our partnership means we get early access, direct support, and the ability to configure it the way it was designed to work. This pillar is one of four inside <Link href="/growth-system" className="text-asp-blue-light hover:text-white font-semibold underline">the Growth System</Link>.
+                  Housecall Pro comes with built-in AI it calls the AI Team: Marketing AI, CSR AI, Analyst AI, Coach AI and Help AI. Every HCP plan includes the AI Team. CSR AI&apos;s call answering is a paid add-on you switch on. The tools are already there. Setting them up for your business is where ASP starts. This is part of <Link href="/growth-system" className="text-asp-blue-light hover:text-white font-semibold underline">the Growth System</Link>.
                 </p>
                 <p className="text-asp-blue-light text-base lg:text-lg font-semibold leading-relaxed">
                   Switching to HCP or setting up for the first time? Partner discounts available — on new HCP accounts only.
@@ -180,7 +228,7 @@ export default function AIIntegrationPage() {
           <ScrollReveal>
             <div className="text-center mb-12 max-w-3xl mx-auto">
               <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-blue-light mb-4">
-                What we configure
+                What we configure in Housecall Pro
               </span>
               <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl mb-4">
                 Four AI integrations. One operating system for your marketing.
@@ -212,6 +260,51 @@ export default function AIIntegrationPage() {
         </div>
       </section>
 
+      {/* Jobber */}
+      <section className="py-16 md:py-20 lg:py-24 bg-asp-surface-light">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ScrollReveal>
+            <div className="text-center mb-12 max-w-3xl mx-auto">
+              <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-purple mb-4">
+                On Jobber
+              </span>
+              <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl text-asp-blue mb-4">
+                Jobber integrations that put every website lead in the right hands
+              </h2>
+              <p className="text-gray-600 text-lg">
+                Jobber&apos;s AI Receptionist answers calls and texts and creates a work request for you to review. Website leads are a different problem. Jobber&apos;s own help center says Google Analytics 4 tracking may not work reliably on an embedded Jobber form. So we build your website&apos;s form to create the request in Jobber directly, on a new client or the matching existing one. New clients get the marketing source saved on their record.
+              </p>
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal animation="stagger">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+              {JOBBER_BUILDS.map((b) => (
+                <div
+                  key={b.title}
+                  className="rounded-[var(--radius-asp-xl)] border border-gray-200 p-7 lg:p-8 bg-white shadow-asp-sm"
+                >
+                  <h3 className="font-black text-xl text-asp-blue mb-2">{b.title}</h3>
+                  <p className="text-gray-600 leading-relaxed">{b.body}</p>
+                </div>
+              ))}
+            </div>
+          </ScrollReveal>
+
+          <ScrollReveal>
+            <div className="text-center mt-10">
+              <Link
+                href="/jobber"
+                className="inline-flex items-center gap-2 font-bold text-asp-blue hover:text-asp-purple transition-colors"
+              >
+                See how we work with Jobber
+                <span aria-hidden>&rarr;</span>
+              </Link>
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
+
       {/* Process */}
       <section className="py-16 md:py-20 lg:py-24 bg-white">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -224,7 +317,7 @@ export default function AIIntegrationPage() {
                 Four steps. Proven, then next.
               </h2>
               <p className="text-gray-600 text-lg">
-                We don&apos;t drop all six AI features on you on day one. Each one gets configured, validated, and tied to a revenue outcome before we move to the next.
+                We don&apos;t switch everything on at once. Each piece gets set up and checked before we move to the next.
               </p>
             </div>
           </ScrollReveal>
@@ -333,17 +426,17 @@ export default function AIIntegrationPage() {
             body: "HCP onboarding starts in Growth. Premier adds custom AI integrations beyond Housecall Pro. See what's included at each level.",
           },
           {
-            label: "Proof",
-            href: "/case-studies",
-            title: "Case Studies",
-            body: "Industry-anonymized results from operators running the full Growth System with HCP AI configured from day one.",
+            label: "Platform",
+            href: "/jobber",
+            title: "Jobber Integration",
+            body: "Website leads that land in Jobber as requests, assigned and labeled by service type.",
           },
         ]}
       />
 
       <TestimonialAnchor
         quote="I can't imagine using anyone else for marketing."
-        eyebrow="What HCP operators say"
+        eyebrow="What clients say"
       />
 
       {/* CTA */}
@@ -351,10 +444,10 @@ export default function AIIntegrationPage() {
         <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
             <h2 className="font-black text-3xl md:text-4xl text-asp-blue mb-5">
-              Ready to talk Housecall Pro?
+              Ready to talk Housecall Pro or Jobber?
             </h2>
             <p className="text-gray-600 text-lg mb-8">
-              Whether you&apos;re already on HCP and want the AI stack configured right, or you&apos;re considering switching — a growth audit is the fastest way to find the gap and size the upside.
+              Maybe you&apos;re on Housecall Pro and want its AI set up right. Maybe you&apos;re on Jobber and want website leads landing in it cleanly. Either way, a growth audit is where we find the gap.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
@@ -372,11 +465,13 @@ export default function AIIntegrationPage() {
               </Link>
             </div>
             <p className="text-gray-400 text-xs mt-6">
-              Housecall Pro Affiliate · Partner discounts available on new HCP accounts only · Full terms shared during your growth audit.
+              Housecall Pro Affiliate · Partner discounts available on new HCP accounts only
             </p>
           </ScrollReveal>
         </div>
       </section>
+
+      <FAQAccordion faqs={FAQS} heading="Housecall Pro and Jobber AI questions, answered" />
 
       <ConsultationCTA />
     </main>

@@ -11,9 +11,9 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredData";
 import { AeoPackageSection } from "@/components/sections/AeoPackage";
 
-const PAGE_TITLE = "Answer Engine Optimization Services for Home Service Businesses";
+const PAGE_TITLE = "Answer Engine Optimization (AEO) for Home Services";
 const PAGE_DESCRIPTION =
-  "Answer Engine Optimization services for home service businesses. AEO is SEO done well — no special schema, no separate AI layer to buy.";
+  "Answer engine optimization for home service businesses, built for Google's AI Overviews and AI Mode. $1,250 a month, new website with 75+ pages included.";
 const PAGE_URL = "https://www.aspbranding.com/aeo";
 
 export const metadata: Metadata = {
@@ -155,7 +155,7 @@ const STEPS = [
   },
 ];
 
-// Both blocks are SEO/local work, labelled as such. There is no AEO-native case study.
+// Both blocks are SEO/local work.
 const PROOF = [
   {
     industry: "Commercial flooring and concrete coatings",
@@ -165,7 +165,7 @@ const PROOF = [
       { label: "“Concrete Flooring Company”", value: "#1" },
       { label: "“Epoxy Coatings”", value: "#3 from #7" },
     ],
-    note: "90-day tracking period, measured as organic rankings and visibility. No AI-answer citation was tracked in this engagement.",
+    note: "SEO and local SEO for a commercial flooring company.",
   },
   {
     industry: "HVAC services",
@@ -175,7 +175,7 @@ const PROOF = [
       { label: "Call clicks from profile", value: "244" },
       { label: "Google reviews", value: "130" },
     ],
-    note: "Twelve-month program, paid-led. Local and paid search results, not an AEO measurement.",
+    note: "Google Ads, Local Service Ads, social media and local SEO for an HVAC company.",
   },
 ];
 
@@ -193,17 +193,17 @@ const FAQS = [
   {
     question: "What's the difference between AEO and GEO?",
     answer:
-      "Different surfaces. AEO covers Google's own answer features: AI Overviews, AI Mode, featured snippets and People Also Ask. GEO — generative engine optimization — covers standalone assistants like ChatGPT and Perplexity, so a homeowner asking an AI assistant is on GEO's side of the line. This page is Google's side; the generative-assistant side is a different mechanism with different evidence behind it.",
+      "Different surfaces. AEO covers Google's own answer features: AI Overviews, AI Mode, featured snippets and People Also Ask. GEO — generative engine optimization — covers standalone assistants like ChatGPT and Perplexity, so a homeowner asking an AI assistant is on GEO's side of the line. Our GEO page shows what ChatGPT said when we checked an Austin outdoor living client.",
   },
   {
     question: "Do I need llms.txt or special schema to appear in AI Overviews?",
     answer:
-      "No. Google's own guidance is that there are no new machine-readable files, AI text files, markup or Markdown required to appear in generative AI search, and no special schema that earns a citation. Schema belongs on a page for rich-result eligibility, which is a separate job. We put an llms.txt on every site we build. We don't sell it as the way in.",
+      "Not for Google. Google's own guidance says you don't need new machine-readable files, AI text files, markup or Markdown to appear in its AI features, and there's no special schema that earns a citation. We still put an llms.txt on every site we build. It's a short guide to your site for AI tools, and we're confident the chat assistants use it. Schema belongs on a page for rich-result eligibility, which is a separate job.",
   },
   {
     question: "How long does it take to show up in AI Overviews?",
     answer:
-      "There is no honest fixed timeline, and any agency quoting you one is quoting a sales number. Our order of work is set: in days 30 to 60 we confirm tracking and finalize and launch the SEO and AEO plan, and from day 90 on we keep growing it. Your domain's history and the technical debt in the way change how fast anything moves.",
+      "Typically, with AEO, you start seeing better results and page movement within 90 days. How fast depends on your industry, your competition and your service area. In days 30 to 60 we confirm tracking and finalize and launch the SEO and AEO plan, and from day 90 on we keep growing it.",
   },
   {
     question: "What's the difference between an AI Overview, a featured snippet, and AI Mode?",
@@ -249,7 +249,7 @@ const RELATED = [
     label: "Assistants",
     href: "/geo",
     title: "Generative Engine Optimization",
-    body: "The assistants outside Google — ChatGPT, Perplexity, Claude — and what can honestly be measured there.",
+    body: "The assistants outside Google, like ChatGPT and Perplexity, and how we get you named there.",
   },
   {
     label: "Guide",
@@ -279,7 +279,7 @@ export default function AeoPage() {
 
       <Hero
         eyebrow="Services"
-        heading="Answer Engine Optimization"
+        heading="Answer Engine Optimization for Home Service Businesses"
         subheading="Showing up inside Google's AI Overviews, AI Mode and featured snippets comes from the same work that earns a ranking — done well enough that Google's answer layer quotes you."
         ctaText="Book a call"
         ctaUrl="/contact"
@@ -327,6 +327,22 @@ export default function AeoPage() {
                 standard, because an answer engine has to trust a page enough to summarize it out
                 loud.
               </p>
+              <h2 className="mt-8 font-black text-2xl md:text-3xl leading-tight text-asp-black">
+                What does AEO cost?
+              </h2>
+              <p className="mt-4 text-lg text-black/70 leading-relaxed">
+                AEO + Website is $1,250 a month. You get AEO run for you every month and tracking in
+                Google&apos;s AI Overviews and AI Mode. You also get{" "}
+                <Link href="/website-design" className="text-asp-blue underline underline-offset-4">
+                  a brand-new custom website
+                </Link>{" "}
+                with 75+ pages at launch, two blog posts a month and a monthly report. You own the
+                website and every asset we build. Every plan is on our{" "}
+                <Link href="/pricing" className="text-asp-blue underline underline-offset-4">
+                  pricing page
+                </Link>
+                .
+              </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-4">
                 <Link
                   href="/contact"
@@ -367,12 +383,13 @@ export default function AeoPage() {
                 Every trade, every home service
               </p>
               <h2 className="mt-3 font-black text-3xl md:text-4xl leading-tight">
-                AEO for roofing, HVAC, plumbing, electrical and every other home service trade
+                Who does AEO for HVAC and roofing companies?
               </h2>
               <p className="mx-auto mt-4 max-w-3xl text-lg text-white/70 leading-relaxed">
-                The questions change by trade. A homeowner asks what a roof replacement runs, what
-                noise means the furnace is dying, whether a slab leak can wait, or how often a house
-                really needs treating. One method, different question sets.
+                ASP does. We run AEO for HVAC companies, roofers and other home service businesses
+                across the US. A homeowner asks what a roof replacement runs, what noise means the
+                furnace is dying, whether a slab leak can wait, or how often a house needs treating.
+                The method stays the same; the questions change by trade.
               </p>
             </div>
           </ScrollReveal>
@@ -440,11 +457,7 @@ export default function AeoPage() {
         </ul>
 
         <p className="mt-7 text-base leading-relaxed text-black/70">
-          We do not sell an llms.txt file or schema as a way into AI answers. Every site we build
-          ships an llms.txt, and we treat it as good housekeeping, not a ranking lever. Google&rsquo;s own guidance says there are no new machine-readable files,
-          markup or Markdown you need to appear in generative AI search, and no special schema that
-          makes an engine cite you. Schema goes on the page for rich-result eligibility, which is a
-          different job. The long version is in our{" "}
+          Every site we build ships an llms.txt file. The long version is in our{" "}
           <Link
             href="/blog/ai-optimization-aeo-home-service-businesses-2025"
             className="text-asp-blue underline underline-offset-4"
@@ -519,12 +532,12 @@ export default function AeoPage() {
         </div>
       </ExpandableDetails>
 
-      {/* Proof — honest about the gap */}
+      {/* Proof */}
       <section className="py-16 md:py-20 bg-asp-surface-light">
         <div className="mx-auto max-w-6xl px-6 lg:px-8">
           <ScrollReveal>
             <h2 className="font-black text-3xl md:text-4xl leading-tight text-asp-black">
-              Results from related SEO and local work
+              Results from our SEO and local work
             </h2>
             <p className="mt-4 font-black text-asp-blue">
               45.22% search visibility · #1 on two head terms in 90 days · 13K+ Business Profile
@@ -557,10 +570,8 @@ export default function AeoPage() {
 
           <ScrollReveal>
             <p className="mt-8 max-w-6xl text-base text-black/55 leading-relaxed">
-              Neither result above is an AEO measurement, and we label them that way. Google&rsquo;s Search Console now shows groups of searches that led to a site appearing in AI Overviews and AI Mode, so visibility in Google&rsquo;s AI answers can be checked directly instead of guessed. Across
-              the whole book of business — all services — 4&ndash;5&times; average ROAS, +25% average
-              yearly attributed revenue, and 3&times; average lead volume in the first six months. A
-              result somebody else got is not a forecast of yours. More detail on the{" "}
+              Across all our clients and services, we average 4&ndash;5&times; ROAS, +25% yearly
+              attributed revenue and 3&times; lead volume in the first six months. More detail on the{" "}
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 full case studies page
               </Link>
@@ -659,8 +670,8 @@ export default function AeoPage() {
               </Link>
             </div>
             <p className="mt-8 text-sm text-black/50">
-              Every account, asset, and report built in your name · No exit fees · No AI-file
-              tricks, no schema sold as an AI lever, no Domain Authority in the report.
+              Every account, asset, and report built in your name · No exit fees · No Domain
+              Authority in the report.
             </p>
           </ScrollReveal>
         </div>

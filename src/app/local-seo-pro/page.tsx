@@ -11,7 +11,7 @@ import { AeoPackageSection } from "@/components/sections/AeoPackage";
 export const metadata: Metadata = {
   title: "Local SEO Pro — GBP, Citations, & Map Pack",
   description:
-    "Own the local map. Rank where your customers search. Full-service Google Business Profile, citation cleanup, local ranking heatmap, and local content strategy for home service operators.",
+    "Local SEO Pro helps home service businesses show up on Google Maps. We run your Business Profile, fix your listings and track your rankings each month.",
 };
 
 const INCLUDES = [
@@ -195,10 +195,10 @@ export default function LocalSeoProPage() {
               Who&apos;s running it
             </span>
             <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl mb-5 leading-tight">
-              Marketing specialists backed by leaders who own trades-based businesses.
+              Marketing specialists backed by a leadership team that owns a home service business.
             </h2>
             <p className="text-white/80 text-lg leading-relaxed mb-5">
-              Our leadership team owns a home service business. That&apos;s not a marketing claim — it&apos;s the reason every recommendation in Local SEO Pro actually fits the operational reality of a home service business. We know what a service call looks like, how HCP is really used, what a tech&apos;s week actually includes, and what a customer calling at 6pm on a Friday actually wants to see when they search.
+              Our leadership team owns a home service business. That&apos;s why every recommendation in Local SEO Pro fits how a home service business runs day to day. We know what a service call looks like. We know how HCP gets used and what a tech&apos;s week looks like. And we know what a customer calling at 6pm on a Friday wants to see when they search.
             </p>
             <p className="text-white/60 leading-relaxed">
               AI gives our team leverage. Industry ownership gives them judgment. Together, that&apos;s the version of local SEO you&apos;re buying.

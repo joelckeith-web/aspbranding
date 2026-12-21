@@ -38,13 +38,13 @@ export default function HomePage() {
         }}
       />
       <Hero
-        eyebrow="AI integrators for home service businesses"
-        heading='Assess. Strategize.<br><span class="hero-text-gradient">PERFORM.</span>'
-        subheading="We integrate AI, marketing, and operations into the growth systems modern home service businesses run on every day. More leads. More closed jobs. More margin — without trading away your data or your brand."
+        eyebrow="Assess. Strategize. Perform."
+        heading='The home service marketing agency<br><span class="hero-text-gradient">built for AI search.</span>'
+        subheading="We build AI-ready websites for home service businesses, run your marketing every month, and everything we build is yours."
         ctaText="Book a growth audit"
         ctaUrl="/contact"
-        cta2Text="See the Growth System"
-        cta2Url="#pricing"
+        cta2Text="See AI websites + AEO"
+        cta2Url="/website-design"
         bgType="video"
         youtubeId="qpT2xpI5Lu4"
         showTrustLogos

@@ -10,7 +10,7 @@ import { ScrollReveal } from "@/components/ui/ScrollReveal";
 import { BreadcrumbSchema, ServiceSchema } from "@/components/schema/StructuredData";
 
 export const metadata: Metadata = {
-  title: "The Growth System — Marketing, Ops, Follow-Up",
+  title: "The ASP Growth System for Home Service Businesses",
   description:
     "Marketing, operations, and follow-up integrated into one growth system for home service businesses already running $1M+. You own everything we build.",
 };
@@ -30,19 +30,19 @@ const COMPONENTS = [
   },
   {
     title: "Generative Engine Optimization",
-    body: "The same discipline aimed at the assistants people ask outside Google: ChatGPT, Perplexity, and Claude. An emerging surface, measured honestly.",
+    body: "The same discipline aimed at the assistants people ask outside Google: ChatGPT, Perplexity, and Claude.",
   },
   {
     title: "Content Creation",
     body: "Social, GBP posts, blog, email. Produced in your brand voice on a schedule, reviewed by you, never AI slop.",
   },
   {
-    title: "High-Converting Websites",
-    body: "Custom builds on our proven structure. Next.js, Sanity CMS, Vercel. Fast, crawlable, built to convert the traffic the rest of the system sends.",
+    title: "AI-Ready Websites",
+    body: "Custom builds on our proven structure. Next.js, Sanity CMS, Vercel. Fast, crawlable, built to convert the traffic the rest of the system sends. Every site ships an llms.txt file.",
   },
   {
-    title: "Housecall Pro Integration",
-    body: "Housecall Pro Affiliate. Every AI feature HCP ships — CSR AI, dispatch, attribution, reporting — configured for your business from day one.",
+    title: "Housecall Pro + Jobber Integration",
+    body: "Official Housecall Pro Affiliate Partner. We set up Housecall Pro's AI tools, starting with CSR AI, for your business. On Jobber, we build custom integrations that turn each website form into a Jobber request assigned to the right person, on a new client or the matching existing one.",
   },
   {
     title: "Attribution Stack",
@@ -61,7 +61,7 @@ const COMPONENTS = [
 const VS_VENDORS = [
   {
     them: "A local SEO vendor that reports on rankings you can't tie to revenue.",
-    us: "Rankings reported against booked jobs in HCP, month over month.",
+    us: "Rankings reported against booked jobs in your field software, month over month.",
   },
   {
     them: "A PPC agency that optimizes to cost-per-click.",
@@ -77,7 +77,7 @@ const VS_VENDORS = [
   },
   {
     them: "A marketing team that doesn't touch your CRM.",
-    us: "Native inside Housecall Pro. Setup, training, and the AI layer that actually runs there.",
+    us: "Inside Housecall Pro or Jobber. Setup, training, and integrations that put each lead where your team works.",
   },
 ];
 
@@ -103,8 +103,8 @@ export default function GrowthSystemPage() {
         serviceType="Digital Marketing Agency"
       />
       <Hero
-        eyebrow="The Product"
-        heading="The Growth System<br>Marketing, operations, and follow-up — <span class='hero-text-gradient'>integrated.</span>"
+        eyebrow="Marketing, operations and follow-up, integrated"
+        heading="The Growth System for <span class='hero-text-gradient'>home service businesses.</span>"
         subheading="A single system that runs the marketing that wins the lead, the operations that close it, and the follow-up that protects margin. Built for home service operators already running a serious business."
         ctaText="Book a growth audit"
         ctaUrl="/contact"
@@ -151,7 +151,7 @@ export default function GrowthSystemPage() {
                 {
                   label: "Better Operations",
                   headline: "AI that works the job, not the dashboard.",
-                  body: "HCP AI stack set up and running. Every lead answered, tracked, and attributed to the channel that delivered it.",
+                  body: "Housecall Pro AI tools or a custom Jobber integration, set up and running. Every website lead tracked and attributed to the channel that delivered it.",
                 },
                 {
                   label: "Stronger Margin",
@@ -204,9 +204,10 @@ export default function GrowthSystemPage() {
                 Every component below runs against the same revenue number. Each one is a lever most agencies sell as a separate retainer — we run them as one.
               </p>
               <p className="text-white/60 text-sm">
-                Three of these components are also available as standalone products:{" "}
-                <Link href="/local-seo-pro" className="text-asp-blue-light hover:text-white font-semibold">Local SEO Pro</Link>,{" "}
-                <Link href="/content-creation" className="text-asp-blue-light hover:text-white font-semibold">Content Creation Package</Link>, and{" "}
+                Four of these are also sold on their own: our flagship{" "}
+                <Link href="/website-design" className="text-asp-blue-light hover:text-white font-semibold">AEO + Website package</Link>,{" "}
+                <Link href="/local-seo-pro" className="text-asp-blue-light hover:text-white font-semibold">Local SEO Pro</Link>, the{" "}
+                <Link href="/content-creation" className="text-asp-blue-light hover:text-white font-semibold">Content Creation Package</Link> and{" "}
                 <Link href="/ai-integration" className="text-asp-blue-light hover:text-white font-semibold">AI Integration</Link>.
               </p>
             </div>
@@ -285,7 +286,7 @@ export default function GrowthSystemPage() {
                 Three tiers. Built for where you are.
               </h2>
               <p className="text-white/70 text-lg">
-                Foundation starts the system. Growth adds the paid and creative depth. Premier is full-stack — including the fractional strategic direction most $5M+ operators don&apos;t get anywhere else.
+                Foundation starts the system. Growth adds the paid and creative depth. Premier is full-stack, including fractional strategic direction. Want to start with the website? Our flagship AEO + Website package is a new AI-ready website with AEO run every month, for $1,250.
               </p>
             </div>
             <div className="text-center">
@@ -401,13 +402,13 @@ export default function GrowthSystemPage() {
             label: "Pillar",
             href: "/ai-integration",
             title: "AI Integration",
-            body: "The Housecall Pro AI stack — CSR AI, attribution, follow-up — integrated into your business by a Housecall Pro Affiliate.",
+            body: "Housecall Pro and Jobber integrations for home service businesses, set up by an Official Housecall Pro Affiliate Partner.",
           },
           {
             label: "Pricing",
             href: "/pricing",
             title: "Pricing & tiers",
-            body: "Foundation, Growth, and Premier Partnership. Plus three productized entry points that scale into the full system.",
+            body: "Every price, published: AEO + Website at $1,250 a month, then Foundation, Growth and Premier.",
           },
           {
             label: "Leadership",
