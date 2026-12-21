@@ -137,8 +137,8 @@ ASP publishes its package prices on the [pricing page](/pricing). Ad spend is no
 
 | Package | Price | What it includes |
 |---|---|---|
-| Foundation | $2,500 / month | Monthly performance report; organic SEO (service pages, content, technical fixes); Local SEO Pro (GBP, citations, heatmap, rankings); Content Creation Package (social + GBP content); Housecall Pro attribution setup. Custom website available as an add-on, with a one-time setup fee at signup and then included monthly. |
-| Growth | $3,850 / month | Everything in Foundation, plus a custom website build (included); paid media management (Google Ads, Meta, LSA); full social + GBP posting management; HCP AI onboarding (CSR AI, dispatch, reporting); monthly strategy review; fractional CMO-level marketing direction. |
+| Foundation | $2,500 / month | Monthly performance report; organic SEO (service pages, content, technical fixes); Local SEO Pro (GBP, citations, heatmap, rankings); Content Creation Package (social + GBP content); CRM attribution setup. Custom website available as an add-on, with a one-time setup fee at signup and then included monthly. |
+| Growth | $3,850 / month | Everything in Foundation, plus a custom website build (included); paid media management (Google Ads, Meta, LSA); full social + GBP posting management; HCP AI onboarding (CSR AI, reporting); monthly strategy review; fractional CMO-level marketing direction. |
 | Premier | Custom (contact for details) | Everything in Growth, plus a custom website rebuilt annually as strategy evolves; full-funnel marketing ownership across every channel; custom AI integrations beyond HCP; quarterly business review and revenue planning; dedicated account leadership. |
 
 If you'd rather start with one piece, ASP also runs two standalone services. Each one includes a quarterly review.

@@ -23,7 +23,7 @@ const QUESTIONS: Question[] = [
     prompt: "What CRM runs your business today?",
     options: [
       { label: "Housecall Pro", points: 3, flag: "hcp" },
-      { label: "Jobber, HubSpot, or GoHighLevel", points: 3, flag: "other-crm" },
+      { label: "Jobber, HubSpot, or another CRM", points: 3, flag: "other-crm" },
       { label: "ServiceTitan or another platform", points: 2, flag: "other-crm" },
       { label: "Spreadsheets, paper, or a calendar app", points: 0, flag: "no-crm" },
     ],
@@ -144,7 +144,7 @@ function startHere(stage: Stage, crm: string): string[] {
   if (stage === "walk") {
     return [
       crm === "hcp"
-        ? "Configure the Housecall Pro AI stack — CSR AI, dispatch, attribution, follow-up."
+        ? "Configure the Housecall Pro AI stack — CSR AI, attribution, follow-up."
         : "Set up follow-up sequences and lead-source attribution on the CRM you already run.",
       "Automate quote follow-up and review requests, one at a time, each measured.",
       "Name the person who owns the results and checks them weekly.",

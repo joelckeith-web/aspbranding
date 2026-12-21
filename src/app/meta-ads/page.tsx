@@ -535,8 +535,7 @@ export default function MetaAdsPage() {
             <p className="mt-8 max-w-6xl text-base text-black/55 leading-relaxed">
               Neither program above isolates Meta. Both ran paid search, local and organic work at
               the same time, and a reach or impression figure measures how many people saw the work,
-              not what it booked. A result somebody else got is not a forecast of yours. More detail
-              on the{" "}
+              not what it booked. More detail on the{" "}
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 full case studies page
               </Link>

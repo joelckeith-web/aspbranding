@@ -493,8 +493,7 @@ export default function SeoPage() {
               average ROAS, +25% average yearly attributed revenue, and 3&times; average lead volume
               in the first six months. Neither case study above is a clean SEO-only attribution
               claim: the flooring engagement ran alongside ad spend, and the HVAC program was
-              paid-led with local SEO as one component. A result somebody else got is not a forecast
-              of yours. More detail on the{" "}
+              paid-led with local SEO as one component. More detail on the{" "}
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 full case studies page
               </Link>

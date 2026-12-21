@@ -11,7 +11,7 @@ const OUTCOMES = [
   {
     label: "Better Operations",
     headline: "AI that works the job, not the dashboard.",
-    body: "We're a Housecall Pro Affiliate. We set up the HCP AI tools — CSR AI, dispatch, attribution, reporting — so every lead is answered, tracked, and attributed to the channel that delivered it.",
+    body: "We're an Official Housecall Pro Affiliate Partner, and we build custom Jobber integrations. We set up Housecall Pro's AI tools, starting with CSR AI, or wire your website into Jobber, so every website lead is tracked and attributed to the channel that delivered it.",
     accent: "from-asp-purple to-asp-blue-light",
   },
   {

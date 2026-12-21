@@ -539,8 +539,7 @@ export default function PpcPage() {
               Across the whole book of business — all services, not paid alone — 4&ndash;5&times;
               average ROAS, +25% average yearly attributed revenue, and 3&times; average lead volume
               in the first six months. Neither case study above is a clean paid-only attribution
-              claim: both programs ran organic and local work at the same time. A result somebody
-              else got is not a forecast of yours. More detail on the{" "}
+              claim: both programs ran organic and local work at the same time. More detail on the{" "}
               <Link href="/case-studies" className="text-asp-blue underline underline-offset-4">
                 full case studies page
               </Link>

@@ -425,7 +425,7 @@ export default function ChatGPTAdsManagementPage() {
             label: "Adjacent",
             href: "/ai-integration",
             title: "AI Integration",
-            body: "Housecall Pro AI configuration: CSR AI, attribution, dispatch, follow-up. ChatGPT ad spend feeds booked-revenue data back into this stack.",
+            body: "Housecall Pro AI configuration: CSR AI, attribution, follow-up. ChatGPT ad spend feeds booked-revenue data back into this stack.",
           },
           {
             label: "Pricing",

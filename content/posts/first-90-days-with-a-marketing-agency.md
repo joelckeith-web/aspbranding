@@ -72,7 +72,7 @@ In the second month, we confirm the tracking systems are working, make ad optimi
 
 In the third month, we do significant ad refinement based on what we've learned, using tracked leads and the sources they came from. You can read more about [how we run paid ads](/ppc). From day 90 on, the work is to keep growing SEO and AEO and to run more efficient advertising.
 
-Results differ from one business to the next. As one example, a Washington HVAC company had $84K in revenue from marketing in the first 90 days. That is one client's result, not a forecast for yours.
+Results differ from one business to the next. As one example, a Washington HVAC company had $84K in revenue from marketing in the first 90 days.
 
 **Key Takeaway:** The third month is when ad decisions should rest on tracked leads, and after day 90 the job becomes steady SEO and AEO growth with more efficient advertising.
 

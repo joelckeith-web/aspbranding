@@ -14,7 +14,7 @@ const PRODUCT_SUMMARIES = [
     title: "AI Integration",
     url: `${BASE}/ai-integration`,
     summary:
-      "ASP is a Housecall Pro Affiliate. We configure and operate the HCP AI stack inside home service businesses: CSR AI (automated customer service response), dispatch AI, job attribution (which marketing channel booked which job), follow-up automation, and reporting. Attribution feeds back into Google Ads, Meta, and LSA so paid media optimizes to booked revenue rather than cost-per-click.",
+      "ASP is a Housecall Pro Affiliate. We configure and operate the HCP AI stack inside home service businesses: CSR AI (automated customer service response), job attribution (which marketing channel booked which job), follow-up automation, and reporting. Attribution feeds back into Google Ads, Meta, and LSA so paid media optimizes to booked revenue rather than cost-per-click.",
   },
   {
     title: "AI Consulting",

@@ -114,7 +114,7 @@ const TIERS: Record<string, Tier> = {
     includes: [
       "Local SEO Pro + Google Business Profile",
       "Content Creation Package",
-      "Housecall Pro attribution setup",
+      "CRM attribution setup",
       "Monthly performance report",
     ],
     calendlyUrl: "/contact?topic=foundation",
@@ -124,12 +124,12 @@ const TIERS: Record<string, Tier> = {
     name: "Growth",
     price: "$3,850 / month",
     headline: "Scale paid and organic together.",
-    body: "You have real revenue to protect and a real growth target to hit. Growth adds the paid media layer (Google Ads, Meta, LSA), a custom website build, full social management, and the HCP AI configuration — CSR AI, dispatch, reporting — that makes every channel attributable.",
+    body: "You have real revenue to protect and a real growth target to hit. Growth adds the paid media layer (Google Ads, Meta, LSA), a custom website build, full social management, and the HCP AI configuration — CSR AI, reporting — that makes every channel attributable.",
     includes: [
       "Everything in Foundation",
       "Custom website build (included)",
       "Paid media (Google Ads, Meta, LSA)",
-      "HCP AI onboarding (CSR AI, dispatch, reporting)",
+      "HCP AI onboarding (CSR AI, reporting)",
       "Fractional CMO-level direction",
     ],
     calendlyUrl: "/contact?topic=growth",
