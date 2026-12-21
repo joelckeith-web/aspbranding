@@ -51,7 +51,7 @@ export function ArticleSchema({ post }: ArticleSchemaProps) {
     },
     author: {
       "@type": "Organization",
-      name: siteConfig.legalName,
+      name: siteConfig.name,
       url: siteConfig.url,
       sameAs: siteConfig.sameAs,
       member: {
@@ -63,7 +63,7 @@ export function ArticleSchema({ post }: ArticleSchemaProps) {
     },
     publisher: {
       "@type": "Organization",
-      name: siteConfig.legalName,
+      name: siteConfig.name,
       url: siteConfig.url,
       sameAs: siteConfig.sameAs,
       logo: {
@@ -204,7 +204,7 @@ export function BlogListSchema({ posts }: BlogListSchemaProps) {
     url: siteConfig.blogUrl,
     publisher: {
       "@type": "Organization",
-      name: siteConfig.legalName,
+      name: siteConfig.name,
       url: siteConfig.url,
       sameAs: siteConfig.sameAs,
       logo: {

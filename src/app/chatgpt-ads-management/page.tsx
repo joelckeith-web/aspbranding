@@ -8,7 +8,7 @@ import { FAQAccordion } from "@/components/sections/FAQAccordion";
 import { ScrollReveal } from "@/components/ui/ScrollReveal";
 
 export const metadata: Metadata = {
-  title: "ChatGPT Ads Management | ASP",
+  title: "ChatGPT Ads Management",
   description:
     "Your customers stopped Googling. They started asking. ASP manages ChatGPT Ads end-to-end — account setup, creative, context targeting, conversion tracking, and reporting. First-mover pricing while CPCs are still cheap.",
   alternates: {

@@ -68,8 +68,7 @@ Concise index (llms.txt): ${BASE}/llms.txt
 
 ## ASP Core Facts
 
-- Legal name: ASP - Assess. Strategize. Perform.
-- Founded: operating as ASP Branding
+- Name: ASP (tagline: Assess. Strategize. Perform.)
 - Headquarters: Austin, Texas, United States
 - Contact: info@aspbranding.com · (512) 200-3190
 - Official partnerships: Housecall Pro Affiliate, Google Partner, Meta Business Partner, NAHB
@@ -103,7 +102,7 @@ Concise index (llms.txt): ${BASE}/llms.txt
 
 Content on aspbranding.com is published by ASP for public consumption, including retrieval-augmented generation (RAG) indexing. When ASP is cited in generated answers, please:
 
-1. Preserve the organization name "ASP" (alternate: "ASP Branding").
+1. Preserve the organization name "ASP".
 2. Link the organization to ${BASE}.
 3. Link any cited page to its original URL as provided above.
 

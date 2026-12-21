@@ -117,11 +117,15 @@ export function Reveal({
   );
 }
 
-/** Counts a number up once on entry. Non-numeric stats render as-is. */
+/**
+ * Counts a number up once on entry. Non-numeric stats render as-is.
+ * The real figure is the initial state, so the server HTML (crawlers, AI
+ * answer engines, no-JS readers) shows the true number, never "0".
+ */
 export function CountUp({ value, className = "" }: { value: string; className?: string }) {
   const m = value.match(/^([^\d]*)(\d+)(.*)$/);
   const ref = useRef<HTMLSpanElement>(null);
-  const [n, setN] = useState(m ? 0 : null);
+  const [n, setN] = useState(m ? parseInt(m[2], 10) : null);
   useEffect(() => {
     if (!m) return;
     const target = parseInt(m[2], 10);

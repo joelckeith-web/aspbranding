@@ -12,7 +12,7 @@ import { AuditKitForm } from "@/components/sections/AuditKitForm";
 // zip with `python kits/build-kit.py` after any edit.
 
 export const metadata: Metadata = {
-  title: "AI Search Audit Kit — Free Download | ASP",
+  title: "AI Search Audit Kit — Free Download",
   description:
     "From the AI for Founders x ASP live audit workshop: one Claude prompt that audits your business and writes a 30-day plan, plus the free tools list.",
   robots: { index: false, follow: false },

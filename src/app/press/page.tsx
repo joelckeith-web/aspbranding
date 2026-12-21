@@ -11,7 +11,7 @@ import {
 } from "@/data/press";
 
 export const metadata: Metadata = {
-  title: "Press | ASP",
+  title: "Press",
   description:
     "ASP's 2026 announcement on its growth plans for home service companies, as published on AP News, USA Today, Yahoo Finance and more.",
   alternates: { canonical: "/press" },
