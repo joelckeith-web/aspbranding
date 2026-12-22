@@ -33,7 +33,7 @@ export function PortfolioShowcase() {
               AI-ready websites, with AEO run every month.
             </h2>
             <p className="text-asp-blue/70 text-lg">
-              Featured: Titan Inspection Services &mdash; built on our highest-converting home inspection structure, wired into Housecall Pro attribution, and delivering a 4&ndash;5&times; ROAS in paid media.
+              We design and build a brand-new site for your business, optimized for answer engine optimization, so Google&apos;s AI can read it and quote it.
             </p>
           </div>
         </ScrollReveal>
@@ -45,7 +45,7 @@ export function PortfolioShowcase() {
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src="/images/portfolio/titan-mockup.png"
-                alt="Titan Inspection Services on desktop and mobile"
+                alt="Home inspection website on desktop and mobile"
                 className="w-full lg:w-[118%] max-w-none h-auto drop-shadow-[0_40px_80px_rgba(0,0,0,0.5)]"
                 loading="lazy"
               />

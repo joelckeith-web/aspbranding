@@ -397,11 +397,11 @@ export default function PodcastPage() {
 
           <ScrollReveal animation="stagger">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-              {/* Titan */}
+              {/* Home inspection company (unnamed, Joel 2026-12-22) */}
               <article className="flex flex-col rounded-[var(--radius-asp-2xl)] border border-white/10 bg-white/[0.04] backdrop-blur-sm shadow-asp-lg overflow-hidden">
                 <div className="p-7 lg:p-8 flex-1 flex flex-col">
                   <div className="text-xs font-bold uppercase tracking-widest text-asp-blue-light mb-4">
-                    Titan Inspection Services · YouTube · 18 months
+                    Home inspection company · YouTube · 18 months
                   </div>
                   <h3 className="font-black text-3xl lg:text-4xl leading-tight mb-4">
                     320 → 25,000 YouTube subscribers in 18 months.

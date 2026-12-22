@@ -90,8 +90,8 @@ const AEO_COPY: StrategyCallCopy = {
     ],
     image: {
       src: "/images/portfolio/titan-mockup.png",
-      alt: "Titan Inspection Services website on desktop and mobile",
-      caption: "Titan Inspection Services, designed and built by ASP.",
+      alt: "Home inspection website on desktop and mobile",
+      caption: "Home inspection website, designed and built by ASP.",
     },
   },
   fitYes: [
