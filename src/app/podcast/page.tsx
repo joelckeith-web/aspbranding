@@ -387,77 +387,77 @@ export default function PodcastPage() {
                 Proof in production
               </span>
               <h2 className="font-black text-3xl md:text-4xl 2xl:text-5xl mb-4">
-                Audiences we&apos;ve built.
+                Podcasts we help produce.
               </h2>
               <p className="text-white/70 text-lg">
-                Two current ASP clients running this exact playbook. Real platforms, real subscriber counts, real time windows.
+                We cut highlights for Atomic Souls and edit full interviews and shorts for Marquis Masters.
               </p>
             </div>
           </ScrollReveal>
 
           <ScrollReveal animation="stagger">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-              {/* Home inspection company (unnamed, Joel 2026-12-22) */}
+              {/* Atomic Souls */}
               <article className="flex flex-col rounded-[var(--radius-asp-2xl)] border border-white/10 bg-white/[0.04] backdrop-blur-sm shadow-asp-lg overflow-hidden">
                 <div className="p-7 lg:p-8 flex-1 flex flex-col">
                   <div className="text-xs font-bold uppercase tracking-widest text-asp-blue-light mb-4">
-                    Home inspection company · YouTube · 18 months
+                    Atomic Souls · Podcast · YouTube growth
                   </div>
                   <h3 className="font-black text-3xl lg:text-4xl leading-tight mb-4">
-                    320 → 25,000 YouTube subscribers in 18 months.
+                    4,810 → 11.7K subscribers in under five months.
                   </h3>
                   <p className="text-white/75 leading-relaxed">
-                    Full-episode editing, short-form clip production, and channel optimization running in sync on the ASP system.
+                    We cut the show&apos;s highlights, build their thumbnails and schedule them on YouTube every week. YouTube ads have run on the channel too.
                   </p>
                 </div>
                 <div className="grid grid-cols-2 border-t border-white/10">
                   <div className="p-6 lg:p-7 border-r border-white/10">
                     <div className="font-black text-3xl lg:text-4xl text-white leading-tight mb-1">
-                      320
+                      11.7K
                     </div>
                     <div className="text-xs font-semibold text-white/60 uppercase tracking-widest">
-                      Starting subs
+                      YouTube subscribers
                     </div>
                   </div>
                   <div className="p-6 lg:p-7">
                     <div className="font-black text-3xl lg:text-4xl text-asp-blue-light leading-tight mb-1">
-                      25,000
+                      512
                     </div>
                     <div className="text-xs font-semibold text-white/60 uppercase tracking-widest">
-                      18 months later
+                      Videos on the channel
                     </div>
                   </div>
                 </div>
               </article>
 
-              {/* Atomic Souls */}
+              {/* Marquis Who's Who */}
               <article className="flex flex-col rounded-[var(--radius-asp-2xl)] border border-white/10 bg-white/[0.04] backdrop-blur-sm shadow-asp-lg overflow-hidden">
                 <div className="p-7 lg:p-8 flex-1 flex flex-col">
                   <div className="text-xs font-bold uppercase tracking-widest text-asp-blue-light mb-4">
-                    Atomic Souls Counseling · Podcast · 3 months
+                    Marquis Who&apos;s Who · Podcast · Marquis Masters
                   </div>
                   <h3 className="font-black text-3xl lg:text-4xl leading-tight mb-4">
-                    0 → 3,000 subscribers in 90 days.
+                    Full interviews and short clips for Marquis Masters.
                   </h3>
                   <p className="text-white/75 leading-relaxed">
-                    New podcast launched from scratch. Full-episode production plus vertical-clip distribution crossed 3K inside the first quarter.
+                    Marquis Who&apos;s Who publishes the Marquis Masters podcast. We edit full interviews for the show, plus short clips for recent guests.
                   </p>
                 </div>
                 <div className="grid grid-cols-2 border-t border-white/10">
                   <div className="p-6 lg:p-7 border-r border-white/10">
                     <div className="font-black text-3xl lg:text-4xl text-white leading-tight mb-1">
-                      0
+                      62
                     </div>
                     <div className="text-xs font-semibold text-white/60 uppercase tracking-widest">
-                      At launch
+                      Episodes in the series
                     </div>
                   </div>
                   <div className="p-6 lg:p-7">
                     <div className="font-black text-3xl lg:text-4xl text-asp-purple leading-tight mb-1">
-                      3,000
+                      40+
                     </div>
                     <div className="text-xs font-semibold text-white/60 uppercase tracking-widest">
-                      90 days later
+                      Shorts edited for guests
                     </div>
                   </div>
                 </div>
