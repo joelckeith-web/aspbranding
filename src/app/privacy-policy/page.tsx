@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.aspbranding.com/privacy-policy" },
 };
 
-const LAST_UPDATED = "December 17, 2026";
+const LAST_UPDATED = "December 22, 2026";
 
 export default function PrivacyPolicyPage() {
   return (
@@ -141,12 +141,27 @@ export default function PrivacyPolicyPage() {
             ASP is based in the United States. If you access the site from outside the U.S., your information may be transferred to, stored, and processed in the U.S. under applicable laws.
           </p>
 
-          <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">10. Changes to This Policy</h2>
+          <h2 id="asp-social" className="font-black text-2xl text-asp-blue mt-10 mb-4 scroll-mt-28">10. ASP Social</h2>
+          <p className="text-gray-600 leading-relaxed mb-4">
+            ASP uses its own publishing tool, ASP Social, to schedule and publish content for clients. When an authorized person connects a Facebook Page or Instagram account, we store the account&apos;s name and ID, an encrypted access token, the content we schedule, and delivery and performance information. We use this only to publish and report for that client, and we do not sell it.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            To disconnect an account or have this data deleted, email{" "}
+            <a
+              href="mailto:info@aspbranding.com"
+              className="text-asp-blue font-semibold underline hover:text-asp-purple"
+            >
+              info@aspbranding.com
+            </a>{" "}
+            with the account name. We will respond within 30 days.
+          </p>
+
+          <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">11. Changes to This Policy</h2>
           <p className="text-gray-600 leading-relaxed mb-6">
             We may update this Privacy Policy from time to time. The &ldquo;Last updated&rdquo; date at the top of this page reflects the most recent revision. Material changes will be communicated through a notice on the website.
           </p>
 
-          <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">11. Contact Us</h2>
+          <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">12. Contact Us</h2>
           <p className="text-gray-600 leading-relaxed mb-6">
             Questions about this Privacy Policy or our data practices?
           </p>
