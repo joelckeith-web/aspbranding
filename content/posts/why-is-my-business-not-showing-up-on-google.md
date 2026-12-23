@@ -1,8 +1,8 @@
 ---
 title: "Why Is My Business Not Showing Up on Google? Find Out Which of 5 Problems You Have"
 slug: "why-is-my-business-not-showing-up-on-google"
-publishDate: "2027-01-04"
-dateModified: "2027-01-04"
+publishDate: "2027-01-11"
+dateModified: "2027-01-11"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"

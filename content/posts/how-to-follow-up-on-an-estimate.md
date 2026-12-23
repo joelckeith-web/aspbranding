@@ -1,8 +1,8 @@
 ---
 title: "How to Follow Up on an Estimate Without Sounding Desperate"
 slug: "how-to-follow-up-on-an-estimate"
-publishDate: "2027-01-11"
-dateModified: "2027-01-11"
+publishDate: "2027-01-18"
+dateModified: "2027-01-18"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
