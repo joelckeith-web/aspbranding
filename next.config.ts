@@ -22,6 +22,11 @@ const nextConfig: NextConfig = {
         source: "/:path*",
         headers: SECURITY_HEADERS,
       },
+      // The sheet is behind the form at /price-sheet; keep the file itself out of search.
+      {
+        source: "/downloads/asp-3-prices-to-put-on-your-website.pdf",
+        headers: [{ key: "X-Robots-Tag", value: "noindex" }],
+      },
     ];
   },
   async rewrites() {
