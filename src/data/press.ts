@@ -89,3 +89,68 @@ export const LOCAL_PAPER_OUTLETS: PressOutlet[] = [
   { name: "Salisbury Post", href: LOCAL_PAPER("smb.salisburypost.com") },
   { name: "Oxford Eagle", href: LOCAL_PAPER("smb.oxfordeagle.com") },
 ];
+
+// ASP's December 2026 home inspection call study release, distributed by King
+// Newswire and ACCESS Newswire (paid wire placement, same wording rule as above).
+// Every link was opened on 2026-12-28. The pickup report's TV links 404 because
+// they drop "/accesswire" from the path; the form below is the working one.
+export const STUDY_RELEASE = {
+  title: "Home inspection companies missed 28 percent of nearly 20,000 inbound calls, ASP study finds",
+  date: "2026-12-22",
+  dateLabel: "December 22, 2026",
+  dateline: "Austin, TX",
+  wire: "ACCESS Newswire",
+  url: "https://finance.yahoo.com/news/home-inspection-companies-missed-28-140000755.html",
+  href: "/press/home-inspection-call-study",
+  studyHref: "/blog/what-20000-home-inspection-calls-taught-us",
+  summary:
+    "ASP looked at nearly 20,000 calls made to multiple home inspection companies over twelve months. The companies missed 28% of them. Joel Keith, CEO of ASP, led the analysis.",
+  quote:
+    "Missed calls are the first thing to look at. Price is asked every month, and pages and ads that state the price for a caller's home answer it before the call. Sewer scope, named in about a quarter of calls, is the add-on to explain best.",
+  stats: [
+    { value: "28%", label: "of inbound calls were missed" },
+    { value: "52%", label: "of about 7,100 booking or price calls booked on the call" },
+    { value: "24.7%", label: "of answered calls named sewer scope" },
+    { value: "89%", label: "of missed callers talked with the company within 24 hours" },
+  ],
+};
+
+const STUDY_NEXSTAR = (host: string) =>
+  `https://${host}/business/press-releases/accesswire/1563445/home-inspection-companies-missed-28-percent-of-nearly-20-000-inbound-calls-asp-study-finds/`;
+
+export const STUDY_NATIONAL_OUTLETS: PressOutlet[] = [
+  {
+    name: "USA Today",
+    href: "https://www.usatoday.com/press-release/story/63127/home-inspection-companies-missed-28-percent-of-nearly-20000-inbound-calls-asp-study-finds/",
+  },
+  { name: "Yahoo Finance", href: STUDY_RELEASE.url },
+  {
+    name: "Business Insider",
+    href: "https://markets.businessinsider.com/newsroom/en/computers-technology-and-internet/home-inspection-companies-missed-28-percent-of-nearly-20-000-inbo-1563445-sl8fjc",
+  },
+  {
+    name: "Morningstar",
+    href: "https://www.morningstar.com/news/accesswire/1563445msn/home-inspection-companies-missed-28-percent-of-nearly-20000-inbound-calls-asp-study-finds",
+  },
+  {
+    name: "Benzinga",
+    href: "https://www.benzinga.com/pressreleases/26/12/ac64371513/home-inspection-companies-missed-28-percent-nearly-20-000-inbound-calls-asp-study-finds",
+  },
+  {
+    name: "StreetInsider",
+    href: "https://www.streetinsider.com/ACCESS+Newswire/Home+Inspection+Companies+Missed+28+Percent+of+Nearly+20%2C000+Inbound+Calls%2C+ASP+Study+Finds/27504987.html",
+  },
+  {
+    name: "Digital Journal",
+    href: "https://www.digitaljournal.com/pr/news/access-newswire/home-inspection-companies-missed-28-1687898875.html",
+  },
+];
+
+export const STUDY_LOCAL_TV_OUTLETS: PressOutlet[] = [
+  { name: "FOX 2 St. Louis", href: STUDY_NEXSTAR("fox2now.com") },
+  { name: "FOX 4 Kansas City", href: STUDY_NEXSTAR("fox4kc.com") },
+  { name: "KFOR Oklahoma City", href: STUDY_NEXSTAR("kfor.com") },
+  { name: "WFLA Tampa", href: STUDY_NEXSTAR("www.wfla.com") },
+  { name: "KRQE Albuquerque", href: STUDY_NEXSTAR("www.krqe.com") },
+  { name: "WLNS Lansing", href: STUDY_NEXSTAR("www.wlns.com") },
+];

@@ -2,7 +2,7 @@
 title: "What Nearly 20,000 Home Inspection Calls Taught Us"
 slug: "what-20000-home-inspection-calls-taught-us"
 publishDate: "2026-12-21"
-dateModified: "2026-12-21"
+dateModified: "2026-12-28"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -141,40 +141,6 @@ If you take card payments, the [Payment Card Industry Data Security Standard](ht
 - The biggest hesitation was having to check with someone first (26%). Give callers something easy to forward.
 - Only 7% of non-agent booking and price callers were asked how they heard about the company. Ask every caller, and record it where bookings are kept.
 - Card numbers showed up in a couple of hundred call transcripts. Keep payment off recorded lines.
-
-## Common questions
-
-### How often do home inspection companies miss inbound calls?
-
-In our team's analysis of nearly 20,000 inbound calls to multiple home inspection companies we work with over twelve months, 28% of calls were missed, which is more than one call in four. A missed call here means an inbound call nobody answered. The monthly missed rate ran between 26% and 39% from December through August and was about 15% from September through November. Monday was the worst day at 31% missed, and Sunday was the lowest at 21%. The best first step for any home service business is to pull its own missed calls by day and hour and see where they cluster.
-
-### What time of day are home inspection calls most often missed?
-
-The early morning was the worst. Across the nearly 20,000 inbound calls to multiple home inspection companies that our team analyzed, 36% of calls at 7 AM were missed, along with 34% at 8 AM and 31% at 9 AM. Mid-afternoon was another weak spot, with 31% missed at 3 PM, compared with 23% at 2 PM and 16% at 7 PM. For a home service business, that points to answer coverage from 7 to 9 AM and in the mid-afternoon as the first hours to fix, before adding coverage anywhere else.
-
-### Do missed callers get a call back within 24 hours?
-
-Most of them do. When our team reviewed nearly 20,000 inbound calls to multiple home inspection companies we work with, 89% of missed callers had a conversation with the company within 24 hours. A conversation counted as a call of 20 seconds or more in either direction, so it includes the company calling back and the caller trying again and getting through. About 600 missed calls had no conversation in the next 24 hours. A written callback rule, with one person responsible for it, is a practical way to work on that group.
-
-### What do people ask most when they call a home inspector?
-
-Price is the top question. In the nearly 20,000 home inspection calls our team studied, price made up 17% of about 8,300 logged questions, and callers asked about it every month. Next came how soon the inspection could happen at 14%, how to pay at 12% and questions about the report at 9%. How soon peaked in spring, at 17% of questions in March and 19% in May, against 14% for the year. Putting price and how to pay on the website and in booking emails would answer many of these questions before the phone rings, in our read.
-
-### How many home inspection sales calls book on the call?
-
-About half of them do. Our team looked at nearly 20,000 inbound calls to multiple home inspection companies we work with, and about 7,100 of them were about booking or getting a price. Of those, 52% booked on the call. Another 23% ended with a callback pending, 19% got a price and did not book, and 3% said no or went elsewhere. The on-call booking rate held between 49% and 55% every month. The real booking rate is higher, because callbacks that booked later were not counted.
-
-### Why do callers hold off on booking a home inspection?
-
-Most often, they have to check with someone first, such as a seller, agent, spouse or client. That reason made up 26% of about 3,800 hesitations logged across the nearly 20,000 home inspection calls our team analyzed. Timing came next at 22%, meaning no slot soon enough or a schedule conflict. Price was 13%, a deal that was not final yet was 9%, and uncertainty about add-ons, mostly the sewer scope, was 8%.
-
-### Do home inspection companies ask callers how they heard about them?
-
-They rarely do. Of about 7,100 booking or price calls in the nearly 20,000 home inspection calls we analyzed, 25% came from agents booking for a client. Of the remaining callers, only 7% were asked how they heard about the company. Without that question on every new booking, a business has no way to tell which marketing is bringing in jobs. Callers who click a Google ad almost always just say Google, so the answer alone doesn't show whether an ad or a search sent them.
-
-### Is it safe to take a card number over a recorded phone call?
-
-It puts card numbers into your call records. In the nearly 20,000 home inspection calls our team analyzed, a pattern check found a card-length number near words like card, expiration or security code in a couple of hundred transcripts, and the count rose every year. Anyone with access to the call history can read those records. A safer habit is to take payment through a link or another channel that isn't recorded, and to ask callers not to read card numbers out loud on the line.
 
 ## Conclusion
 

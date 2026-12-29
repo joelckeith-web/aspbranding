@@ -3,37 +3,34 @@ import Link from "next/link";
 import {
   PRESS_RELEASE,
   RANKING,
+  STUDY_RELEASE,
+  STUDY_NATIONAL_OUTLETS,
   NATIONAL_OUTLETS,
   LOCAL_TV_OUTLETS,
   LOCAL_TV_TOTAL,
   LOCAL_PAPER_OUTLETS,
-  type PressOutlet,
 } from "@/data/press";
+import { OutletGroup } from "@/components/press/OutletGroup";
+import { StatTiles } from "@/components/press/StatTiles";
+
+const META_TITLE = "ASP Press Releases: Call Study and Company News";
+const META_DESCRIPTION =
+  "Read ASP's news releases: a December 2026 study of nearly 20,000 home inspection calls and the October 22, 2026 news on expanding marketing and AI services.";
 
 export const metadata: Metadata = {
-  title: "Press",
-  description:
-    "ASP's 2026 announcement on its growth plans for home service companies, as published on AP News, USA Today, Yahoo Finance and more.",
+  title: { absolute: META_TITLE },
+  description: META_DESCRIPTION,
   alternates: { canonical: "/press" },
+  openGraph: {
+    type: "website",
+    siteName: "ASP",
+    url: "https://www.aspbranding.com/press",
+    title: META_TITLE,
+    description: META_DESCRIPTION,
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "ASP" }],
+  },
+  twitter: { card: "summary_large_image", title: META_TITLE, description: META_DESCRIPTION, images: ["/og-image.png"] },
 };
-
-function OutletGroup({ label, outlets, more }: { label: string; outlets: PressOutlet[]; more?: string }) {
-  return (
-    <div className="flex flex-col gap-3">
-      <p className="text-xs font-bold uppercase tracking-[0.12em] text-gray-500 m-0">{label}</p>
-      <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 list-none p-0 m-0">
-        {outlets.map((o) => (
-          <li key={o.name}>
-            <a href={o.href} target="_blank" rel="noopener" className="font-semibold text-[15px] text-asp-blue hover:text-asp-purple">
-              {o.name}
-            </a>
-          </li>
-        ))}
-      </ul>
-      {more && <p className="text-sm text-gray-500 m-0">{more}</p>}
-    </div>
-  );
-}
 
 export default function PressPage() {
   return (
@@ -41,8 +38,58 @@ export default function PressPage() {
       <section className="bg-asp-surface-navy text-white pt-36 pb-14 md:pt-40 md:pb-16">
         <div className="max-w-[var(--spacing-wide)] mx-auto px-4 sm:px-6 lg:px-8">
           <span className="inline-block font-bold text-xs uppercase tracking-widest text-asp-blue-light mb-4">Press</span>
-          <h1 className="font-black text-3xl md:text-5xl leading-tight max-w-4xl mb-4">{PRESS_RELEASE.title}</h1>
-          <p className="text-white/60 text-sm md:text-base m-0">
+          <h1 className="font-black text-3xl md:text-5xl leading-tight max-w-4xl mb-4">ASP news and press releases</h1>
+          <p className="text-white/75 text-base md:text-lg m-0">
+            Read ASP&apos;s news releases and see where each one was published.
+          </p>
+        </div>
+      </section>
+
+      <section className="bg-asp-surface-light py-10 md:py-12">
+        <div className="max-w-[var(--spacing-wide)] mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="font-black text-2xl md:text-3xl leading-tight max-w-4xl mb-3">
+            <Link href={STUDY_RELEASE.href} className="text-asp-blue hover:text-asp-purple no-underline">
+              {STUDY_RELEASE.title}
+            </Link>
+          </h2>
+          <p className="text-gray-600 text-sm md:text-base m-0">
+            <time dateTime={STUDY_RELEASE.date}>{STUDY_RELEASE.dateLabel}</time> · {STUDY_RELEASE.dateline} · Distributed by{" "}
+            {STUDY_RELEASE.wire}
+          </p>
+        </div>
+      </section>
+
+      <section className="py-14 md:py-16 bg-white">
+        <div className="max-w-[var(--spacing-wide)] mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-[1.4fr_1fr] gap-12 lg:gap-14">
+          <div className="flex flex-col gap-6">
+            <p className="text-lg leading-relaxed text-gray-800 m-0">{STUDY_RELEASE.summary}</p>
+            <StatTiles stats={STUDY_RELEASE.stats} />
+            <div className="flex flex-wrap gap-3">
+              <Link
+                href={STUDY_RELEASE.href}
+                className="inline-block bg-asp-purple text-white font-bold py-3.5 px-6 rounded-[var(--radius-asp-md)] hover:bg-asp-blue no-underline"
+              >
+                Read the full release
+              </Link>
+              <Link
+                href={STUDY_RELEASE.studyHref}
+                className="inline-block border border-gray-300 text-asp-blue font-bold py-3.5 px-6 rounded-[var(--radius-asp-md)] hover:border-asp-blue no-underline"
+              >
+                Read the full study
+              </Link>
+            </div>
+          </div>
+
+          <div className="flex flex-col gap-8">
+            <OutletGroup label="National and financial" outlets={STUDY_NATIONAL_OUTLETS} />
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-asp-surface-light py-10 md:py-12">
+        <div className="max-w-[var(--spacing-wide)] mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="font-black text-2xl md:text-3xl leading-tight text-asp-blue max-w-4xl mb-3">{PRESS_RELEASE.title}</h2>
+          <p className="text-gray-600 text-sm md:text-base m-0">
             <time dateTime={PRESS_RELEASE.date}>{PRESS_RELEASE.dateLabel}</time> · {PRESS_RELEASE.dateline} · Distributed by{" "}
             {PRESS_RELEASE.wire}
           </p>

@@ -34,6 +34,7 @@ ASP is a US-based marketing and operations agency headquartered in Austin, Texas
 
 ## Blog & Research
 - [Blog index](${BASE}/blog): Strategy, AI integration, local SEO, PPC, AEO, and operations playbooks written for home service owner-operators.
+- [What Nearly 20,000 Home Inspection Calls Taught Us](${BASE}/blog/what-20000-home-inspection-calls-taught-us): ASP studied nearly 20,000 inbound calls to multiple home inspection companies over twelve months. The companies missed 28% of the calls, but 89% of missed callers talked with the company within 24 hours. Callers booked on the call in 52% of about 7,100 booking or price calls. Sewer scope was named in 24.7% of answered calls.
 - [AI for Home Service Businesses: 2026 Adoption Guide](${BASE}/blog/ai-for-home-service-businesses): Hub for the AI cluster — what AI can do for a trades business, where it fails, and the crawl / walk / run adoption path.
 - [AI Optimization / AEO for Home Service Businesses (2025)](${BASE}/blog/ai-optimization-aeo-home-service-businesses-2025)
 - [Best AI Tools for Home Service Businesses (2025)](${BASE}/blog/best-ai-tools-home-service-businesses-2025)

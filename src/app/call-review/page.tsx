@@ -527,7 +527,7 @@ export default function CallReviewPage() {
             </div>
           </article>
           <p className="mt-8 text-xs text-asp-blue/50 leading-relaxed max-w-4xl">
-            <strong>How this was put together.</strong> Call records come from the cloud phone systems of multiple home inspection companies, covering their main office and paid ad lines. Volume and missed-call figures count every inbound call. Reasons, services, questions and outcomes come from the phone system&apos;s written summary of each answered call over twelve months, read and sorted into the groups shown. &ldquo;Booked&rdquo; means the summary shows an appointment was set on that call; it has not been matched to the booking software. Calls to individual staff lines are not included. The company is not named, no caller names or numbers appear, and totals are rounded.
+            <strong>How this was put together.</strong> Call records come from the cloud phone systems of multiple home inspection companies, covering their main office and paid ad lines. Volume and missed-call figures count every inbound call. Reasons, services, questions and outcomes come from the phone system&apos;s written summary of each answered call over twelve months, read and sorted into the groups shown. &ldquo;Booked&rdquo; means the summary shows an appointment was set on that call; it has not been matched to the booking software. Calls to individual staff lines are not included. The companies are not named, no caller names or numbers appear, and totals are rounded.
           </p>
         </div>
       </section>
@@ -538,6 +538,13 @@ export default function CallReviewPage() {
           <h2 className="font-black text-3xl md:text-4xl text-asp-blue mb-4">Your calls already hold this.</h2>
           <p className="text-asp-blue/70 text-lg mb-8">
             If your business records calls, a year of them can show when you miss calls, why people call, what stops them booking and how often anyone asks where they came from.
+          </p>
+          <p className="text-asp-blue/70 text-lg mb-8">
+            To see what to do about these numbers, read{" "}
+            <Link href="/blog/what-20000-home-inspection-calls-taught-us" className="text-asp-blue underline underline-offset-4">
+              our home inspection call study
+            </Link>
+            .
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
