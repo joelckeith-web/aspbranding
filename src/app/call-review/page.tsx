@@ -483,12 +483,6 @@ export default function CallReviewPage() {
           <Note>
             About a third of call summaries do not say whether the caller is a buyer, an agent or an owner, so read these as rough shares. Month-to-month changes here are less reliable than in the tables above.
           </Note>
-          <div className="mt-10 rounded-[var(--radius-asp-2xl)] bg-asp-surface-light border border-asp-blue/10 border-l-4 border-l-asp-purple p-6 lg:p-8">
-            <CardLabel>Card numbers in call records</CardLabel>
-            <p className="text-asp-blue/80 leading-relaxed">
-              Some customers read their payment card number out loud on recorded calls. A pattern check found a card-length number next to words like &ldquo;card&rdquo;, &ldquo;expiration&rdquo; or &ldquo;security code&rdquo; in a couple of hundred call transcripts across the companies&apos; call histories, and the count rose every year. Those records sit in the phone system, where anyone with access to call history can read them. If you take payments by phone on a recorded line, check your own recordings.
-            </p>
-          </div>
         </div>
       </section>
 

@@ -182,15 +182,6 @@ export default function CallStudyReleasePage() {
               </p>
             </Section>
 
-            <Section title="Card numbers were read aloud on recorded calls">
-              <p>
-                Some customers read their payment card number out loud on recorded calls. ASP ran a pattern check for a
-                card-length number near words like &ldquo;card,&rdquo; &ldquo;expiration&rdquo; or &ldquo;security
-                code.&rdquo; A couple of hundred transcripts contained such a number. Anyone with access to call history can
-                read those records.
-              </p>
-            </Section>
-
             <Section title="How ASP counted the calls">
               <ul>
                 <li>

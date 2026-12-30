@@ -2,7 +2,7 @@
 title: "What Nearly 20,000 Home Inspection Calls Taught Us"
 slug: "what-20000-home-inspection-calls-taught-us"
 publishDate: "2026-12-21"
-dateModified: "2026-12-28"
+dateModified: "2026-12-30"
 author:
   name: "Joel Keith"
   title: "Partner and CEO at ASP"
@@ -31,8 +31,6 @@ schema:
       answer: "Most often, they have to check with someone first, such as a seller, agent, spouse or client. That reason made up 26% of about 3,800 hesitations logged across the nearly 20,000 home inspection calls our team analyzed. Timing came next at 22%, meaning no slot soon enough or a schedule conflict. Price was 13%, a deal that was not final yet was 9%, and uncertainty about add-ons, mostly the sewer scope, was 8%."
     - question: "Do home inspection companies ask callers how they heard about them?"
       answer: "They rarely do. Of about 7,100 booking or price calls in the nearly 20,000 home inspection calls we analyzed, 25% came from agents booking for a client. Of the remaining callers, only 7% were asked how they heard about the company. Without that question on every new booking, a business has no way to tell which marketing is bringing in jobs. Callers who click a Google ad almost always just say Google, so the answer alone doesn't show whether an ad or a search sent them."
-    - question: "Is it safe to take a card number over a recorded phone call?"
-      answer: "It puts card numbers into your call records. In the nearly 20,000 home inspection calls our team analyzed, a pattern check found a card-length number near words like card, expiration or security code in a couple of hundred transcripts, and the count rose every year. Anyone with access to the call history can read those records. A safer habit is to take payment through a link or another channel that isn't recorded, and to ask callers not to read card numbers out loud on the line."
 status: "published"
 contentPillar: "business-growth-strategy"
 readingTime: "11 min read"
@@ -124,14 +122,6 @@ Who was calling shifted too, though this part is rougher because about a third o
 
 **What to do about it:** Plan phone coverage around your busy months. Lead with speed in spring messaging, put payment answers front and center in winter, and keep a simple way for agents to book for their clients, since they became a bigger share of callers as the year went on.
 
-## Card numbers are being read out loud on recorded calls
-
-Some customers read their payment card number out loud on recorded calls. A pattern check found a card-length number near words like "card," "expiration" or "security code" in a couple of hundred transcripts, and the count rose every year. Anyone with access to call history can read those records.
-
-If you take card payments, the [Payment Card Industry Data Security Standard](https://en.wikipedia.org/wiki/Payment_Card_Industry_Data_Security_Standard) is a global data security standard that covers how businesses store, process and transmit cardholder data. It's worth a conversation with your payment processor about how your phone setup fits with it.
-
-**What to do about it:** Don't take card numbers on a recorded line. Send a payment link by text or email, or move payment to a channel that isn't recorded, and train whoever answers the phone to stop a caller politely before they start reading numbers out loud.
-
 ## Key takeaways
 
 - More than one call in four (28%) went unanswered, and the worst stretches were 7 to 9 AM, mid-afternoon and Mondays. Cover those first.
@@ -140,7 +130,6 @@ If you take card payments, the [Payment Card Industry Data Security Standard](ht
 - Price (17%) and how to pay (12%) were among the most common questions. Answer both on your website and in booking emails.
 - The biggest hesitation was having to check with someone first (26%). Give callers something easy to forward.
 - Only 7% of non-agent booking and price callers were asked how they heard about the company. Ask every caller, and record it where bookings are kept.
-- Card numbers showed up in a couple of hundred call transcripts. Keep payment off recorded lines.
 
 ## Conclusion
 
