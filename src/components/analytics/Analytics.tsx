@@ -12,10 +12,11 @@ export function Analytics() {
 
   return (
     <>
-      {/* Microsoft Clarity — session recordings, heatmaps, engagement backup */}
+      {/* Microsoft Clarity — session recordings, heatmaps, engagement backup.
+          Skipped when the browser sends Global Privacy Control (see /privacy-policy). */}
       {clarityId && (
         <Script id="ms-clarity" strategy="afterInteractive">
-          {`(function(c,l,a,r,i,t,y){
+          {`if(!navigator.globalPrivacyControl)(function(c,l,a,r,i,t,y){
             c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
             t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
             y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);

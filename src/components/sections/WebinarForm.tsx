@@ -206,7 +206,7 @@ export function WebinarForm({
         <h3 className="font-bold text-xl text-asp-blue mb-1">{heading}</h3>
         <p className="text-gray-500 text-sm mb-6">{subtext}</p>
 
-        <form className="space-y-4" onSubmit={handleSubmit}>
+        <form data-clarity-mask="true" className="space-y-4" onSubmit={handleSubmit}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <input type="text" name="name" placeholder="Full Name *" required className={inputClass} />
             <input type="email" name="email" placeholder="Email Address *" required className={inputClass} />

@@ -207,7 +207,7 @@ export function FrameworksForm({
           Free. We email it to you so you have it to keep.
         </p>
 
-        <form className="space-y-4" onSubmit={handleSubmit}>
+        <form data-clarity-mask="true" className="space-y-4" onSubmit={handleSubmit}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <input type="text" name="name" placeholder="Full Name *" required className={inputClass} />
             <input type="email" name="email" placeholder="Email Address *" required className={inputClass} />

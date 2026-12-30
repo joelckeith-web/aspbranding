@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.aspbranding.com/terms" },
 };
 
-const LAST_UPDATED = "December 2, 2026";
+const LAST_UPDATED = "December 30, 2026";
 
 export default function TermsPage() {
   return (
@@ -45,6 +45,10 @@ export default function TermsPage() {
           <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">1. Use of the Site</h2>
           <p className="text-gray-600 leading-relaxed mb-6">
             You agree to use the Site only for lawful purposes and in accordance with these Terms. You may not misuse, disrupt, or attempt to gain unauthorized access to any part of the Site, its systems, or its users.
+          </p>
+          <h3 className="font-bold text-lg text-asp-blue mt-8 mb-3">Analytics and session recording</h3>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            The Site uses analytics and session recording tools. One of them is Microsoft Clarity. Our <a href="https://www.aspbranding.com/privacy-policy" className="text-asp-blue font-semibold underline hover:text-asp-purple">Privacy Policy</a> tells you what they do. By using the Site, you agree that we and Microsoft can collect and use this information as the Privacy Policy describes.
           </p>
 
           <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">2. Services</h2>

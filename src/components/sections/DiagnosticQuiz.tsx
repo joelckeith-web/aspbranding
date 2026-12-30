@@ -206,7 +206,7 @@ export function DiagnosticQuiz() {
   const tier = tierKey ? TIERS[tierKey] : null;
 
   return (
-    <section className="min-h-screen flex items-center justify-center bg-asp-black text-white py-16 md:py-20 lg:py-24 relative overflow-hidden">
+    <section data-clarity-mask="true" className="min-h-screen flex items-center justify-center bg-asp-black text-white py-16 md:py-20 lg:py-24 relative overflow-hidden">
       <div
         aria-hidden
         className="absolute inset-0 pointer-events-none opacity-50"

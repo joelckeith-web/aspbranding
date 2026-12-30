@@ -54,7 +54,7 @@ export function HeroContactForm() {
         <h3 className="font-bold text-xl text-asp-blue mb-1">Get Your Free Strategy Session</h3>
         <p className="text-gray-500 text-sm mb-6">No obligation — just actionable insights for your business.</p>
 
-        <form className="space-y-4" onSubmit={handleSubmit}>
+        <form data-clarity-mask="true" className="space-y-4" onSubmit={handleSubmit}>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <input
               type="text"

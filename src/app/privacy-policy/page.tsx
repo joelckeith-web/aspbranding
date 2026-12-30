@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://www.aspbranding.com/privacy-policy" },
 };
 
-const LAST_UPDATED = "December 22, 2026";
+const LAST_UPDATED = "December 30, 2026";
 
 export default function PrivacyPolicyPage() {
   return (
@@ -33,6 +33,7 @@ export default function PrivacyPolicyPage() {
             How we collect, use, and protect information from visitors and clients of aspbranding.com.
           </p>
           <p className="text-white/50 text-sm mt-3">Last updated: {LAST_UPDATED}</p>
+          <p className="text-white/70 text-sm mt-3">What changed: This policy now covers Microsoft Clarity, which makes session recordings and heatmaps. Section 4 tells you how to opt out.</p>
         </div>
       </section>
 
@@ -54,9 +55,17 @@ export default function PrivacyPolicyPage() {
               <strong>Technical information.</strong> IP address, browser type, device and operating system, referring URL, pages viewed, timestamps, and interaction events captured through server logs and analytics.
             </li>
             <li>
-              <strong>Cookies and similar technologies.</strong> First- and third-party cookies set by Google Analytics, Google Tag Manager, Meta (Facebook) Pixel and reCAPTCHA Enterprise for analytics, advertising measurement, security, and user-experience research.
+              <strong>Cookies and similar technologies.</strong> First- and third-party cookies set by Google Analytics, Google Ads, Meta (Facebook) Pixel, Microsoft Clarity and reCAPTCHA Enterprise for analytics, advertising measurement, security, and user-experience research.
             </li>
           </ul>
+
+          <h3 className="font-bold text-lg text-asp-blue mt-8 mb-3">Session recordings and heatmaps</h3>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            We use Microsoft Clarity to see how people use our website. Clarity makes session recordings and heatmaps of visits. They show the pages you view and where you click or tap. They also show how you scroll and move your mouse. We use them to find problems and to improve the website and our marketing. What you type into form fields is hidden from Clarity.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Microsoft receives this data. Some of it is personal information, such as an ID for your browser. Microsoft uses first-party and third-party cookies to help collect it. It may also use the data for its own purposes. That includes advertising through Microsoft Advertising. The <a href="https://privacy.microsoft.com/en-us/privacystatement" className="text-asp-blue font-semibold underline hover:text-asp-purple">Microsoft Privacy Statement</a> explains how Microsoft uses data. Section 4 tells you how to opt out.
+          </p>
 
           <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">2. How We Use Information</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
@@ -74,11 +83,12 @@ export default function PrivacyPolicyPage() {
 
           <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">3. Who We Share Information With</h2>
           <p className="text-gray-600 leading-relaxed mb-4">
-            We do not sell personal information. We share limited information with vendors who process data on our behalf, including:
+            We do not sell personal information. We share limited information with vendors who provide services to us, including:
           </p>
           <ul className="list-disc pl-6 space-y-2 text-gray-600 leading-relaxed mb-6">
-            <li><strong>Google</strong> (Analytics, Tag Manager, reCAPTCHA Enterprise)</li>
+            <li><strong>Google</strong> (Analytics, Ads, reCAPTCHA Enterprise)</li>
             <li><strong>Meta Platforms</strong> (Facebook Pixel for advertising measurement)</li>
+            <li><strong>Microsoft</strong> (Clarity recordings and heatmaps, which it may also use for its own ads and other purposes)</li>
             <li><strong>Vercel</strong> (website hosting, edge caching)</li>
             <li><strong>Gmail / Google Workspace</strong> (email delivery for form submissions and newsletter notifications)</li>
             <li><strong>Beehiiv</strong> (newsletter subscriber management, when active)</li>
@@ -108,6 +118,18 @@ export default function PrivacyPolicyPage() {
             </a>
             . We will respond within 30 days.
           </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            Some browsers send a Global Privacy Control (GPC) signal. If yours does, Microsoft Clarity does not run on your visit. The signal does not turn off the Google and Meta tools on our website. Blocking or deleting cookies does not, by itself, stop Clarity from recording a visit.
+          </p>
+          <p className="text-gray-600 leading-relaxed mb-6">
+            You have these choices for the other tools:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 text-gray-600 leading-relaxed mb-6">
+            <li>You can block or delete cookies in your browser settings.</li>
+            <li>You can choose how Google shows you ads in your <a href="https://adssettings.google.com" className="text-asp-blue font-semibold underline hover:text-asp-purple">Google ad settings</a>.</li>
+            <li>You can turn off Google Analytics with the <a href="https://tools.google.com/dlpage/gaoptout" className="text-asp-blue font-semibold underline hover:text-asp-purple">Google opt-out add-on</a>.</li>
+            <li>You can manage Meta ads in your Facebook ad preferences.</li>
+          </ul>
 
           <h2 className="font-black text-2xl text-asp-blue mt-10 mb-4">5. Unsubscribing from Marketing</h2>
           <p className="text-gray-600 leading-relaxed mb-6">

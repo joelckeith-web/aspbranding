@@ -204,7 +204,7 @@ export function StrategyCallForm({
             </div>
           </fieldset>
         ) : (
-          <form className="space-y-3" onSubmit={handleSubmit}>
+          <form data-clarity-mask="true" className="space-y-3" onSubmit={handleSubmit}>
             <p className="font-bold text-gray-900">Where should Joel reach you?</p>
             <input type="text" name="name" placeholder="Full name *" autoComplete="name" required className={inputClass} />
             <input type="email" name="email" placeholder="Email *" autoComplete="email" required className={inputClass} />

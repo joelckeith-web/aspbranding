@@ -151,7 +151,7 @@ export function Newsletter({ source = "homepage-newsletter" }: { source?: string
                   Every week, our CEO Joel Keith sends one tight email on growth strategy for service businesses — marketing, AI, operations, margin. No fluff. Just the plays we&apos;re running on our own book.
                 </p>
 
-                <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+                <form data-clarity-mask="true" onSubmit={handleSubmit} className="flex flex-col gap-4">
                   {/* Honeypot — hidden from real users + assistive tech, bots fill it */}
                   <div
                     aria-hidden="true"

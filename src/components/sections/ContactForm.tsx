@@ -150,7 +150,7 @@ export function ContactForm({ label, idPrefix = "" }: { label: string; idPrefix?
         </p>
       </div>
     ) : (
-      <form className="space-y-6" onSubmit={handleSubmit}>
+      <form data-clarity-mask="true" className="space-y-6" onSubmit={handleSubmit}>
         {/* Honeypot — hidden from real users + assistive tech, bots fill it */}
         <div
           aria-hidden="true"
